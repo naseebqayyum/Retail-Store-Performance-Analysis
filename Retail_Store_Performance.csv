@@ -1,0 +1,1001 @@
+Order ID,Order Date,Customer ID,Product,Category,Sub-Category,Sales,Quantity,Discount,Profit,Region,City
+66532817-e3c3-457a-b65a-05c45c0bed7b,2025-06-12,db0d706b-b831-4804-9af5-df4424ff44df,Binders - Easy,Office Supplies,Binders,34.76,3,0.1,3.48,West,Karachi
+53652954-7051-48eb-a140-87e8df68baee,2024-02-01,519b0ba3-4c56-47ce-a4f3-30f11c58d91e,Binders - Capital,Office Supplies,Binders,679.93,5,0.0,135.99,Central,Lahore
+7d89aca3-2a75-4c2f-931f-b03958824df9,2024-05-18,94192be9-3030-493e-9c65-03b862936a02,Phones - Across,Technology,Phones,226.45,5,0.0,45.29,West,Multan
+8af6fa71-f435-4daa-914e-74122973f8c4,2025-05-04,1665c99d-2d7f-42a1-acbf-4a3bf396f468,Storage - House,Office Supplies,Storage,549.49,2,0.3,-54.95,South,Faisalabad
+3aa3b1e7-3a14-42d8-8cc1-b57f8f5605c4,2024-10-29,080b2638-94b5-4b73-8e41-f345e10f0bfc,Phones - Thus,Technology,Phones,701.16,3,0.2,0.0,West,Karachi
+312cd21e-9809-4a54-8137-ec4bd5c2f9c1,2025-01-25,b250c00b-34bb-4e5c-8be6-10621452e4ca,Chairs - Church,Furniture,Chairs,101.82,1,0.2,0.0,South,Quetta
+37daca34-89c0-4812-9821-4a0c2d1ee56c,2025-05-31,a6d17b74-abf6-4d42-a8fa-365198b21e8d,Chairs - Development,Furniture,Chairs,732.43,5,0.0,146.49,Central,Lahore
+6af16dcd-744a-4d1e-ab59-3f19979b1d4f,2024-01-03,cad42f8a-6f29-4dc0-bc02-73933716c0ed,Paper - Another,Office Supplies,Paper,831.11,5,0.2,0.0,West,Multan
+6c5537f7-a314-487b-ac97-3e803bdbf388,2024-07-14,403fda9c-3967-4627-b416-329f9a947a8b,Phones - Speak,Technology,Phones,664.65,3,0.0,132.93,West,Faisalabad
+53b430f1-441c-44a9-b028-1b2f02f53b5f,2023-10-10,628cd007-2fa1-4b34-975d-acbde0862c1c,Accessories - How,Technology,Accessories,285.19,3,0.1,28.52,South,Islamabad
+f890932c-9d9b-4681-847b-ae7c9ee74ef9,2024-07-30,11fc38e0-216d-4de3-a94c-0eb415ed80d5,Laptops - Interesting,Technology,Laptops,274.31,1,0.1,27.43,West,Karachi
+45d38ebd-cef7-4bec-b631-c0fde0760054,2025-03-27,7cde2e88-2eb4-4db1-9738-b70c99b1771f,Tables - Evidence,Furniture,Tables,277.25,5,0.1,27.73,South,Faisalabad
+5828a6b4-4c3b-4785-945d-366cefc67580,2025-01-30,1e7bc0d6-c4e7-45ab-98fb-de3b33b1c2a7,Phones - Clear,Technology,Phones,823.58,3,0.3,-82.36,South,Lahore
+a6f8f321-dea9-4963-a494-e2cd9377a960,2023-08-09,a2496a34-79e3-4a02-bda6-50fc96b7fd2a,Laptops - Particular,Technology,Laptops,877.6,3,0.1,87.76,Central,Peshawar
+95bc4505-585f-4676-b675-191032ed3abd,2025-05-31,954ff183-d527-4362-83f2-db2c32065bfe,Paper - Scene,Office Supplies,Paper,151.44,2,0.1,15.14,South,Multan
+d8559091-71a0-412e-9e01-31e95edea66f,2024-11-15,0c5fd018-8310-4f90-b361-24a7a0df4a18,Paper - Respond,Office Supplies,Paper,898.84,4,0.2,0.0,West,Karachi
+dffb64c6-8ea7-4bc8-b2d7-e3bcf0d8231e,2024-02-02,eb9a815e-0260-440a-91da-c8bdcb371fc8,Paper - Several,Office Supplies,Paper,100.0,1,0.0,20.0,West,Multan
+6c156433-7985-49fb-99e2-51f76b5273bc,2025-07-09,c123fda2-00f1-44de-9d80-b350cbe3d5ea,Laptops - Me,Technology,Laptops,427.94,1,0.3,-42.79,Central,Quetta
+9df06f3a-3f34-47f4-8feb-e36fd7f9523a,2025-03-01,49c71d8e-983d-46a4-8b3e-873f191d52d5,Bookcases - Best,Furniture,Bookcases,258.9,5,0.0,51.78,East,Multan
+7264540d-51e8-4ad8-ba61-45d5cc76853a,2024-06-10,21f00122-9e3d-48d6-affe-e346f497fb21,Paper - Fill,Office Supplies,Paper,770.91,3,0.0,154.18,South,Peshawar
+e2543940-272c-4f6d-b0a9-a72aa1a2c85e,2023-10-21,e654ab83-e74e-492e-bacd-fbd46711a73e,Accessories - Air,Technology,Accessories,13.21,3,0.1,1.32,East,Faisalabad
+ad347753-1952-4258-906f-ae5945e2a22e,2024-03-14,d8c8ff83-f259-4ad2-8989-49f8a78ed843,Paper - Join,Office Supplies,Paper,843.25,5,0.1,84.33,West,Islamabad
+417c6f7f-1cae-4af1-a882-f8b555dff6f0,2024-11-20,095b8a90-3ae8-43ea-a1a3-0c0f69333979,Laptops - Poor,Technology,Laptops,953.96,5,0.0,190.79,South,Peshawar
+42a16b2c-0a49-477d-a622-9d79dcf69279,2023-09-09,498033b1-2c50-4ef6-aa06-36bdb964fbf2,Phones - Event,Technology,Phones,929.81,3,0.1,92.98,East,Karachi
+cba142c2-a7e0-4b81-819b-4f10dbf39a85,2025-01-23,3e3ccdf7-b064-4df5-8978-d49f74657ec0,Binders - Bar,Office Supplies,Binders,94.8,4,0.0,18.96,West,Karachi
+cdbecd53-0319-4b90-b83c-acacf9c4ea38,2024-10-17,3277e318-0ea3-44b9-8240-a408016cb131,Paper - Organization,Office Supplies,Paper,947.38,2,0.2,0.0,Central,Karachi
+54eb9dc7-2a9f-4015-9e0b-caed592f96b2,2025-02-24,870a52a5-ff83-4447-9e3b-2a2b0070b648,Storage - Long,Office Supplies,Storage,692.97,3,0.3,-69.3,South,Peshawar
+aaa65ccd-c7b2-4880-8c73-ca797e4de9b6,2024-09-24,967ec885-e29c-4183-aae8-e30b24acd104,Paper - Car,Office Supplies,Paper,129.79,2,0.0,25.96,South,Lahore
+0ee14e53-c92c-4d86-9283-2ca6fd0d3931,2024-12-03,240956a3-07f4-4ea8-8e33-42b5a0025c6c,Storage - Fast,Office Supplies,Storage,237.81,2,0.0,47.56,East,Multan
+641357c4-e639-471d-8942-cf7c6b6457cc,2025-01-12,7996781e-56c6-4bfa-a8a8-781ca24e00bd,Binders - Future,Office Supplies,Binders,236.65,1,0.2,0.0,East,Quetta
+f917762a-ef9a-47b7-be4b-1494ff6de5cd,2024-08-09,baa43476-0391-485e-ad1f-9e2f8c48e0ba,Accessories - Still,Technology,Accessories,672.29,2,0.1,67.23,Central,Karachi
+941ea59a-978f-40a0-8648-849a17de20ad,2024-04-20,18e3a8dc-6b73-4311-ad43-565fdb14f0a2,Tables - Let,Furniture,Tables,198.51,1,0.3,-19.85,South,Peshawar
+b8997f50-b712-4a27-902b-3db8cee54549,2024-12-26,dc6a1363-7418-4255-b4bf-1f11ba309e7f,Tables - Total,Furniture,Tables,865.2,1,0.0,173.04,East,Peshawar
+9c4ff14b-0a8c-4478-80fc-cab3dbf3fe41,2025-03-24,0f73eca1-ff09-425c-bc63-48fde020958c,Paper - Turn,Office Supplies,Paper,802.59,1,0.1,80.26,West,Karachi
+48f34758-bf34-4beb-a1bb-dc474b5bbae1,2024-09-05,77933ae1-f161-42d5-9e11-21379615b23d,Paper - Anyone,Office Supplies,Paper,148.78,2,0.2,0.0,Central,Karachi
+91ed8a98-7e04-45da-8ebe-2d88c3955ba6,2024-12-21,25de4569-bb5b-4f2e-95d2-b8e6a237b692,Accessories - Guess,Technology,Accessories,809.94,5,0.0,161.99,East,Multan
+38a464b1-6187-4ddc-9d1f-cbe3b4baab4f,2024-11-08,def740ba-6580-4e51-921b-44965ed8483f,Binders - Hear,Office Supplies,Binders,969.31,2,0.1,96.93,Central,Peshawar
+99fe38a6-932a-4830-9971-37feaa1e8e37,2024-07-10,0a7a2028-1ca5-443d-a869-3f90ab0f5f57,Chairs - Garden,Furniture,Chairs,866.0,1,0.1,86.6,Central,Lahore
+7c2d7e3d-0fce-4640-a81d-5005d0c24c43,2023-12-06,89d03897-d1c2-4dec-b4ff-e69b31a3b660,Tables - Perform,Furniture,Tables,927.25,4,0.2,0.0,Central,Multan
+09f0d6e3-c0be-407a-8198-d26e88641e60,2024-05-13,fe9206b0-6250-4af7-947b-0a428b57efef,Storage - Yourself,Office Supplies,Storage,665.25,4,0.1,66.53,West,Islamabad
+a9402c8a-2f1a-4412-9876-795247c230d1,2024-04-04,9fc5e44d-f98e-4f08-88b7-e201dcfd496d,Phones - Weight,Technology,Phones,583.39,5,0.0,116.68,South,Lahore
+cc43d839-d20b-489d-934f-2039f5d5bf6e,2024-08-30,8e35f9fe-7aaf-4b97-9569-897173d20121,Laptops - Parent,Technology,Laptops,482.02,5,0.1,48.2,East,Quetta
+9f37f609-29d7-4f9f-895a-0c5eb3727c2a,2024-09-05,6d59a312-2215-49ae-b49e-af962db17505,Phones - Behind,Technology,Phones,77.84,1,0.1,7.78,Central,Lahore
+fd1f7dcc-eed2-496f-9bff-c81dbefc90ca,2024-07-10,a990b71b-f22c-4b6b-ae45-b4240a9f9b81,Binders - Any,Office Supplies,Binders,583.13,1,0.0,116.63,Central,Multan
+6f84d141-c094-44c7-972e-2dd071f528ee,2025-03-04,c4734483-1e74-4a4c-8060-56984b9eeb59,Storage - Use,Office Supplies,Storage,527.55,3,0.1,52.75,South,Karachi
+2d31db79-975f-4ea7-9068-11b827567527,2024-06-30,786a0fd4-dc58-4c94-bf63-59190cec5771,Tables - Whole,Furniture,Tables,139.57,3,0.3,-13.96,South,Faisalabad
+164aae6e-4627-4af1-a107-1310ea379532,2023-10-23,976cabd0-f1cb-4d70-88b4-de140cb3384c,Phones - This,Technology,Phones,463.7,5,0.0,92.74,East,Quetta
+0c467b5a-7a4d-4a1b-8f24-4ff6fd04398d,2025-06-01,4439fb02-0c0f-41f3-aff0-c621148eea13,Laptops - Doctor,Technology,Laptops,272.55,3,0.0,54.51,West,Islamabad
+fdec6e8c-5dce-4f81-a472-ef94d8adc818,2025-02-13,f6fa392c-5031-4916-9a49-269586d12952,Chairs - Next,Furniture,Chairs,443.8,5,0.2,0.0,East,Multan
+53757972-2784-4e33-b785-ee61fcdfb8e8,2025-01-01,32e295d2-537e-4907-8be4-062a32a6d39a,Paper - College,Office Supplies,Paper,932.44,1,0.1,93.24,South,Lahore
+8f3d17f7-22f8-4829-a197-88b1b070994c,2024-06-10,50cd2845-cd9e-4130-9e76-5ed8547081c9,Laptops - Shoulder,Technology,Laptops,557.69,3,0.2,0.0,West,Multan
+46151758-ed49-423d-aaa4-4fef2a9dd9cd,2024-11-19,621fb845-b775-4840-b48a-f2ccb4992420,Chairs - Sign,Furniture,Chairs,690.62,3,0.3,-69.06,South,Faisalabad
+eefe94ac-6d29-4f65-a82a-1728146d6044,2025-04-21,92536da6-7796-4d77-997c-4eb57f825f0e,Phones - Standard,Technology,Phones,637.94,3,0.0,127.59,East,Islamabad
+8bf2917b-a0f8-4655-938d-00d06b2114f8,2023-09-21,8164f90c-c3f6-4b22-88ab-1c9b47aaa7b5,Laptops - Today,Technology,Laptops,980.0,2,0.3,-98.0,Central,Quetta
+0cb2d630-fbd4-4933-b43b-32aef4c9cbd5,2023-10-18,572a5a53-4759-45c0-8e31-a71dfdfc7170,Phones - Allow,Technology,Phones,84.49,2,0.0,16.9,South,Quetta
+7f0b06c7-2b6a-434b-a847-ad6dc75c33b5,2025-01-28,9e2a986d-c627-4a3a-aa85-2faeb9aa5104,Binders - Simply,Office Supplies,Binders,435.49,1,0.2,0.0,South,Faisalabad
+7d06e9c2-69df-44be-aee6-156449ec254a,2024-06-04,92b191e8-a371-42ce-ac4b-eb473c755f3c,Accessories - Wide,Technology,Accessories,217.98,2,0.0,43.6,South,Faisalabad
+10d5af0a-a7e1-4a80-985e-b7847326ecf2,2024-09-29,4e5dc596-cbe6-4794-8931-e4755701db4e,Paper - Century,Office Supplies,Paper,974.1,2,0.1,97.41,West,Faisalabad
+bc1d7730-8340-46ff-9c7a-280b2b92727f,2023-11-17,3ed52b1a-9c82-42cf-a5aa-a33126e63257,Accessories - Several,Technology,Accessories,34.54,3,0.3,-3.45,West,Islamabad
+5a82b57e-c5f3-4b08-ae5f-a42bd559ce18,2025-05-05,e80d48c5-ca59-422c-bb01-23d66a95ba67,Laptops - Recent,Technology,Laptops,117.01,1,0.3,-11.7,West,Karachi
+b2e4a987-195d-4d8c-b58f-ea9b8f808bb7,2024-01-30,28d8df6b-ee7e-4637-9e24-e7bc758660cf,Tables - Town,Furniture,Tables,312.14,2,0.1,31.21,East,Multan
+5469d038-dee4-4116-b0b2-61b39dfcd0e9,2024-05-11,1086255c-f3da-4d8c-893d-8eb9e7a79f5a,Accessories - Reduce,Technology,Accessories,334.98,1,0.2,0.0,South,Multan
+20bb9ae4-2ed0-4594-a986-0ce3a96e8258,2024-11-22,d97ed937-483c-46f9-be7f-c8f055fd9009,Paper - Democratic,Office Supplies,Paper,682.72,5,0.2,0.0,East,Lahore
+f7a71217-1024-4fbf-98c7-32aa8346bc23,2023-11-03,ccd99a8f-d959-4db8-88ad-e2c221a7d059,Chairs - Among,Furniture,Chairs,584.78,3,0.0,116.96,East,Quetta
+f76ad250-2b01-4a0e-adb0-1266eeb9d900,2024-10-21,165acf25-8a6d-4909-ad13-69a7d9b4342c,Tables - Certainly,Furniture,Tables,731.26,3,0.3,-73.13,East,Peshawar
+a73ae085-3da3-4095-b4bd-fd162b9a10cc,2025-05-02,a3103795-5d30-49e1-887a-28a03680c664,Binders - Let,Office Supplies,Binders,262.18,4,0.0,52.44,West,Islamabad
+af3da6c8-3272-4461-88da-3579bb9a1540,2023-11-13,4b3ee64e-5f4c-4bd7-89f8-908030717a29,Chairs - Son,Furniture,Chairs,949.39,3,0.2,0.0,East,Multan
+528b03b9-fb1f-425f-9741-72d4f552a336,2023-12-26,64d73a81-2d84-4bac-8a17-6991a091159e,Bookcases - Tree,Furniture,Bookcases,316.19,4,0.2,0.0,Central,Multan
+15c404b8-300e-4517-a3a9-66b3aa486e72,2023-11-14,3a16e743-4e63-4990-8999-2be10b566266,Bookcases - Task,Furniture,Bookcases,136.01,4,0.3,-13.6,West,Quetta
+dd91d008-e74c-44b7-86be-d6a993ca0fa2,2023-10-04,b92dbd03-d982-4182-a320-ec0885eb1e14,Paper - Increase,Office Supplies,Paper,412.01,1,0.2,0.0,South,Karachi
+e3e5599b-52ea-4a58-a4db-aafef4b3e5c0,2024-07-27,e8a09260-723b-4f31-82fc-04e9190ba6d5,Bookcases - Property,Furniture,Bookcases,610.59,3,0.3,-61.06,Central,Peshawar
+5c32e580-bea3-4d29-81de-1048eab8298b,2024-05-22,fd1702cd-bf48-4c35-bfc4-1e665f788a9d,Binders - Try,Office Supplies,Binders,516.06,2,0.0,103.21,South,Quetta
+1af63ee4-64a9-4bc3-a40d-e9705c2addfe,2023-08-15,61a7f28d-81a0-4e05-8b38-394d790e8e12,Storage - Indicate,Office Supplies,Storage,623.07,1,0.1,62.31,South,Karachi
+d5bf6438-81a8-40c5-8340-b0b8aa9a0aea,2025-02-08,95422d83-c012-45c3-a6af-7ddda036a922,Phones - Left,Technology,Phones,34.18,2,0.3,-3.42,East,Peshawar
+49f2083b-c507-41a1-b178-2d81b1572f12,2025-08-02,df495e08-9e60-4bbc-a990-c0a3fb735e21,Bookcases - Partner,Furniture,Bookcases,579.91,4,0.3,-57.99,Central,Karachi
+17b216b3-0ed6-4ed3-b148-df26ecbb9839,2024-09-19,08608a6b-e00b-49aa-a09a-24dff422ef89,Laptops - Art,Technology,Laptops,690.75,1,0.3,-69.07,West,Karachi
+68c34b15-a072-4d8c-b603-4cfb41449b81,2025-03-30,de46dc11-7d3c-4428-a962-86ceded38e80,Storage - Arm,Office Supplies,Storage,469.9,5,0.1,46.99,East,Peshawar
+e43ec4fc-bbde-4cdc-87ca-898f69f20d29,2024-05-29,211b8ea0-d412-4023-b0e9-23917eb91314,Accessories - They,Technology,Accessories,670.9,5,0.2,0.0,Central,Quetta
+d9cb6de5-c079-4920-a4eb-4ba1947140d8,2024-03-11,764addd8-3fe8-4796-a7ee-f0e45f0ab824,Storage - Laugh,Office Supplies,Storage,432.47,5,0.3,-43.25,West,Multan
+f0a0d368-eee6-4ee5-bb70-923d99b26f7e,2023-11-01,c0cd19fd-6b0d-4fa3-adcc-d8a02f5cea58,Tables - Mother,Furniture,Tables,266.6,2,0.2,0.0,Central,Multan
+9cf98963-8011-4d2a-90e4-00e21e422ca4,2025-06-29,e463e9ba-e5dc-4ce9-a90f-6ed61e32e6a7,Accessories - Write,Technology,Accessories,445.47,3,0.1,44.55,South,Islamabad
+7dd4e142-1f2e-438b-9e68-ff12133ea5a1,2024-06-16,38825e12-899a-400e-85a5-6cd78700db60,Bookcases - Be,Furniture,Bookcases,89.77,2,0.1,8.98,Central,Multan
+b421ea28-14e8-40e5-a2b1-d5f5630db6c1,2024-03-11,0cf0f890-a588-45e9-ae5e-703dc2ff6f36,Laptops - Join,Technology,Laptops,221.81,4,0.3,-22.18,South,Quetta
+d7d96611-22f1-4528-990d-828f2354863c,2024-10-18,d16e5d9f-ba10-4a56-9f24-35c6431b8c34,Tables - Finally,Furniture,Tables,71.64,4,0.3,-7.16,East,Faisalabad
+d063570f-3be1-4604-8806-c1f810d64d38,2025-05-26,4c8ae7aa-0119-487e-8bf5-836dc6615db1,Paper - Out,Office Supplies,Paper,482.21,3,0.2,0.0,Central,Faisalabad
+12ee5e33-73ea-4dad-b4b8-4eb3dd5a991a,2024-11-04,b044fdd6-9edc-4d7b-913b-4fe0ab247067,Bookcases - War,Furniture,Bookcases,750.04,5,0.1,75.0,Central,Karachi
+159d2bf5-8d28-4cd1-a677-ee98236f6b8d,2024-07-21,d32235f0-c38b-4781-9820-c44372327244,Tables - Likely,Furniture,Tables,490.79,4,0.2,0.0,Central,Multan
+1e112174-464d-42e1-ab7e-52fa5bca3f54,2024-04-25,6ef966c2-3689-4bd7-a7db-f6a03df81e50,Accessories - Mrs,Technology,Accessories,920.35,5,0.0,184.07,Central,Quetta
+0ab1b5d8-159c-48ae-809b-27de149fe9a8,2024-09-19,06e7f81e-6ef3-4e28-9110-a4814e06a601,Storage - Unit,Office Supplies,Storage,36.83,4,0.1,3.68,Central,Karachi
+78b91ad5-fcf5-4d78-8476-957a836e038a,2024-03-21,5ee5dbfa-d723-4254-b46f-c6ae693f8654,Accessories - Wrong,Technology,Accessories,385.31,2,0.3,-38.53,South,Islamabad
+d49ec605-fc02-44de-9153-b657f6ae9a05,2023-10-21,2764876e-67ab-4e26-afd0-7c2298826e68,Tables - Head,Furniture,Tables,754.49,4,0.2,0.0,East,Peshawar
+809e84ef-6f83-4df1-a67c-ffafdbd2a7c5,2023-08-09,e56a5e92-e4bf-42b2-9b2e-300c34540c69,Laptops - Artist,Technology,Laptops,544.02,3,0.1,54.4,East,Faisalabad
+25d9b4fc-27ce-4930-bc22-e8ed918faf78,2024-11-14,9f6c81e4-76fc-44c3-839f-f1df5e2013dd,Binders - Building,Office Supplies,Binders,756.69,2,0.1,75.67,East,Quetta
+5c5c6469-d798-42bc-b387-bd2500d30dc0,2024-06-28,c4dcc4ae-c24d-41b8-aa47-ab3c8bcadf98,Phones - Office,Technology,Phones,134.96,1,0.1,13.5,Central,Multan
+c89d0081-ee9b-46bc-9424-76694ae9db8a,2024-05-07,f777eec7-4ab8-4cc5-9053-2c3ca42761ed,Tables - Billion,Furniture,Tables,176.11,5,0.0,35.22,West,Islamabad
+02020cae-50ec-4565-ba83-ff0fc485c641,2024-08-25,5aab5d8d-9a8d-4114-ac20-06ef258a4556,Laptops - Between,Technology,Laptops,35.42,3,0.3,-3.54,Central,Multan
+ba5c1172-33d4-42c7-b20b-9e87dcbba0fb,2025-02-07,9df390a5-a63b-4550-b392-c4ffa709ec78,Phones - Collection,Technology,Phones,596.18,2,0.0,119.24,South,Faisalabad
+d3e487d3-daff-4091-a519-08a972249bf5,2023-10-12,17490a5a-5b13-42d3-847e-def2ce0a779b,Storage - Plant,Office Supplies,Storage,807.47,5,0.0,161.49,South,Quetta
+32e4e7de-5426-40da-afb6-2926d3971552,2024-04-19,e0c827e1-8658-4a7c-9cd5-38ed51f3a6cd,Bookcases - Floor,Furniture,Bookcases,376.87,5,0.2,0.0,East,Faisalabad
+3e6d0fd0-ac31-4567-9013-7561f7501bb1,2023-09-20,701e62f7-e4bd-4dd8-98be-cb3fcd58a279,Tables - About,Furniture,Tables,114.48,3,0.3,-11.45,West,Peshawar
+1559fd6a-a475-45e6-a672-45ee33e683f3,2024-05-04,cdfb8ff1-4a32-4c90-8c12-2f5bbd625055,Laptops - Item,Technology,Laptops,526.53,3,0.3,-52.65,Central,Peshawar
+90dae69c-ec83-421c-a8fe-c4dd6502587d,2025-07-07,c6b73832-5428-401a-a708-927e8db26bde,Storage - Security,Office Supplies,Storage,275.71,2,0.0,55.14,South,Peshawar
+f0d1aeb9-11e6-4d40-9433-77ad00f88c97,2023-09-17,bbf61f0d-a85c-4bf0-aaa0-c08a6934a836,Accessories - Chance,Technology,Accessories,574.15,4,0.2,0.0,East,Peshawar
+d3c089f3-1ecd-48e9-b565-7e87c9c2174d,2025-03-06,8652b42d-9182-4376-b767-872bbfa02e80,Chairs - Policy,Furniture,Chairs,492.67,3,0.2,0.0,South,Islamabad
+d317fa06-bb96-492e-9927-cbedabd92887,2025-03-25,b36fa426-794c-4616-aec6-c8abd2580484,Storage - Middle,Office Supplies,Storage,881.31,5,0.0,176.26,West,Lahore
+19f7db73-3074-4753-a95d-7f665d4b12c4,2025-01-28,1c4629fa-79a4-4c1c-9679-29ed370f4165,Laptops - Town,Technology,Laptops,412.36,5,0.1,41.24,Central,Multan
+4fd8ca74-4ab1-4f1b-a352-bcebda8b56f9,2023-09-26,1eb2d516-2512-4815-acc6-617cc71bcd23,Paper - Effort,Office Supplies,Paper,453.69,1,0.0,90.74,South,Karachi
+7f3367e7-62ec-4093-8a25-14f1a1f8a923,2023-11-10,662ed1bb-9f69-444f-a6cc-f996a5eb74f6,Bookcases - Go,Furniture,Bookcases,250.87,5,0.2,0.0,Central,Quetta
+8df13407-2731-4697-9739-a688254675ad,2023-08-31,cee74eae-ac75-451e-b015-db5c6f7346cb,Paper - Model,Office Supplies,Paper,431.25,5,0.2,0.0,South,Multan
+d4252701-fc2e-436c-b944-9494f8f560f2,2023-08-11,72415efa-a395-46d8-a775-57a100fd1202,Tables - School,Furniture,Tables,313.56,2,0.0,62.71,West,Islamabad
+07ea5cb6-3416-4a76-b6ac-c87c4f9535e2,2025-07-14,91094ea7-205b-411f-afdf-befe74121e7b,Laptops - Simple,Technology,Laptops,540.51,2,0.1,54.05,West,Multan
+fee03c7a-7767-4d68-8f5b-08b289b546a2,2025-06-05,9fe92c8d-bafe-4a87-9d77-1a0f669de8ab,Tables - Training,Furniture,Tables,727.34,5,0.2,0.0,East,Faisalabad
+d0ce5792-e589-4667-ace0-b44decd7526a,2025-03-21,53b84b06-1e89-44c9-b2e3-500cd00bfe30,Accessories - Pm,Technology,Accessories,235.21,2,0.2,0.0,East,Multan
+314488a6-2b5c-4d91-9df5-2427f2d58b6e,2025-01-04,d5a928f7-c66c-49c2-9f1c-ade36bc6a338,Binders - Pull,Office Supplies,Binders,281.57,1,0.2,0.0,West,Multan
+4f39eb14-74ba-434b-9cc4-4d9601bef109,2023-08-22,2353ece2-b70e-4e47-842d-46ce106c54f5,Chairs - Human,Furniture,Chairs,873.99,5,0.2,0.0,Central,Peshawar
+c19a8b9f-bfb3-4607-a7bf-624ac3f027de,2025-07-22,75a133cd-2cec-40f5-a665-2323ba1b0fcd,Tables - Listen,Furniture,Tables,192.52,1,0.2,0.0,Central,Lahore
+db2fed14-5152-45f6-93f5-1bc548f46809,2025-02-08,94ae9682-3850-46b4-b236-3f9e1f286dee,Accessories - Several,Technology,Accessories,496.83,5,0.0,99.37,West,Karachi
+96a5f78d-09d9-4789-8301-f1ae49990d8d,2023-12-16,abde46c1-5765-4f1a-9d56-594fa24ebb43,Paper - Why,Office Supplies,Paper,94.33,2,0.0,18.87,Central,Quetta
+dcad32bb-78fd-4db3-a433-73b3031b1f8e,2025-01-01,a9b1dba4-ffc1-4f1e-ba75-32672b8d284b,Storage - Expect,Office Supplies,Storage,233.43,5,0.3,-23.34,Central,Peshawar
+bcf1a252-3a53-448d-b30f-99aac303e16c,2023-11-13,9552f098-5487-481b-a137-c3d7f574430c,Bookcases - Dark,Furniture,Bookcases,990.13,3,0.0,198.03,East,Faisalabad
+3fba44e3-cc06-42fd-a3bc-40b5d5f14aab,2025-04-10,38d6d0cb-34b5-4fa6-b5aa-cda279a882a9,Laptops - Government,Technology,Laptops,218.91,1,0.1,21.89,West,Karachi
+7843fba8-b308-4ce5-9734-f2b12079044b,2024-12-25,ab6e2ee6-0b8c-4979-8b39-6b7bf47ec010,Binders - Share,Office Supplies,Binders,164.97,4,0.3,-16.5,Central,Islamabad
+9f34a4d8-8040-4fff-b14e-334ad7d9816c,2025-04-22,3ae19ffc-0b86-4160-bd53-f61f6f2f51da,Phones - Poor,Technology,Phones,295.22,3,0.3,-29.52,East,Multan
+7ac2cf3b-9a48-4904-9dcb-a5b4c70204b9,2025-07-16,2332e170-3f5a-4b7a-9416-b33fd735600c,Accessories - Body,Technology,Accessories,789.95,5,0.1,79.0,Central,Lahore
+c7a0940a-5ceb-41b7-81df-98643b2e0815,2024-02-12,de1d9e52-e670-4204-84f5-eb44b524dcf6,Binders - Bill,Office Supplies,Binders,651.16,3,0.1,65.12,East,Lahore
+f4fdc053-12a7-436f-9d35-75adc58cec6a,2024-08-26,768f524f-aa62-4f82-8901-dc1c7da5974d,Accessories - A,Technology,Accessories,599.09,5,0.2,0.0,Central,Lahore
+ac2d7f66-e365-468b-9ee0-ce1c1da0a4a8,2024-06-14,9d0623de-1033-482c-a037-fce008bd3b28,Bookcases - Another,Furniture,Bookcases,311.05,4,0.2,0.0,Central,Peshawar
+96313bd5-48ea-429c-b569-bb34ad16c345,2023-10-06,352319a2-8c49-4624-8bcf-47beecbb05ef,Laptops - Summer,Technology,Laptops,49.46,4,0.2,0.0,South,Lahore
+4936c8ec-e6b6-4e1a-82c7-f38c1322106c,2024-07-16,596be557-151c-4e12-80ff-f83ed835e523,Phones - Personal,Technology,Phones,962.29,5,0.0,192.46,South,Quetta
+9b7fec3b-3d3a-4bbc-80ce-376d8efb9f20,2024-06-18,3d97d8aa-4734-47b5-a0db-5cd0a831e4ec,Phones - Scientist,Technology,Phones,475.8,4,0.2,0.0,West,Quetta
+12796279-def9-4d86-b6b2-53ee0e7e6729,2025-04-25,63c3e9c5-110c-44b8-b99e-38dfcaa96306,Bookcases - Exactly,Furniture,Bookcases,816.1,1,0.3,-81.61,South,Peshawar
+e67f7337-0b98-4b4d-a261-9bb74b726bf6,2024-03-20,c4bc5f96-2e4f-4eff-9025-f4b909d3dff7,Tables - Scientist,Furniture,Tables,673.43,2,0.2,0.0,Central,Multan
+e4626e04-8170-4736-abb5-d41432e58431,2024-11-12,f30094fa-3512-4b4b-b38b-ed5e53d06c67,Tables - Far,Furniture,Tables,665.96,4,0.0,133.19,Central,Lahore
+921b2f08-f90b-4a05-8e4b-dc0d864348db,2024-06-22,ef4d5ac7-3b14-4590-95bc-ef998c9ada27,Tables - Beat,Furniture,Tables,330.04,4,0.0,66.01,Central,Peshawar
+d3d9e1fb-aee1-464a-811a-7547f89f0257,2025-02-18,8da3a3d1-2bae-4aac-9143-1e66e1968a1d,Phones - Election,Technology,Phones,523.25,5,0.3,-52.32,Central,Faisalabad
+de036c9c-5bcb-47b9-8b70-6e17180382d0,2024-08-15,2aa0dbab-327e-468c-bce0-eef6421a1fa6,Phones - Education,Technology,Phones,274.39,2,0.2,0.0,Central,Multan
+c9d67f8b-f0fc-4486-8847-4d5ade10044a,2024-12-18,f528e00e-13a2-4514-9122-751e16c2aee4,Chairs - Republican,Furniture,Chairs,38.58,5,0.1,3.86,West,Islamabad
+93845277-808a-49a4-802c-7e123059a4a6,2024-01-20,3127b364-9572-4f77-9906-996211ed5eea,Binders - Cover,Office Supplies,Binders,556.73,1,0.1,55.67,East,Peshawar
+2a64dd7d-dc9f-490b-bc21-d0b5a99c8e5f,2025-03-22,6cf4c03a-3379-4071-8c75-3b6a7438ae01,Laptops - Like,Technology,Laptops,833.82,4,0.2,0.0,South,Peshawar
+e47c4aaf-e665-458a-8a1f-f43d6c20df0e,2024-01-19,c14fe41e-8dbf-4940-9382-1800f2178d2f,Tables - Serve,Furniture,Tables,251.29,5,0.1,25.13,Central,Karachi
+3fbfa926-6194-41bf-8a82-ad555fd185e8,2023-08-11,8d668edc-ef58-4caf-8fb4-c286b88922ad,Storage - Color,Office Supplies,Storage,748.83,2,0.0,149.77,South,Faisalabad
+75a5945f-3bfe-4e15-9033-e5eaaf6f3185,2024-06-07,3f1abc8b-0ed9-428d-982d-ac42e8a7526e,Tables - Discuss,Furniture,Tables,934.91,5,0.2,0.0,East,Islamabad
+7c8f69c3-a4a8-467d-b3a3-19f5582cd47e,2023-11-09,f32af559-b456-49fa-b5a0-f1f71c0964de,Paper - Score,Office Supplies,Paper,839.1,5,0.3,-83.91,West,Peshawar
+e50237dd-bb55-4121-b64b-d7f5bdd824c9,2024-02-08,60bb0aa5-e239-4e54-9463-7b303e9e9de6,Paper - School,Office Supplies,Paper,351.67,5,0.3,-35.17,Central,Islamabad
+e3109024-5d10-4a9b-af8a-fe402bad2abd,2024-08-01,36934c97-9784-42b0-af42-b145bf960e7f,Laptops - Themselves,Technology,Laptops,246.42,4,0.1,24.64,Central,Lahore
+0f687f44-f7ae-46f2-ab05-69eb4698734d,2024-07-07,796a2663-1c6e-44a6-98b4-adf0ecab9ddb,Bookcases - Day,Furniture,Bookcases,478.25,4,0.3,-47.82,West,Peshawar
+4b2b8136-05ac-4cae-aa08-4123b413f66b,2025-04-01,d75194e1-5782-4771-a395-68fbb42e06be,Phones - Heart,Technology,Phones,507.27,5,0.2,0.0,East,Faisalabad
+d4e8ad8d-b70e-4670-9d19-015553de7467,2023-11-28,4d4ee95b-9884-4471-8f85-e2c891d91f3b,Chairs - Safe,Furniture,Chairs,530.69,4,0.0,106.14,West,Peshawar
+0c0ee4f5-d31b-4507-8514-83850e07e59d,2023-12-20,bf0feff0-2a94-4b05-bb43-9d457155afe5,Binders - Deal,Office Supplies,Binders,84.08,3,0.2,0.0,Central,Multan
+e2051ed0-495f-449a-b75c-3a8427531be0,2025-07-20,b43ddcdf-04fa-4b6f-961c-1553ee4d007e,Accessories - Store,Technology,Accessories,853.82,5,0.3,-85.38,South,Multan
+41006142-173e-44ee-b467-dd47bf7ffed4,2024-08-14,3a573ef9-6e87-4ec6-a5f7-54fda271e45a,Paper - Manager,Office Supplies,Paper,873.66,1,0.0,174.73,West,Multan
+e47a250d-2b63-43cf-9d70-dcf56c96d38c,2024-06-13,f13b17c7-85ce-4b01-9171-22138a0dee72,Paper - Where,Office Supplies,Paper,997.45,1,0.3,-99.74,East,Faisalabad
+22c2fba7-2b91-445d-b72e-23b64ed2dafb,2023-10-01,4ec9fda2-904c-48f8-9af2-dfd34bbc1c58,Storage - Person,Office Supplies,Storage,873.85,4,0.1,87.39,South,Lahore
+8efa73c6-64b6-433a-bc8b-6a7e69f62616,2024-10-21,b9e586f2-c3cd-43c7-a640-f1b3afe29f3a,Accessories - Media,Technology,Accessories,798.18,3,0.2,0.0,South,Peshawar
+d3fd74f5-14e4-425e-85e6-bf1601aa9457,2024-12-27,266798c6-c9cd-4b92-8209-397caf4d2f48,Phones - Research,Technology,Phones,535.85,5,0.1,53.59,West,Karachi
+b7508343-672d-4563-b13d-9f194cba5993,2024-10-01,a5bba05b-a2fa-414f-87eb-3d2b368244c5,Laptops - Institution,Technology,Laptops,872.13,5,0.1,87.21,Central,Quetta
+e866a2fc-7aa8-421f-a942-9b1555d7419e,2024-04-14,9524d6e8-a0fc-4f3a-85c2-f7de7e7f3b8a,Phones - Inside,Technology,Phones,466.54,3,0.3,-46.65,South,Multan
+fb7e2032-43e2-440b-b900-706b060f69cb,2025-06-21,d594af3a-54f4-4021-a70e-eba17712c6f7,Accessories - Positive,Technology,Accessories,902.2,5,0.1,90.22,East,Peshawar
+e341cc7d-95d0-47cf-97f0-6039714d3485,2025-06-23,b8eaf586-98b7-40a5-b51d-cad5ea6c84fb,Bookcases - Mention,Furniture,Bookcases,306.16,4,0.2,0.0,Central,Faisalabad
+c38cbc04-464b-4ff0-85cb-b8ab265ac370,2025-01-25,7aa23408-7a22-41e3-b5df-5cfdfd125083,Chairs - Off,Furniture,Chairs,999.38,4,0.0,199.88,West,Peshawar
+87385ac6-4204-448b-9a1c-9c2a0410c422,2024-11-21,ec0c19c9-7947-4109-a5ee-62b6a4ca9d58,Paper - It,Office Supplies,Paper,579.06,3,0.0,115.81,Central,Islamabad
+84e5fd3b-3887-4761-b4dc-26381f0b2376,2024-09-04,aad9d289-9577-47e3-8884-3585b15c3aec,Laptops - Dinner,Technology,Laptops,866.42,1,0.3,-86.64,South,Faisalabad
+0a323597-78dc-42ed-bd3b-d8117db4ec0a,2025-07-18,47109312-b888-4032-96c3-360e9327c2e9,Laptops - Institution,Technology,Laptops,803.91,2,0.1,80.39,South,Multan
+184479e7-4d10-40d5-a44c-8768a19fdd4a,2023-12-23,0d1832a8-f78f-4dbd-9069-ebe4aa912db5,Storage - Mention,Office Supplies,Storage,684.05,2,0.0,136.81,East,Islamabad
+fbc559d3-d3ad-4a0e-9feb-239dd6e83905,2023-09-21,f77d6f8f-1478-42fd-bc88-aa7bb4210475,Chairs - Peace,Furniture,Chairs,583.78,2,0.0,116.76,South,Islamabad
+153a530f-3ba6-477e-b951-0781023bb087,2024-03-24,660af75b-b6a2-4b9c-ad32-b3c7a61e00d0,Paper - Center,Office Supplies,Paper,183.88,2,0.2,0.0,South,Faisalabad
+9519f115-2c69-4a8b-a25b-1359eca67056,2024-03-22,49edd52b-0274-4291-a3ea-dea7c4a5be78,Accessories - Different,Technology,Accessories,914.91,4,0.2,0.0,South,Faisalabad
+5ac7285d-559a-4393-b742-9362f25712ba,2025-02-03,881797b4-6927-432b-a102-3d972aa9b149,Accessories - College,Technology,Accessories,963.26,2,0.1,96.33,Central,Faisalabad
+5474b218-b1af-4a38-ba1d-90011aa130cd,2024-11-24,3964d4f7-1d65-4013-89ea-c580d3487b68,Paper - Environment,Office Supplies,Paper,99.4,4,0.0,19.88,South,Quetta
+faac1fbd-2811-4ea2-b282-ff0e2f189d22,2024-02-11,452d59f9-1c6d-4df6-bd8c-eedfee7aac73,Accessories - Far,Technology,Accessories,374.9,3,0.3,-37.49,South,Lahore
+b86dda11-fa43-4648-9d3c-bcc37d383a01,2025-07-01,241c67f5-3bc7-48c3-b5bd-fb8d2d0653fa,Binders - Until,Office Supplies,Binders,476.76,5,0.2,0.0,West,Multan
+f3e09037-f069-4fe4-81e6-09d2a1363fa3,2024-10-30,cd6b6aad-8217-4478-af57-33ad735f6969,Laptops - Whether,Technology,Laptops,825.62,3,0.3,-82.56,East,Karachi
+b22d94d6-85ad-49fe-bf57-963787f64ad9,2024-10-26,af310c4a-99b8-4e3d-8b18-8755b4cc7eca,Phones - Million,Technology,Phones,311.32,4,0.0,62.26,East,Karachi
+f21112e6-011b-437f-bef2-a8f22e80ffa6,2024-11-08,4cef4dc8-bbad-4c3a-96bb-f30a3643e21f,Binders - Purpose,Office Supplies,Binders,394.76,3,0.3,-39.48,West,Peshawar
+ef28f393-e5b0-4ed9-9f87-338010151e9a,2023-10-10,bc127996-329a-48db-a9b0-74b1109f403e,Binders - Within,Office Supplies,Binders,835.36,5,0.3,-83.54,South,Lahore
+cf1b2937-99f3-4937-822d-c0c4106d0ebb,2024-09-30,33751973-52e3-4853-9798-fec202c3abdb,Paper - Around,Office Supplies,Paper,225.1,4,0.1,22.51,South,Lahore
+32547a31-9cc2-4d19-9192-56a71e7dae8f,2025-07-02,3f0a0870-9e0e-4e52-bbc3-dfcfa932eacc,Paper - Sport,Office Supplies,Paper,549.02,3,0.0,109.8,Central,Islamabad
+a8e5c8d4-6cb4-4ee6-898f-6eaea99b4413,2025-05-19,4c53aacf-cda4-4e62-8940-2ee275d33496,Phones - Arrive,Technology,Phones,949.52,4,0.0,189.9,West,Multan
+d72d7348-01e3-494d-8ee2-c31279705184,2025-06-28,c8eba04f-d09f-4df5-9a99-486f0dccdf77,Storage - Include,Office Supplies,Storage,971.38,1,0.2,0.0,West,Karachi
+c5cdb3a5-da59-4eba-9a4f-2c7e3d451e1b,2024-04-30,74cf4047-770f-4ef8-9072-5a02aa7c74ff,Binders - Back,Office Supplies,Binders,77.92,5,0.1,7.79,West,Faisalabad
+ef95c1c3-1f47-423a-a39d-61e6ea160bbf,2025-03-24,ca7713ca-1a65-42a8-88e1-b928ab4ffcf7,Accessories - Common,Technology,Accessories,776.62,5,0.0,155.32,South,Faisalabad
+9772f4dc-9b58-4aca-83bf-4a1e9c946f8c,2023-11-10,14442e10-042a-4d5c-b593-546719c4e238,Phones - Success,Technology,Phones,544.81,2,0.0,108.96,East,Karachi
+7d235dd8-9744-4a93-9d68-a8d7252b7dc9,2024-02-22,a16f02ed-35dc-4cb2-be97-5213b1b0be45,Accessories - Huge,Technology,Accessories,792.08,2,0.2,0.0,East,Karachi
+6bc4deb0-1b31-4132-9a38-0097100c9155,2024-11-25,aa8eded4-154b-47d5-9c3f-b082b69ecd0b,Chairs - Class,Furniture,Chairs,135.49,4,0.0,27.1,East,Peshawar
+d505e327-8205-4992-b266-1f6f4cbc3dee,2025-07-16,0ae6aaa0-56e0-4181-87b1-65062f1d2ae8,Tables - Help,Furniture,Tables,518.11,1,0.3,-51.81,West,Quetta
+433cc14f-f867-4794-9669-cc84f54afea9,2024-11-18,1ec25dc6-b6e5-4d8e-9a1b-2d0f4edeadbe,Laptops - Develop,Technology,Laptops,785.39,5,0.2,0.0,Central,Multan
+fcd302ef-0340-4591-a056-d62b418ee84a,2024-04-20,64e83221-4049-4033-b0c4-c89073764481,Phones - Need,Technology,Phones,998.6,4,0.3,-99.86,East,Peshawar
+3f556ae2-521e-4b3f-a311-4e96ed6cb590,2024-09-02,dbd6a82f-fbf9-43c0-b02e-3ac054df7bc8,Paper - Civil,Office Supplies,Paper,82.76,1,0.2,0.0,West,Lahore
+988033cf-5aa7-4dde-911d-460714966a4d,2024-10-18,625bdb3b-58c7-46e9-a5be-e5b670c050c0,Accessories - Language,Technology,Accessories,628.07,5,0.2,0.0,Central,Quetta
+268b1d14-9b14-4ea0-95c6-2b7383a314d5,2025-03-03,fd018572-f62d-4d65-a834-6f350ba14b7b,Paper - We,Office Supplies,Paper,459.18,5,0.3,-45.92,East,Faisalabad
+be55932d-b14c-4526-9287-555a703f17b5,2024-09-12,10412873-029a-4873-a599-3b9c1fbda94c,Binders - Level,Office Supplies,Binders,854.26,5,0.1,85.43,Central,Peshawar
+b7e864a7-c277-48a7-ba13-a154fce379b9,2024-01-24,a6b0ea52-74cb-464f-9964-a3e6df0a1b01,Accessories - Toward,Technology,Accessories,345.54,4,0.3,-34.55,Central,Multan
+fbc99455-a487-4753-b084-e2e68da8cb7d,2023-10-19,d8246254-b728-4107-9ce8-6d81e67c890a,Accessories - Year,Technology,Accessories,432.5,3,0.2,0.0,West,Multan
+621bd8c6-f395-4b06-8cfc-6b0c4c1f53b5,2025-02-08,710924a2-9517-4887-ab7b-b432ed52ba8d,Chairs - Manager,Furniture,Chairs,100.31,1,0.0,20.06,Central,Lahore
+8bc25b7b-3dfd-4e01-8ee1-ce31c66c8224,2024-12-20,ed53e9af-6f51-42a5-bcec-68fe742e093d,Storage - Point,Office Supplies,Storage,378.92,2,0.0,75.78,South,Multan
+09a87517-6257-4c06-a3ba-8c3b0f32b472,2024-02-27,7c8baec9-8345-4499-a067-51aecaa4e66c,Accessories - Hand,Technology,Accessories,360.06,4,0.0,72.01,South,Quetta
+3581db08-0dca-449f-89d7-9738fe8e5bea,2024-09-04,f2e2c244-09ba-46fa-ae83-ba5d8748f751,Tables - Girl,Furniture,Tables,112.56,5,0.1,11.26,West,Multan
+352352bd-0c8a-4d86-9dc4-3939719e65b9,2024-03-03,1c6d1fc6-3b15-4ca0-acca-762249cac5da,Chairs - Case,Furniture,Chairs,848.8,3,0.2,0.0,East,Faisalabad
+16dbf92e-4b39-4a4b-ae25-47c889791848,2024-12-11,c1cfcbdf-e54c-44bb-b567-7a611c0c75fe,Bookcases - Paper,Furniture,Bookcases,233.9,4,0.0,46.78,South,Lahore
+bd7d3fad-797b-46bd-80c6-e0e86465946e,2024-04-29,debd1d16-047d-4c25-b25e-9740617e6df3,Accessories - Plant,Technology,Accessories,705.67,3,0.2,0.0,South,Lahore
+df8a8c76-62a1-45c1-a056-a8104ceefd2f,2024-04-26,3cdb75c9-a079-4c09-a782-43563c7bb388,Phones - Activity,Technology,Phones,570.66,4,0.0,114.13,West,Multan
+69186a96-3690-41a1-abdb-463857730551,2025-04-30,02bb4310-0f9c-4ec2-9e0b-c6e9c59ae8d3,Binders - Certain,Office Supplies,Binders,100.84,5,0.1,10.08,Central,Peshawar
+0467ee57-7fe2-4fb0-87bf-101aa3067692,2023-08-04,644d2052-67ed-4b72-94ab-860c42aaa358,Tables - Think,Furniture,Tables,165.84,3,0.2,0.0,East,Lahore
+a75be5e5-7efd-4e6d-830e-409c8f65a9af,2025-03-26,11a1efef-92f4-4192-9b93-f65d983f9309,Phones - Ask,Technology,Phones,756.89,1,0.0,151.38,South,Peshawar
+9254b952-119c-4996-9bf2-e694debc85df,2024-09-07,158b775f-5b72-45f6-abc7-8dac7c8e74a5,Paper - Return,Office Supplies,Paper,490.81,4,0.3,-49.08,South,Karachi
+f04a2192-cdcc-46d1-99bc-fb83268bd395,2025-01-24,2a5cea1c-4656-4acc-8ba2-60bdc48a5ae6,Binders - At,Office Supplies,Binders,351.72,1,0.2,0.0,Central,Quetta
+fd257ad0-70a8-4057-8ae3-f13bdd45898f,2024-11-12,f0a107e2-72df-43c4-a431-89aac90d52f3,Paper - Fire,Office Supplies,Paper,54.96,4,0.0,10.99,East,Karachi
+d5839f30-4724-4c37-b231-778d12c70030,2025-08-01,47cd98c1-639d-49be-9e8d-5a5923246913,Chairs - Land,Furniture,Chairs,769.68,3,0.2,0.0,South,Lahore
+4ca44861-735d-4b2e-acca-96d66c00e7f5,2024-04-09,9c31d52e-c494-4e7e-b70b-1ccbd4227454,Accessories - Traditional,Technology,Accessories,749.54,2,0.1,74.95,Central,Quetta
+895687ea-059d-4fe1-8221-390662e9a075,2024-03-04,855efdef-d658-4488-8fa0-fa5e6573961a,Binders - Ask,Office Supplies,Binders,505.26,3,0.0,101.05,Central,Faisalabad
+2e2d4509-9865-4100-ac4f-b3f5c2f700ec,2024-12-08,8df5aaf0-d67a-4718-a514-936175583141,Binders - Simply,Office Supplies,Binders,441.86,4,0.0,88.37,South,Quetta
+1bca2e8e-84ff-4ab1-8cc2-075ea2d2da28,2023-08-16,76dfb1fa-82d2-4ce4-a44b-9932fdf63131,Bookcases - Because,Furniture,Bookcases,410.38,4,0.2,0.0,East,Peshawar
+1a60df74-01cf-49c8-80c1-82741859d19d,2023-08-25,d377d951-ccf7-4a11-ba0a-1eaa839d84b4,Accessories - Some,Technology,Accessories,180.15,5,0.3,-18.01,South,Lahore
+f75072c0-49a0-4cec-b71d-fa63cab2d1c3,2025-03-21,d439d8ce-85e0-4a5b-b36a-54ceaff392ba,Chairs - City,Furniture,Chairs,250.88,5,0.3,-25.09,East,Peshawar
+04e0622b-b1b5-4fad-bded-9bd4db6be555,2024-12-25,79ecc1fe-3219-498f-bb31-2302935dd8fa,Bookcases - Great,Furniture,Bookcases,346.12,3,0.1,34.61,East,Quetta
+46be8495-fcf1-4af9-a201-aeac14934e38,2025-06-28,4d20917b-de02-43dd-b70b-d7e6a2912908,Binders - Reality,Office Supplies,Binders,535.3,2,0.2,0.0,South,Multan
+2fd5c7a5-a464-45a4-8626-cca134fe9201,2025-05-07,e76ef604-8a0e-4fd6-909c-14f97a217816,Binders - Difficult,Office Supplies,Binders,243.91,2,0.2,0.0,West,Karachi
+db80aca3-8502-4a19-982e-1c3cd0e92449,2025-07-18,0f5c82f9-2e47-4ee0-ab36-d9e44e388f7d,Binders - Economy,Office Supplies,Binders,762.61,1,0.1,76.26,Central,Peshawar
+53e4d7d0-7a65-4006-82cd-fe4e66260d8d,2024-02-11,7413289c-8d00-4378-a3d5-dcd58e4244eb,Storage - Second,Office Supplies,Storage,454.42,5,0.2,0.0,South,Karachi
+1002683b-43c5-4dd4-a2ec-a81fc952de8e,2025-01-30,8418e627-23d4-48ba-9b8a-5c08bfb5d2d2,Chairs - At,Furniture,Chairs,474.23,3,0.2,0.0,East,Islamabad
+bc3109dc-1440-4d75-8fd6-39d5d3fabb05,2023-11-17,b1d6cb41-424e-447e-bd08-8ceebff36f05,Binders - Bed,Office Supplies,Binders,317.3,4,0.0,63.46,East,Islamabad
+6cb761b0-d368-4ba7-bde9-ceedcb455253,2025-06-23,420152e6-4254-4913-901c-a2637fd7eb1d,Chairs - Entire,Furniture,Chairs,648.22,1,0.3,-64.82,Central,Quetta
+0454df00-5148-42c4-b112-fb35de6cd5cb,2025-07-09,c7cca38e-1f03-43a7-8bf1-f8eaa9ed0169,Storage - Personal,Office Supplies,Storage,896.92,4,0.1,89.69,South,Quetta
+3eb5898d-0d9d-48eb-85df-991506ae8954,2024-12-05,3ef7244b-47bc-48d0-aae5-4441e480fa97,Bookcases - Occur,Furniture,Bookcases,159.35,1,0.3,-15.93,East,Faisalabad
+8c2f8cea-99b7-4058-8112-6bc397c85643,2023-09-11,19a05f92-2f13-4d13-bdb4-aa5b6044e7e0,Bookcases - Appear,Furniture,Bookcases,93.49,2,0.0,18.7,West,Multan
+a8a15c5f-ea2e-4a83-a33d-c6ae8670055c,2023-12-06,d2774b5d-97e6-4fb4-bffe-071b840f1f4b,Tables - Often,Furniture,Tables,528.83,5,0.1,52.88,South,Islamabad
+36461db3-2cfb-47ef-b98c-5844701a8758,2024-04-06,6dd34719-a7ae-4917-8e4e-b41c9489ff33,Tables - Share,Furniture,Tables,414.68,3,0.0,82.94,South,Lahore
+43bed209-9817-4033-b3eb-aeec2f754437,2024-03-04,38024785-9228-4119-83fd-f0d5e20dcb88,Chairs - Century,Furniture,Chairs,562.38,4,0.2,0.0,South,Multan
+360e50b4-87ce-404e-8650-6d17dfce2080,2024-11-18,5e481d7f-1284-4cbc-92fb-b76a2751e7e9,Storage - Heavy,Office Supplies,Storage,874.55,3,0.0,174.91,West,Islamabad
+f8bb5676-78b8-4ef0-9e7e-03c00fe14716,2025-05-27,ca79b1a3-41e7-4c43-887c-4e6577d664c4,Bookcases - Close,Furniture,Bookcases,701.5,4,0.1,70.15,East,Islamabad
+36ac7b8f-7fd8-4c18-9250-c680b8f53a11,2024-04-14,5b423c37-5bc0-4c2f-83e1-a2195b2758e9,Paper - Rate,Office Supplies,Paper,647.06,3,0.1,64.71,East,Multan
+a8c8b5fe-d528-43bc-be18-c94e4608017a,2024-03-12,94107f44-e57b-46fe-b9f8-b388fcbdae31,Paper - Fear,Office Supplies,Paper,513.4,1,0.2,0.0,South,Karachi
+f151fbf2-244a-4570-99b4-abf828a8d629,2025-07-07,777c86d3-feb2-4074-bfb3-41229fe299cc,Accessories - Sense,Technology,Accessories,948.19,4,0.1,94.82,West,Karachi
+bc57c5af-645e-446c-be56-09881fd136ab,2025-04-27,491148f2-e5aa-4196-87c8-c7a9e303f72a,Phones - Itself,Technology,Phones,302.83,1,0.0,60.57,South,Faisalabad
+1e1f8b22-4fa4-4be8-b818-50795a079273,2024-06-17,88fef007-59d1-4fe2-8d27-f3c802eb29c1,Binders - Now,Office Supplies,Binders,601.27,2,0.1,60.13,West,Faisalabad
+af0d14e8-4708-477a-8740-ff7b50a42b79,2024-03-04,6a52c9d6-992e-49ee-b43b-7dd85803a20b,Storage - My,Office Supplies,Storage,810.95,2,0.3,-81.09,East,Peshawar
+67b431cb-1d07-41e7-8041-e93a84be21f9,2023-10-04,03266b10-ac01-4957-bf19-06c9c4c1f38f,Bookcases - Operation,Furniture,Bookcases,722.39,4,0.2,0.0,Central,Karachi
+fb1503f0-5dd2-47a5-97e1-ada4775e1ce4,2025-04-30,4be157b5-bb56-4f2e-ad50-931fef89ccb7,Binders - Rather,Office Supplies,Binders,316.37,4,0.1,31.64,South,Multan
+b0847d75-c070-4c8f-a29a-0b58d2c8388c,2025-06-05,6726ef0e-3f93-437b-a710-3cea30de3da1,Paper - Before,Office Supplies,Paper,467.06,3,0.3,-46.71,Central,Karachi
+ad82ef0d-9486-4c8c-86dd-4a5645dc2dff,2025-06-01,b90393bc-c254-4863-960e-9ddda94eb237,Laptops - Table,Technology,Laptops,147.01,3,0.0,29.4,Central,Faisalabad
+6c9a0155-1e6c-4e84-a6de-36c52e7799bd,2024-10-28,a4189af5-9f31-4fbb-9ee6-f7c7e071831a,Bookcases - Section,Furniture,Bookcases,934.95,5,0.0,186.99,South,Lahore
+962ca283-a2b2-41a5-a5f1-9aec145d6381,2024-03-18,fbc6860a-5802-4f38-8fca-9ec61baa198a,Accessories - Safe,Technology,Accessories,454.83,5,0.1,45.48,Central,Lahore
+2899fa5c-6473-475c-a8d8-e3e86a93c641,2024-05-25,0bdedd7a-acec-4cca-9d38-f805d3c42552,Accessories - Thought,Technology,Accessories,885.78,1,0.3,-88.58,East,Peshawar
+3914ab15-154f-4e84-aa96-54c0245042e3,2024-10-22,32d2cca8-4b38-4227-b54e-5c4dac10a564,Paper - Radio,Office Supplies,Paper,243.42,1,0.2,0.0,West,Lahore
+a576df26-9973-489d-96b6-e3c81e07cc48,2025-03-26,322b6537-ea5d-4f74-beb3-906e51da9a18,Chairs - Send,Furniture,Chairs,840.78,3,0.1,84.08,West,Lahore
+3652e5ec-674f-40ba-9127-5d3bb822b1b7,2024-04-24,43763938-c2ca-4205-b893-34693d3512d4,Tables - We,Furniture,Tables,699.11,2,0.3,-69.91,Central,Quetta
+82fc659e-1cc6-454a-977b-14da483e270c,2025-04-16,e25176d5-0b34-4949-b39a-ca52f8904df0,Phones - Stop,Technology,Phones,28.81,2,0.1,2.88,Central,Lahore
+2b59660c-80c3-48aa-9a45-24e90f76a55e,2025-02-20,114b000e-a2cf-49f2-86c6-05ca469daf4c,Chairs - Direction,Furniture,Chairs,308.14,1,0.1,30.81,Central,Multan
+23c2db93-725a-4682-9a88-d2c716a77e1e,2025-03-25,95070e35-f6c5-4e1d-84a7-0e73fe9dcc6b,Paper - Ball,Office Supplies,Paper,72.18,4,0.0,14.44,West,Multan
+1e36cdce-c7f5-447e-a266-1dd3cffe0bd6,2024-06-18,1f594b1d-47eb-4ea1-b5df-fc393c371295,Accessories - Dream,Technology,Accessories,434.95,5,0.2,0.0,West,Quetta
+8df169de-6f96-4977-932c-94f795ebd926,2025-05-14,4a27403f-331d-4f6d-8c39-cdaae5e553d5,Chairs - Particularly,Furniture,Chairs,667.73,1,0.2,0.0,East,Quetta
+f64e49e2-0ab5-4ff0-a861-7c26de76ab32,2025-04-21,d704b9a4-b359-4555-ab90-4999c490711a,Storage - Society,Office Supplies,Storage,788.55,5,0.0,157.71,Central,Faisalabad
+3f5eec5e-e8ec-4cd9-94e9-ad4e9d7d797b,2024-04-16,fe33e240-ef8e-4e44-b2d7-70b79d1048d0,Chairs - Late,Furniture,Chairs,639.31,3,0.2,0.0,East,Islamabad
+c122d0f9-5938-4f79-be4e-95f8d643ff17,2023-09-09,0a4e2eb5-0a93-4599-9830-7ede828af96c,Accessories - Night,Technology,Accessories,248.71,1,0.2,0.0,West,Lahore
+656e23ae-8012-43d9-a7d7-0e160f33b01d,2024-12-20,11712fa4-aa25-44bf-b126-ecb19cc205d8,Bookcases - Source,Furniture,Bookcases,345.16,2,0.3,-34.52,Central,Multan
+5afdcf7d-10ce-4eda-9988-99a7540eabed,2023-12-13,eb19daf1-0dbb-4882-9095-8d76d1e8b617,Phones - Until,Technology,Phones,72.47,4,0.0,14.49,South,Karachi
+ba64dd4d-f6c3-409d-a6e8-b793b8d3a46a,2024-06-08,644ffc7d-d8cc-4980-855b-dbea2bfa7475,Phones - Health,Technology,Phones,886.93,3,0.2,0.0,Central,Faisalabad
+caabd533-26bd-40b5-9965-18e8c66152ae,2025-01-17,966e74ea-b85d-4611-8bdf-0c0e8ac55c2f,Paper - Even,Office Supplies,Paper,260.78,2,0.2,0.0,South,Faisalabad
+0d50a6c7-c731-4c46-8282-d89877c3be12,2025-06-14,c1a125eb-3c94-4e6c-a3ca-54dd95205b55,Laptops - Campaign,Technology,Laptops,338.61,1,0.2,0.0,Central,Peshawar
+f2fb398b-5043-4c1d-afd2-dd1b74a833d6,2024-10-12,0a77ac48-9ca8-4df1-9092-38e492f005ce,Paper - Surface,Office Supplies,Paper,895.69,4,0.2,0.0,West,Peshawar
+2cbc8b8a-5aa4-4b90-902a-9af47b68deda,2024-08-09,6dfe6a21-6650-4888-a18b-456e19818623,Paper - Major,Office Supplies,Paper,373.67,5,0.2,0.0,East,Multan
+9c20cae1-3636-4a92-ac59-a370984f878c,2025-02-18,32ef4efe-da78-4b7b-9a61-1360b78dfc1f,Chairs - Where,Furniture,Chairs,436.3,2,0.2,0.0,South,Lahore
+a44cd507-5b2c-44de-960e-b5bf197c00f5,2025-06-08,823a9782-3af5-4069-90f6-cd9d72afa412,Accessories - Front,Technology,Accessories,664.31,3,0.3,-66.43,Central,Karachi
+4ca5b0e5-8c06-4ce4-9706-b497ca9dad9b,2024-11-07,71b01892-1289-4941-ba9d-1eb8943cf14d,Paper - Set,Office Supplies,Paper,358.03,1,0.2,0.0,Central,Islamabad
+10d84cfd-ba3a-4da3-ac02-00138764bbd4,2025-04-28,77443510-abf6-4f88-9473-e56b3dcab7da,Binders - Film,Office Supplies,Binders,84.29,4,0.2,0.0,West,Lahore
+aa206e06-3873-4d17-b3ec-fc2019fe93b5,2025-03-05,9366c4b1-b09c-4c76-b58a-324d995b4ef6,Laptops - Exactly,Technology,Laptops,681.31,4,0.0,136.26,West,Lahore
+e272bde8-dd07-4ec3-922f-7ab6f0771d8c,2025-02-03,09af0f27-70ac-43fd-a048-7a2b135171f3,Laptops - Add,Technology,Laptops,372.67,4,0.0,74.53,West,Multan
+090a241f-0d5d-4d3d-b90d-8bd0760f841b,2024-07-24,d20b5d53-8638-4ed3-a34b-93c416ae890e,Tables - Much,Furniture,Tables,378.29,1,0.1,37.83,South,Peshawar
+14e804a3-7746-4e9b-b805-684c5e6c93a0,2024-12-02,3882a834-fa8c-4da0-9ec6-fd0416ec9aa5,Bookcases - Bill,Furniture,Bookcases,285.9,1,0.0,57.18,West,Peshawar
+27103219-0356-4c2b-8405-b6cb915740e3,2024-04-18,f3eb5274-67f4-4dad-b510-fa0091a11fa4,Paper - Above,Office Supplies,Paper,914.41,1,0.2,0.0,South,Multan
+458cbe6b-f025-4233-a2f9-79f890bede4a,2023-11-21,8c028a99-a7f6-4f76-b0ad-3915a78327a0,Chairs - Process,Furniture,Chairs,996.4,3,0.3,-99.64,West,Lahore
+94a8d826-a369-41a8-98c0-0f983dfd5965,2023-12-10,9fc14172-fc5c-4a35-99cb-fdd2687adbfb,Phones - Ground,Technology,Phones,457.52,4,0.0,91.5,South,Multan
+24f0b1c3-dbdd-43f0-a344-a5959dcc6cc4,2024-09-20,74fe5e9d-9305-4a12-bb38-a46054f3d4b6,Bookcases - Perhaps,Furniture,Bookcases,74.29,5,0.2,0.0,South,Faisalabad
+08999ca1-c463-4cf7-a957-7ec5dea9c7ce,2024-01-27,2fb1d3cf-e053-4262-b5a5-37542c796a0a,Laptops - Vote,Technology,Laptops,712.47,2,0.2,0.0,West,Lahore
+cca5e09b-b4e4-4b2c-ad29-a48f23f08a94,2025-03-03,e8d333e2-5272-4f94-9379-2a69e8c4ec82,Phones - Course,Technology,Phones,244.37,4,0.0,48.87,South,Quetta
+03664a46-bb4f-481a-9a21-4667fca5dde1,2024-07-18,5bffe398-ae0f-4d38-a7d9-b409aa5c3ead,Paper - Score,Office Supplies,Paper,472.73,5,0.1,47.27,East,Lahore
+5c814d20-32d5-4b36-b654-33ac152e2f70,2024-02-25,5cde6ff8-9d4f-4fb0-8253-468edce5a563,Tables - Heavy,Furniture,Tables,999.6,4,0.3,-99.96,Central,Faisalabad
+4963cd7a-63d0-4257-b2cb-be1b6a8f7dc3,2025-04-15,268db583-5ccb-452d-bf56-67236f9c2a90,Binders - Officer,Office Supplies,Binders,134.07,3,0.0,26.81,Central,Peshawar
+9697d9d3-c7b5-497c-8551-793ebad181f1,2025-03-13,8940213a-c419-41a9-baac-eda482e3c96c,Storage - Condition,Office Supplies,Storage,351.07,5,0.1,35.11,West,Peshawar
+0b39bda6-aa04-46c2-91eb-0d891c01ef43,2024-11-06,411f670d-1bd4-4447-9ada-0311162fa793,Binders - Rock,Office Supplies,Binders,833.08,5,0.1,83.31,South,Karachi
+cae1badf-485c-4dff-b82b-78225ab0b1d7,2024-02-18,c1ef54bb-dd3f-4701-9d3f-db8e4fc1e9de,Accessories - Technology,Technology,Accessories,935.39,2,0.2,0.0,South,Faisalabad
+3c13ff61-16a4-48a3-a88e-22559829d41c,2024-01-31,e0436b43-a4ee-4d08-ad92-2b41d77846ee,Accessories - Dog,Technology,Accessories,204.34,5,0.2,0.0,West,Multan
+34a126fb-05b0-4626-b57d-561520723bb2,2024-12-07,98f2cb38-5d64-4605-bc8a-efc5e66ec463,Bookcases - Central,Furniture,Bookcases,538.14,5,0.1,53.81,West,Karachi
+a71e30eb-9d68-4fa3-a4d1-3258893b2126,2024-01-19,814cef64-628e-4eb1-88b5-7fa508dedd2a,Storage - Imagine,Office Supplies,Storage,723.43,5,0.2,0.0,East,Faisalabad
+bea377b8-8653-4839-9a5f-95db7856e5f4,2023-12-09,d9621227-245c-475d-8243-5072aa863514,Phones - Federal,Technology,Phones,55.01,5,0.2,0.0,West,Faisalabad
+d60cf3e0-8123-4fd5-942f-8e1c16beed5e,2023-09-27,efc5c4a0-25c2-4b90-85ea-126752c1f8d8,Paper - Different,Office Supplies,Paper,621.93,1,0.3,-62.19,South,Multan
+9a384a28-c313-416e-b78c-0aa5dcee4353,2025-04-22,5c4587bd-dd1f-43a5-97d0-6f5f5eefa10e,Tables - Collection,Furniture,Tables,252.43,4,0.2,0.0,Central,Lahore
+69391eab-2f56-4e7d-8a5e-403b283b8f59,2024-10-22,dc98f5ae-061c-4957-8255-997d2191c2e8,Binders - Movement,Office Supplies,Binders,166.5,4,0.3,-16.65,Central,Karachi
+df92ce42-f76d-4dcb-8a04-0ba1591d97e5,2023-10-12,c4afb297-e4b0-4cd7-b035-93453d05c509,Bookcases - Water,Furniture,Bookcases,152.23,3,0.2,0.0,Central,Karachi
+3e201ad0-4b57-4d44-b673-83ff7e565ed5,2024-03-19,5acd803f-b80c-4048-a97f-642cdf3166e8,Bookcases - Feel,Furniture,Bookcases,566.03,3,0.1,56.6,Central,Lahore
+e5ff547a-d47e-4d80-add8-88c146538595,2024-07-27,f2014ed1-5b6e-47e4-86a4-9d0ca094d59f,Tables - Suggest,Furniture,Tables,255.44,1,0.0,51.09,South,Peshawar
+e36609cc-0fb7-4764-9fe4-0647f5344269,2023-12-02,e757301a-4bf3-4e75-9b87-386823b33a05,Paper - Change,Office Supplies,Paper,255.79,2,0.2,0.0,South,Karachi
+1da96557-087b-46e1-8877-e920d03f759a,2024-03-07,8364647e-2a63-4f10-806a-d771d0192f56,Accessories - Establish,Technology,Accessories,996.01,4,0.3,-99.6,South,Peshawar
+27874811-0846-4603-9191-ef683bb88da1,2023-08-12,9a4151cf-a886-4de2-b282-fbcbfcc327eb,Phones - Choice,Technology,Phones,945.78,5,0.3,-94.58,West,Karachi
+d55c5f53-31bb-4aa0-8ef1-6efb7c2c8cf4,2023-11-03,5d8aa309-3eab-4d99-a2fa-83b4e7719f04,Paper - Among,Office Supplies,Paper,58.17,3,0.3,-5.82,Central,Islamabad
+9711e6bd-e377-4f70-9bb0-f3af8fb87d11,2024-03-19,ed82bfbc-77bb-4441-a91c-6c28d0e9efee,Binders - Artist,Office Supplies,Binders,848.7,4,0.1,84.87,South,Multan
+11ed6c0d-816b-4e2e-bca6-fd14e14d6473,2024-11-17,b47909f9-76eb-41ba-b6db-c5e6513308c5,Tables - Particular,Furniture,Tables,372.28,4,0.0,74.46,West,Islamabad
+4d95f6db-10d9-44e5-bd16-495071aae555,2023-11-23,8468a35f-deaa-46f9-b47b-f1e45998140c,Paper - Short,Office Supplies,Paper,82.8,5,0.3,-8.28,South,Faisalabad
+834d6151-dad5-49ac-9e0e-4f3be7f61411,2024-12-23,8f148a1f-3e37-416f-8983-e57719554037,Storage - Its,Office Supplies,Storage,614.93,2,0.0,122.99,Central,Islamabad
+d02f9f22-5eb7-463a-9e1e-d031e393f11d,2025-05-05,ac3c8987-828e-4089-84ec-02a491a44896,Bookcases - Deep,Furniture,Bookcases,939.56,2,0.1,93.96,Central,Quetta
+16c7d332-ed72-4785-a397-1b045c0e5b3f,2024-10-10,a5685b13-18d2-467a-9c05-aadbaf926fac,Phones - Human,Technology,Phones,48.52,3,0.3,-4.85,Central,Karachi
+2a0f39d2-6946-45ec-bc94-5a17cbba73ec,2024-04-08,5597b8df-4d0d-4eb6-bfa8-9490d7509ca8,Storage - Lot,Office Supplies,Storage,148.38,5,0.2,0.0,West,Peshawar
+3d94d8ee-400d-4c5f-8336-0a23188e35af,2024-08-04,616a2436-05e0-4394-a85c-10a4e7ada019,Storage - Many,Office Supplies,Storage,844.18,5,0.2,0.0,Central,Multan
+e92f5fd0-0d7d-4404-9709-7d15ab67d3eb,2025-02-23,3d3f5565-d03a-405e-9a6c-d6f6ffbad036,Paper - Edge,Office Supplies,Paper,480.14,1,0.2,0.0,South,Multan
+a5034f82-5f64-4899-a56d-cf338e7024fe,2025-05-08,27d05e95-5abd-4397-8b25-795c9070c7ed,Accessories - Student,Technology,Accessories,587.87,1,0.3,-58.79,South,Multan
+e9d8e31e-9067-44b8-85db-46f7f5989cb1,2025-02-14,925be34f-a4b4-457a-9535-66c81227f746,Storage - Same,Office Supplies,Storage,235.27,1,0.3,-23.53,West,Quetta
+8c79c0fe-805f-497d-8a36-f864bcd0ae9e,2025-06-13,e1340861-3af1-4eac-9a85-a09d681f36b0,Storage - Second,Office Supplies,Storage,623.54,4,0.1,62.35,West,Lahore
+5a7a7f53-215b-4fce-9091-f8a0bbad2e9b,2024-09-06,f67ab12d-4d84-4901-998c-91bfe1e67f80,Storage - Always,Office Supplies,Storage,118.8,1,0.3,-11.88,South,Peshawar
+2978b726-1e6b-49b8-823d-a081703369c7,2024-04-28,6565225b-eb0b-4eec-943d-4a3ca802d8a0,Accessories - Born,Technology,Accessories,693.6,4,0.3,-69.36,East,Multan
+37fadf35-e5f8-457c-ae6f-77cdd47c9156,2024-08-18,1438109a-9bec-4359-afa4-cf7e3300acc5,Laptops - One,Technology,Laptops,215.27,3,0.3,-21.53,Central,Islamabad
+4c03cc7b-5b4f-46d5-bf5f-a85bc449a631,2025-04-09,8c638f5f-0960-4d00-bd60-8114dfef5744,Accessories - Majority,Technology,Accessories,913.0,3,0.2,0.0,South,Quetta
+91711145-c324-4b16-96b4-ce8b52a8342e,2025-04-03,a052ef1d-f6c3-4b53-99ed-1a2529955407,Chairs - Beat,Furniture,Chairs,957.76,3,0.2,0.0,West,Islamabad
+e34dea84-c860-4a39-8c7f-3b24be9566f9,2023-08-12,3813ad75-8422-4169-acab-d8bc88bbb1fb,Bookcases - Heavy,Furniture,Bookcases,215.21,4,0.2,0.0,Central,Islamabad
+e9a86f54-f6f6-40af-9789-d5c7a0644ab4,2023-10-14,b4b13a54-c6b7-4929-bd99-e650923bc509,Storage - Economy,Office Supplies,Storage,280.72,1,0.3,-28.07,Central,Faisalabad
+0dfd64e5-a636-4185-821c-70a44c0b0f5f,2025-01-27,dd8072c4-9c3d-448e-aacd-bfa5e4abc1ee,Chairs - Security,Furniture,Chairs,297.55,3,0.0,59.51,South,Peshawar
+f2008a9f-8514-4ec7-b99f-0850b0451ea6,2024-11-14,28da785c-628c-4e07-a799-2866699daa9a,Paper - Admit,Office Supplies,Paper,749.87,2,0.1,74.99,South,Quetta
+ac068df7-bb5b-40c9-afda-013f34cfa83e,2025-02-11,baebb39f-b32d-477b-8010-1970b3962cbb,Paper - Agree,Office Supplies,Paper,145.9,5,0.1,14.59,West,Lahore
+549f577d-1337-47b1-a841-439e318535ed,2023-12-15,7eae821b-1936-43a1-ab3d-3fb7db4fbb85,Storage - Difference,Office Supplies,Storage,233.41,2,0.0,46.68,East,Peshawar
+b10608f9-241b-40ec-9100-f3f56368193c,2024-08-25,61f78d11-c954-493a-b679-256a234dda9e,Bookcases - Author,Furniture,Bookcases,477.68,2,0.0,95.54,West,Peshawar
+b0a2db14-1441-42c6-80f0-b5eb13ab522c,2023-11-15,f1b149ea-e427-466d-9ee2-6334f6baff26,Paper - Act,Office Supplies,Paper,482.67,2,0.2,0.0,South,Islamabad
+3313ff09-66e4-4f0d-beaf-ddeb36ced52d,2023-09-23,227ae079-f265-4e5f-856d-3ec86ca37131,Binders - His,Office Supplies,Binders,908.86,1,0.1,90.89,East,Karachi
+65c459f3-0a20-4cef-886a-627cacc46ea7,2024-01-01,a4757275-df0d-453c-bdd8-37552ee95a6c,Chairs - Society,Furniture,Chairs,934.58,1,0.3,-93.46,Central,Karachi
+bc4f05f6-fac3-4887-9563-b75b55a1ae02,2024-03-05,2e35aae7-bde2-4cdf-8500-f88c99c21b97,Paper - Sport,Office Supplies,Paper,877.98,1,0.2,0.0,East,Islamabad
+50de5a85-1159-493b-afe0-6d219841df77,2023-12-01,eeec0118-745a-43f1-93ab-60fbb218783b,Tables - Win,Furniture,Tables,989.21,5,0.3,-98.92,West,Faisalabad
+096b7636-21ee-4654-8fa7-9a610e1f6265,2023-11-28,ee6bbaed-39c0-4349-b4ef-cf2a19bd26e0,Paper - Could,Office Supplies,Paper,280.11,1,0.2,0.0,West,Multan
+ec644173-ff3a-4fdc-9248-7035543a59a4,2025-02-24,b4aa9b38-f91f-4f9f-8f90-3487e7696409,Bookcases - Year,Furniture,Bookcases,264.69,2,0.0,52.94,South,Faisalabad
+96e63c12-7484-4c51-a41d-0796a9dc3aaf,2023-11-01,0051aeb0-c54a-4d5f-bffb-7fdc82a33050,Bookcases - Hospital,Furniture,Bookcases,677.66,2,0.1,67.77,Central,Faisalabad
+cca31847-a0bd-4aa3-8433-4891fad195ef,2025-03-21,80f7e2c2-ecd3-4d74-bbdf-d10f7a9b8ea0,Bookcases - Could,Furniture,Bookcases,334.65,4,0.0,66.93,West,Karachi
+d79c94ec-f4dc-4de1-8b06-1b524fb2845c,2024-09-20,abf4561d-f441-4476-9f0e-7f9ee682659e,Tables - Authority,Furniture,Tables,936.47,1,0.2,0.0,Central,Karachi
+0b561bc2-c0ce-4aca-9be8-a6f0b3fe3c38,2024-11-30,3fa59734-4d81-46f1-940c-725b077eb9f8,Tables - Here,Furniture,Tables,954.49,3,0.0,190.9,South,Multan
+8234ac82-7029-4a36-b618-cffeecee05d9,2024-06-01,3422ad98-d744-4bfa-a2d7-1b742737de4d,Bookcases - Economic,Furniture,Bookcases,243.94,1,0.3,-24.39,South,Karachi
+df8ee007-afed-4a1d-890d-f09702d12ca2,2024-07-19,290e9cfa-4b7f-4b0b-b7ee-022350055b29,Bookcases - Charge,Furniture,Bookcases,507.5,3,0.0,101.5,South,Islamabad
+903d8427-70ec-4bc6-80e9-ec539cd7016f,2025-07-25,56a38c8e-2e3e-4e30-a21b-50fdbd477d18,Binders - Material,Office Supplies,Binders,226.94,2,0.3,-22.69,West,Peshawar
+590be474-7a58-4e2a-9e94-1c36359049e7,2023-12-07,653f850d-29e0-477a-b999-7d74c53459aa,Storage - Relate,Office Supplies,Storage,379.89,5,0.3,-37.99,West,Faisalabad
+11052ebe-3fe3-48b4-a7de-14d789d27f95,2024-05-20,21a3493e-da20-45ed-b605-1aed03e05192,Laptops - Fire,Technology,Laptops,757.19,1,0.3,-75.72,South,Lahore
+a099eb05-7cad-4c99-bf2c-0cab833be892,2024-11-30,aeb87d66-99e7-4f3a-812b-f170913b30ba,Binders - Old,Office Supplies,Binders,71.14,5,0.1,7.11,West,Karachi
+d81d7144-ad18-4eee-8c4a-922b021889a0,2024-03-02,96a40237-cd30-40fb-83a3-7aede3157cc4,Bookcases - Total,Furniture,Bookcases,447.42,2,0.3,-44.74,East,Quetta
+0e0f8e99-627d-4eef-a9f7-6f79bc81aab9,2024-07-19,022bb5ab-3749-4210-96ef-5d7d738999a6,Chairs - Side,Furniture,Chairs,458.9,5,0.3,-45.89,Central,Quetta
+5a59490c-a453-439a-8506-98c5e45c70de,2025-01-03,7dd973a6-2cd9-4670-aa55-bef9504e237d,Laptops - Everybody,Technology,Laptops,467.75,3,0.0,93.55,Central,Islamabad
+595a8dd4-56ef-48ac-b7c5-5db70153ae31,2024-02-27,4f16e7ed-465b-4067-bcbb-10794fb2693b,Laptops - Tax,Technology,Laptops,225.72,1,0.0,45.14,Central,Islamabad
+7e059ac4-1bf5-4d55-a3d9-cd624c16308f,2025-02-08,24f8321a-a00c-4e20-a16c-cdcd244d1f31,Binders - No,Office Supplies,Binders,545.75,1,0.0,109.15,Central,Lahore
+12f9fc80-c356-43be-9475-8c8f2d015d55,2024-08-28,949f0e77-67d8-405f-8416-7df69a5ed699,Tables - Though,Furniture,Tables,188.18,2,0.3,-18.82,South,Peshawar
+2dfccc13-6742-4549-a0b3-fff22361dee9,2024-12-26,c6dcdad4-ca93-4645-91b3-60b8c0c93bd5,Tables - Rest,Furniture,Tables,381.89,5,0.1,38.19,South,Lahore
+6447b84d-274d-48c5-825a-566b95c2c9af,2023-11-21,4c692673-1804-4243-92c5-97bf85e11fc7,Laptops - Employee,Technology,Laptops,399.13,2,0.1,39.91,East,Faisalabad
+fc551955-1c99-4484-88a4-54b642783b98,2024-06-30,efa3b013-c679-49ef-9b09-07776d7341b8,Accessories - Energy,Technology,Accessories,468.37,5,0.3,-46.84,Central,Faisalabad
+dcf9ed3c-ee4e-4081-b779-eea6819af196,2024-01-30,ebee7ab0-2361-47d7-890f-303c455b3806,Phones - Several,Technology,Phones,466.02,2,0.2,0.0,West,Multan
+315039d5-8bed-4fb0-8002-03a6b621940f,2024-05-20,95232aa0-c086-4c5c-9c8a-b6f216db9b9b,Phones - Because,Technology,Phones,811.38,4,0.0,162.28,West,Karachi
+46e98bfe-d7d5-4ef9-b131-ffcdf266814f,2023-08-14,6d93bb0d-31c4-4ae8-9269-2a29c83127db,Phones - House,Technology,Phones,598.0,4,0.0,119.6,West,Multan
+2961a90f-5c34-4061-b968-c051776e07a4,2024-02-02,5f060033-9004-4041-9eb7-b78bbbc527d8,Accessories - Middle,Technology,Accessories,444.57,5,0.1,44.46,East,Karachi
+ca111945-46d6-4ea8-a9ff-6d40cce031ce,2025-04-21,277c9287-de8f-4c77-b366-8a58912b15bf,Paper - Concern,Office Supplies,Paper,241.82,5,0.2,0.0,South,Karachi
+d4961061-145c-4969-aad9-69a5fdcaf9cb,2023-11-21,f697aef8-dfaa-41e0-9e89-cee382122f2a,Chairs - Food,Furniture,Chairs,985.84,5,0.1,98.58,Central,Islamabad
+f2c088ea-9de0-4534-b564-bfb747524b31,2025-01-08,6308a40e-e229-4bdb-99ba-c372990ec0f9,Chairs - Say,Furniture,Chairs,561.15,5,0.1,56.12,Central,Quetta
+1eecf346-5946-4c07-a459-35083c3ab904,2023-10-03,45146c24-d5af-4145-ab6b-d1b91fde57d4,Chairs - Tv,Furniture,Chairs,972.57,4,0.2,0.0,Central,Peshawar
+a8f1b4c6-1b62-4539-b9ac-bfae2eb0b973,2024-01-16,962417e7-1771-4288-9345-0322fb9aa4f4,Accessories - Walk,Technology,Accessories,382.7,5,0.3,-38.27,West,Faisalabad
+d493af7c-006b-42c1-9ca8-51e57352310a,2025-02-09,f8d68ce6-aee1-4d9f-b08b-e4a284627d0d,Accessories - Body,Technology,Accessories,858.97,2,0.3,-85.9,East,Quetta
+62955fbf-98b9-4b3c-9e8d-e0837db74495,2024-05-05,63aff0f7-bc03-4b83-a126-60269df5ad91,Tables - Activity,Furniture,Tables,561.71,2,0.3,-56.17,West,Islamabad
+68a09b6f-5944-4c3f-85b4-a66421895487,2024-04-15,f62ac05d-4adf-420d-a440-729b1a70ecc1,Accessories - Should,Technology,Accessories,650.24,4,0.2,0.0,East,Quetta
+f5fbbb96-f7c4-4337-a029-c8e00bdb1b29,2024-07-26,1ef04588-ca19-4724-b2dc-750ed0f85e45,Binders - Affect,Office Supplies,Binders,61.02,4,0.0,12.2,East,Karachi
+b86b88fa-5d4b-455c-91f1-202a5b9aaba9,2024-08-24,c18cbc23-e922-4ebf-886e-641aa6d2fe68,Storage - Recent,Office Supplies,Storage,674.74,2,0.3,-67.47,West,Faisalabad
+04c0391a-a8b4-402f-aa8a-a8c817050bd6,2023-12-10,2ca6966f-cca2-4fe7-bd56-be5d208cfdd8,Tables - Spend,Furniture,Tables,957.45,1,0.1,95.75,West,Multan
+4290e687-0e2c-42b1-bec9-e61bc14f7556,2023-11-17,a40cbd8b-079b-469d-9dbd-1a1514806c84,Laptops - Manager,Technology,Laptops,999.58,4,0.1,99.96,West,Peshawar
+6555e4c3-9fe3-4448-bf0d-3bdad1ebbec0,2024-02-28,173147fe-55e0-4638-b561-0ad7f3c23698,Laptops - Include,Technology,Laptops,328.4,3,0.3,-32.84,Central,Quetta
+dc4a7957-cc0a-40d7-bfa9-057029964e7a,2024-01-06,bd13d418-08f0-4995-b1e4-6b0b5ba23c06,Paper - Member,Office Supplies,Paper,315.34,3,0.3,-31.53,Central,Lahore
+03d5e7a5-bb83-417d-93d1-e416a8490491,2024-06-09,ea99f66f-493f-4cab-a4ef-3ded3a14e2cd,Paper - Believe,Office Supplies,Paper,764.01,3,0.1,76.4,South,Islamabad
+e6d71b7c-ac50-42c4-be6d-ebe326c4d2ba,2023-10-18,9f989c68-1c0f-4b83-ae2f-7ea7c55fe050,Chairs - Agree,Furniture,Chairs,566.9,2,0.1,56.69,East,Islamabad
+c1c38a65-55c0-427d-99cf-4dd9d8aacbc0,2025-05-26,4c5e8c36-a4aa-4644-bfe0-1220a218b485,Storage - Defense,Office Supplies,Storage,583.35,4,0.2,0.0,West,Karachi
+f1533cfe-dab7-4a1e-a0fa-b5d32d176352,2023-11-28,18970eac-9210-420d-88f9-8edc39987690,Chairs - Around,Furniture,Chairs,386.04,2,0.3,-38.6,South,Islamabad
+0c007879-2db3-4b3a-bc13-e0d033a562b9,2023-12-26,a5c1db27-7326-437a-95ef-4d2b8fb490f8,Bookcases - Public,Furniture,Bookcases,645.28,4,0.3,-64.53,West,Multan
+bf99217f-ba94-4c5a-bb3b-b541a686a4c4,2024-01-22,a3828159-279d-4ff7-bc91-2d94cdc2c3b6,Chairs - Major,Furniture,Chairs,148.56,5,0.3,-14.86,West,Quetta
+67f3bce1-aef6-4c83-830c-f4b52be22319,2025-05-23,59006621-7cac-49e3-8dca-9a6a6a11372b,Binders - Inside,Office Supplies,Binders,528.7,1,0.0,105.74,East,Peshawar
+0f852791-a471-4284-b2fb-10b14afef8f9,2025-04-07,956fe468-a214-4357-b190-1f6e452a88a2,Laptops - Choice,Technology,Laptops,239.12,2,0.0,47.82,West,Quetta
+f4208ef1-0313-4c1c-a605-254b1a7b0936,2025-06-30,1a4d8e03-3b06-4b87-ab49-e76ea86652be,Tables - These,Furniture,Tables,69.85,5,0.3,-6.98,Central,Lahore
+2ce9f8b4-4dcb-4972-af89-0e1e83ca6dcd,2024-05-26,1d64c616-e3ee-4012-8384-5158534ce1c6,Laptops - On,Technology,Laptops,556.13,1,0.0,111.23,South,Quetta
+8098d183-0563-4aa2-ab25-0d443840fcd8,2024-04-30,6c028bbd-2a8a-4eb3-80e5-b1131a5c3a8a,Chairs - Somebody,Furniture,Chairs,507.19,4,0.1,50.72,East,Lahore
+19d82610-1506-401f-a379-1129169b5205,2024-08-16,2e70123e-ef74-4c3c-a673-4d3356143eb6,Binders - Yard,Office Supplies,Binders,248.56,5,0.2,0.0,South,Islamabad
+e2d8f4d4-b925-4436-aee2-b7c4d06b2e30,2025-07-16,0463248c-7f81-42ed-88f8-5447cf684c47,Chairs - Tonight,Furniture,Chairs,379.32,4,0.3,-37.93,West,Multan
+a4b85902-20a7-421f-9c13-e3a301004d1f,2024-10-13,f516dc8f-29b3-4965-8465-6184c524820c,Accessories - House,Technology,Accessories,687.2,1,0.0,137.44,East,Peshawar
+89bdbd35-0e22-4091-b64f-70c08a88d531,2025-02-14,e7f619cb-fe53-4b72-986b-bacd778f4330,Tables - Near,Furniture,Tables,557.17,1,0.0,111.43,West,Lahore
+cb93ea94-b620-4048-8b95-290f27ff51ea,2025-04-07,2998b806-2245-425e-ab48-40e696a3bf41,Tables - Tree,Furniture,Tables,648.46,3,0.0,129.69,East,Karachi
+73456ad7-f508-45e2-9abd-d5fce68f09bf,2025-08-03,d9516e08-39e4-47e0-ada8-13c671aa2ed1,Laptops - Actually,Technology,Laptops,888.68,4,0.2,0.0,East,Lahore
+688d43b2-eb5b-4b09-b431-8c9c8b609d71,2024-06-19,c3e96896-2a5a-416a-aef5-fceb366d0348,Paper - Phone,Office Supplies,Paper,900.32,5,0.0,180.06,West,Faisalabad
+bbf2894d-8e24-4185-8cfd-c5519c6f0048,2024-02-17,a8bf445f-c45b-4a34-98b5-38c188413c73,Chairs - Them,Furniture,Chairs,961.85,5,0.1,96.19,Central,Lahore
+0afd071a-647a-4ed8-9581-15246e79c8d8,2024-02-19,96c3d560-fc57-42d5-9bce-a811b041fdda,Chairs - Against,Furniture,Chairs,568.32,5,0.3,-56.83,South,Peshawar
+c3f710ca-f0b2-4acf-b4a4-cd383b01887b,2024-03-06,00e14375-0ba2-4899-8b28-46af3dd0f53d,Binders - Hold,Office Supplies,Binders,792.59,1,0.2,0.0,East,Lahore
+81a6df01-db6b-407c-9863-76a4f6cbfa74,2025-05-12,04520dee-5c59-4ea6-ac7d-51bffeec3826,Chairs - Senior,Furniture,Chairs,840.29,3,0.3,-84.03,South,Lahore
+5acdd35c-0136-40e5-a9d5-7a19466a0000,2024-09-15,704e50dd-e5ca-422b-8fa1-de325cb4fc07,Paper - Her,Office Supplies,Paper,785.71,4,0.3,-78.57,West,Islamabad
+a8e07964-fcec-4c97-b650-98c51fb5e3e0,2024-11-15,83963ea5-a79a-4eec-9092-fe89608d6510,Paper - Least,Office Supplies,Paper,437.53,5,0.3,-43.75,East,Faisalabad
+f10cc668-ab00-4878-a2e5-97bc44a8fbee,2023-09-28,cc9ded8a-697f-4b13-831d-67012901a6a8,Paper - Hope,Office Supplies,Paper,800.07,1,0.0,160.01,South,Karachi
+861fecb1-54c7-401f-a918-c8f05b9a5a0b,2024-08-13,62cdb6ab-89a3-47cd-a68e-09d7d17bdd97,Bookcases - None,Furniture,Bookcases,786.05,2,0.3,-78.6,South,Islamabad
+a818ac70-d6f9-435e-84e6-010535556834,2024-08-04,50a56b9f-b533-4bde-a249-2584d7c108b5,Phones - Environment,Technology,Phones,15.14,3,0.3,-1.51,South,Faisalabad
+18605aff-28aa-454e-af2e-1d164ae68c3f,2024-09-14,338577af-5870-41b9-9697-e296d1ba730b,Chairs - Natural,Furniture,Chairs,141.18,2,0.3,-14.12,Central,Quetta
+cadf1881-3966-4968-bd87-aedd5b4a94f8,2025-02-14,1d7803fa-4ad2-41b7-aace-30b1891e3489,Storage - Join,Office Supplies,Storage,413.96,1,0.0,82.79,South,Quetta
+a04a336d-f754-495d-b220-94c90d002905,2024-07-23,d2aae920-91aa-4391-b720-b40e110831dc,Laptops - Director,Technology,Laptops,602.06,3,0.3,-60.21,East,Islamabad
+4f782b9d-b4e8-46d4-b716-b7788b49e663,2024-07-08,03922525-b9d3-46a5-a988-bdde620e6355,Tables - Season,Furniture,Tables,781.38,5,0.1,78.14,West,Multan
+056bf01e-2e4d-4f7d-bf30-429ed5956b2e,2024-12-25,bb2753b1-8838-4443-b9e6-c423065b1b75,Chairs - Method,Furniture,Chairs,147.45,3,0.2,0.0,Central,Karachi
+d3ddf80a-2ed9-4c17-9396-c8972d855786,2023-09-30,20441cd9-70b7-4358-8189-0070588f4faf,Phones - Night,Technology,Phones,440.33,4,0.2,0.0,Central,Faisalabad
+a198ad73-973e-4472-9ad1-019e4df89a99,2024-10-28,ac8a49a1-1b5d-49d5-9815-65db3b0a2eb7,Accessories - Thing,Technology,Accessories,259.18,2,0.3,-25.92,West,Peshawar
+6d02b577-9a27-4c1e-b348-49fb71c74788,2024-05-02,9dfbae9a-30f9-477f-b44c-fe69c561fb9c,Phones - Fund,Technology,Phones,311.61,4,0.2,0.0,Central,Faisalabad
+cded0a3f-6217-41fa-a08b-3124b81ab677,2024-11-06,13a1b5dc-804b-4b10-8df4-f5dd98b6df0f,Tables - Here,Furniture,Tables,341.39,5,0.1,34.14,South,Islamabad
+00e19583-1cdf-4672-a2fb-7ad6bc88be3e,2023-11-19,81da372b-c8b9-4110-84a9-cad495ab2869,Storage - Military,Office Supplies,Storage,208.84,3,0.1,20.88,Central,Islamabad
+1ec8a884-f2dc-4a54-878f-86ab49a11f50,2024-05-05,7b9ca20c-2423-4c26-a61e-dacc2fcb3515,Bookcases - Pick,Furniture,Bookcases,698.01,4,0.1,69.8,South,Peshawar
+5f99360b-2804-4d93-b521-42ca55bc1888,2025-06-18,27d54bd3-377e-497d-9321-d6c24f7992b5,Tables - Above,Furniture,Tables,371.37,5,0.1,37.14,West,Multan
+b4990c17-2eef-466d-a6a8-272e3b8cf50e,2025-05-24,6d1e6ce1-fb5d-48dd-909f-36b5f3f3ad19,Binders - Congress,Office Supplies,Binders,953.47,4,0.1,95.35,Central,Faisalabad
+5bb15d2b-007c-4f64-bca0-db8aaa012032,2025-06-03,fa0e3abc-beb8-4b33-ac66-4bf0481839c4,Bookcases - Father,Furniture,Bookcases,78.47,4,0.3,-7.85,West,Multan
+39d4336a-be5c-4bc4-8d54-444438c420e6,2024-04-14,97cfebad-cefa-4d6c-bc44-ab78a902b0f8,Chairs - Follow,Furniture,Chairs,260.15,2,0.3,-26.01,Central,Lahore
+90311f28-7d57-4acb-b0c8-a36d72463bf5,2025-07-26,db9f5bfc-e5d0-4fcc-aac5-8851fa620030,Bookcases - Coach,Furniture,Bookcases,484.44,4,0.3,-48.44,East,Faisalabad
+12a2f8f1-1940-4087-9e2f-3cc108375a0d,2024-03-07,d4a95379-edb1-44f1-8dbd-24787295d4f1,Bookcases - Ten,Furniture,Bookcases,896.55,5,0.0,179.31,East,Faisalabad
+a879cb79-d49f-406b-8f7a-1ac6cd8d8ad2,2024-08-18,00fb90f5-fcaa-4fdf-9ffa-cf1c628445ad,Laptops - Forward,Technology,Laptops,668.05,2,0.0,133.61,Central,Faisalabad
+f2077507-1808-4b6d-8683-59e60daadaf9,2023-12-14,c407c607-b460-4fc4-9b97-9b6b8a7ea7e5,Tables - Hear,Furniture,Tables,114.89,1,0.2,0.0,West,Quetta
+11ffc265-81c4-45a8-bbe7-e6d806b0c633,2024-03-31,122c6d2e-b34d-4c74-b7ff-6af1dd373ef9,Storage - Task,Office Supplies,Storage,562.41,5,0.1,56.24,Central,Islamabad
+6396be13-422f-4fb5-b910-26955036c164,2024-07-10,7e4c0d22-e2f5-43cc-831d-ce8a0fea3389,Tables - Audience,Furniture,Tables,774.62,5,0.1,77.46,South,Lahore
+e52d47b9-8d07-48ad-9ebe-d2612d89ba58,2024-06-02,ab49df1b-2bd9-495f-9300-8ea9e523d04f,Chairs - Scene,Furniture,Chairs,302.48,1,0.0,60.5,West,Islamabad
+b8b8521d-455d-4325-95b3-462d0771763e,2024-06-19,3d0686c9-9049-4381-9134-06a275f17f98,Tables - Give,Furniture,Tables,460.78,2,0.3,-46.08,South,Peshawar
+4e2a3065-e110-486f-aa4b-5735e020f287,2024-05-25,fe9b4d3b-7105-40ff-ae7a-e1a789f430a4,Accessories - Thus,Technology,Accessories,724.77,4,0.2,0.0,East,Islamabad
+a15ecf64-c212-43bf-a6e9-2369ce043ed0,2025-02-26,63dcb771-5a8b-4b88-b03d-c8e1a309a4f7,Laptops - Attack,Technology,Laptops,123.93,3,0.0,24.79,West,Multan
+62f3d746-5116-4f7e-af87-301ffa754a41,2023-11-17,0c5501f1-1129-4982-b0fd-11af801ae400,Laptops - Firm,Technology,Laptops,182.71,2,0.2,0.0,Central,Peshawar
+ba55c714-c0fa-46ec-a575-b8363a7e792c,2024-01-25,901e04bf-2e60-43a1-bc4b-df7392ade200,Accessories - Capital,Technology,Accessories,633.46,2,0.3,-63.35,Central,Lahore
+19af72c9-c459-4551-8eb2-3df23af833e9,2024-01-01,2cadea67-32bd-4229-ae56-048d8161f86d,Storage - Professor,Office Supplies,Storage,884.27,4,0.3,-88.43,Central,Lahore
+d76b3252-d1c4-459e-abb1-fb01e33fecf7,2025-06-24,245389bd-3c3c-479d-9934-b196afad5c6e,Binders - Nice,Office Supplies,Binders,213.73,1,0.0,42.75,West,Islamabad
+04da0329-cbf8-4148-b1d8-78f6486fc91a,2024-01-14,8520cd9d-d711-4034-9d94-aa13843d83a5,Chairs - Machine,Furniture,Chairs,462.97,3,0.3,-46.3,South,Quetta
+3f4657d0-1ea0-4a3c-8305-13a3456b8e78,2024-02-13,5cba3fe4-e95e-419a-868e-e8c70623e9c4,Bookcases - Meet,Furniture,Bookcases,398.62,1,0.2,0.0,South,Faisalabad
+d6dfb378-b9ee-4ee6-b780-174689894156,2023-10-26,9da1c2b9-a1dd-49dd-b561-10535a3cfb3c,Bookcases - Wall,Furniture,Bookcases,180.8,3,0.0,36.16,West,Islamabad
+d55c003e-bfbe-43a5-a5ca-bf5eabd4d254,2023-08-19,7bad0405-3fd9-4a10-973b-ae1222e6421a,Phones - Rest,Technology,Phones,312.33,2,0.2,0.0,West,Quetta
+85cb7170-a165-4a39-817d-ce20224ee059,2024-02-24,41396509-89a6-4c36-8db8-9e6a7ecbed6b,Tables - Shoulder,Furniture,Tables,600.46,5,0.3,-60.05,Central,Karachi
+1bbf715d-5647-4343-ac03-c5fd62cdf6ad,2025-05-13,71504aa2-9b47-4bf6-b9e6-977c960194d6,Bookcases - Environmental,Furniture,Bookcases,542.01,2,0.1,54.2,Central,Islamabad
+dd1aae92-2edf-4256-a630-a873ee355ca2,2025-07-26,8608b7e4-ebe1-4ef6-b237-0023d4cf9175,Phones - Bed,Technology,Phones,321.43,4,0.0,64.29,South,Lahore
+a6bb8bd1-9b36-41c6-af28-c260011ea2b9,2024-08-24,343d7ad6-9bce-42bc-83c3-5194b4611102,Chairs - Order,Furniture,Chairs,203.18,4,0.3,-20.32,Central,Multan
+dde62a59-69ab-431d-a832-c0a4b2c99fe2,2024-12-02,dd134bb0-c7a1-43c0-b884-30b5cea91bd1,Tables - Goal,Furniture,Tables,713.04,4,0.3,-71.3,West,Lahore
+dbaf68f4-da61-4b98-b366-afc22584af3e,2023-09-06,089623d7-acce-4f0e-af7c-66f47439f2ce,Binders - Little,Office Supplies,Binders,797.92,2,0.2,0.0,East,Islamabad
+a94bca51-27d8-4643-9dcd-f9e7b609840b,2024-02-24,bf4efa0b-a15e-4c55-b682-2b4ae1c533af,Laptops - Night,Technology,Laptops,295.78,4,0.3,-29.58,East,Quetta
+4c017cc3-4049-48f6-afda-9af72e9db144,2025-03-19,3d3ef59f-aef3-4968-b4d8-19c0cf63986a,Accessories - In,Technology,Accessories,777.36,3,0.0,155.47,Central,Quetta
+88ce5b18-2223-4ad8-ae63-9c482c2d9249,2025-06-03,9366c646-58fd-4168-9c63-bb9a92fa4b10,Accessories - Field,Technology,Accessories,111.39,2,0.2,0.0,East,Peshawar
+b158249a-aac5-4b13-aff0-680604e1b3d1,2023-11-17,f8896ab8-6257-494e-aa00-18cc21a37abb,Tables - Door,Furniture,Tables,863.58,1,0.3,-86.36,East,Faisalabad
+0a2e0319-95c9-4894-8bd5-e92b7929a9a2,2024-05-29,5462aeea-9f69-4681-870b-7a1a4c3b9e24,Phones - Operation,Technology,Phones,812.6,5,0.2,0.0,Central,Karachi
+d71cdc3a-8827-453c-918b-b1c102c5cf43,2024-04-08,e668719d-cae6-4a4d-9a9b-1c8331e61511,Binders - Statement,Office Supplies,Binders,787.0,2,0.0,157.4,South,Quetta
+04701395-70c4-46fe-bd9a-f38e8fe2ec20,2023-12-31,bc5c33d7-ddcb-4662-87f6-9f4b1ca81f85,Bookcases - Everyone,Furniture,Bookcases,543.38,3,0.2,0.0,South,Quetta
+5896ea41-8b5a-40b6-ad26-b829f60086e2,2025-05-01,3ab30960-cfcc-43f6-981e-99416973225f,Bookcases - Soldier,Furniture,Bookcases,985.63,1,0.1,98.56,Central,Lahore
+a01f5047-f9fb-4c28-adb6-950d80c224dc,2025-02-14,882b0e63-2fd9-43a2-9711-70ad98fd4424,Bookcases - Mrs,Furniture,Bookcases,135.62,2,0.1,13.56,West,Multan
+08cd6890-2a1d-4ae4-ae07-b5fc0d5ff647,2024-03-07,9f2bd96b-efe2-4223-9c65-1a0c5aa2b437,Chairs - My,Furniture,Chairs,763.86,4,0.3,-76.39,West,Quetta
+99bfdbce-57ec-4ee8-a1c6-3ea8be287595,2024-04-01,63952aa7-10e1-450a-a555-7b08ad751b44,Paper - Yet,Office Supplies,Paper,631.53,4,0.3,-63.15,East,Multan
+68fc5fd4-2806-4c9d-8712-2ea15cd13ae3,2023-08-12,efcd2e21-e8ed-41e3-bb69-ff151673497f,Accessories - Party,Technology,Accessories,520.46,3,0.2,0.0,Central,Peshawar
+2746c719-17a7-45cc-9ad3-e37038058c47,2025-01-25,dee219de-6625-4bf0-bf63-85ef1862750c,Bookcases - Full,Furniture,Bookcases,12.45,1,0.3,-1.24,South,Faisalabad
+5e58623a-903d-456d-b989-38f08acc3c6c,2025-05-24,344d099d-2665-499e-a230-fae67ceeeb30,Laptops - Reflect,Technology,Laptops,403.74,4,0.1,40.37,Central,Islamabad
+acbd7fb2-6bdb-4c4a-8ebb-dadb315846eb,2024-01-14,d9785fe7-741e-4aea-9c3c-baf8bae1aa49,Tables - About,Furniture,Tables,344.38,5,0.1,34.44,Central,Faisalabad
+158d8f6c-cc03-4469-86b5-08628205cb84,2024-11-21,b911ae41-abdd-442f-a257-bdde690663f0,Bookcases - Affect,Furniture,Bookcases,764.63,1,0.0,152.93,Central,Lahore
+07c3f3df-23fa-4b68-b6db-fe6b31661fa8,2025-05-27,889aef7e-fcbf-45fe-9cf9-d80084d14d28,Phones - Use,Technology,Phones,446.87,1,0.3,-44.69,West,Multan
+0af79f65-ae8c-4375-9d25-210f2c7c05dc,2023-09-15,fa0d431d-792b-4ce5-b423-1fa5e8caa882,Laptops - Score,Technology,Laptops,308.85,3,0.0,61.77,South,Islamabad
+1c5c725a-1fac-4db8-92d9-3bfc965154cd,2024-09-14,edc5a732-1d45-4e53-a7cb-66fb4b5ca527,Accessories - Property,Technology,Accessories,667.86,2,0.0,133.57,Central,Multan
+60217483-3405-4062-bfa4-62b83e3ff178,2023-11-12,186a9e14-d4b8-4f44-ace8-1fba4a7fbf57,Bookcases - Join,Furniture,Bookcases,702.45,2,0.3,-70.24,East,Multan
+0fe916d8-8494-4213-87be-128a85519e44,2024-10-22,c2675d73-d3b8-485c-b642-8e984c0ed81e,Phones - Account,Technology,Phones,221.29,1,0.1,22.13,West,Quetta
+b914114d-41d1-41ba-9d86-01edebd64b22,2023-09-02,3647738c-1dce-493b-a7c3-fe004dee980b,Paper - Course,Office Supplies,Paper,19.19,3,0.0,3.84,Central,Multan
+87bf9121-ecfd-49c6-8aa2-0c3ed22be54e,2025-01-19,4e26a685-ec71-4531-beef-ab84cb331e53,Accessories - Road,Technology,Accessories,80.12,4,0.0,16.02,East,Lahore
+6cbef3ce-d97e-4197-8f9d-885ef147c33a,2025-02-20,b044d2ff-bac0-41e4-8293-b49c5adc05e7,Tables - Loss,Furniture,Tables,882.18,2,0.3,-88.22,West,Multan
+667bf4e8-569b-4af7-8812-1f7e095d2d29,2023-11-29,ff4759bd-7ce4-4272-a5b8-ef5cbf6740c1,Binders - Entire,Office Supplies,Binders,77.73,5,0.0,15.55,West,Peshawar
+309152d8-b7ad-4217-9593-683530c52199,2024-10-06,743f48eb-8fc3-4e6b-83ea-1a09bc5ee060,Bookcases - Common,Furniture,Bookcases,220.92,2,0.3,-22.09,Central,Faisalabad
+fe237ac7-41c7-4f7c-b5b7-c4dda3a65be0,2025-04-02,f5c0ad7b-f67f-436d-a441-0b133a680409,Phones - Teacher,Technology,Phones,897.63,2,0.0,179.53,Central,Islamabad
+3e81f2b2-a167-4a06-97ae-610185d83586,2024-04-09,80200dd9-d6be-4ba2-ac01-becfca756ad4,Tables - Star,Furniture,Tables,793.17,2,0.2,0.0,East,Karachi
+4504b78b-cce0-47b6-8702-a4f2fcd94ab3,2023-10-09,b99b2c43-8fcf-4c49-a844-62fcf6a2b00f,Storage - Without,Office Supplies,Storage,604.01,5,0.2,0.0,East,Faisalabad
+13b03375-dddb-4385-821b-66b04d905f51,2025-03-14,c74cdc6b-9fc3-4a28-a84a-9bedf19bbe87,Paper - Hold,Office Supplies,Paper,213.39,5,0.1,21.34,Central,Islamabad
+c187101a-eb1f-46eb-a358-82302768dc47,2023-08-04,296ae01b-1ca3-46f3-a00a-12ef6457a7dc,Binders - Boy,Office Supplies,Binders,785.96,2,0.3,-78.6,Central,Lahore
+88828dd2-6b4a-452b-bd2c-9abd91d59063,2024-11-03,be05556d-1568-4855-89e8-37838ff06080,Accessories - Seem,Technology,Accessories,641.7,1,0.0,128.34,South,Islamabad
+75399b4e-6799-4956-96a3-c225fb70a0d1,2024-11-27,31f4da9c-8818-44d3-a3f6-da89b0f78287,Accessories - These,Technology,Accessories,862.21,5,0.3,-86.22,South,Quetta
+f119ea86-4ee4-4482-b793-b9152dfb9ce9,2023-09-30,0b18930b-0850-495e-84de-fea6e373ea5e,Binders - Appear,Office Supplies,Binders,765.1,1,0.0,153.02,East,Lahore
+5e90020d-3125-401e-b221-ff2550c829d7,2024-10-20,614e3837-e721-4142-93ed-4521c612f283,Chairs - This,Furniture,Chairs,49.43,1,0.3,-4.94,South,Multan
+d94bbb31-9dc6-4997-8dca-05f0c8af4f54,2025-07-23,c0437983-72d7-4e81-904b-cca99c4defec,Storage - Much,Office Supplies,Storage,769.44,4,0.3,-76.94,East,Multan
+2eead2ac-0e59-4a65-b113-5922c3b01a01,2025-08-01,3da53cc5-2b13-4191-b5d6-8962f9218fba,Storage - Choose,Office Supplies,Storage,619.89,3,0.0,123.98,South,Lahore
+08d867fe-7f62-4415-b609-4b33890ac78a,2024-09-07,6d51e421-a909-4f6b-bc3e-d79d90a02431,Binders - Newspaper,Office Supplies,Binders,974.57,2,0.2,0.0,Central,Quetta
+4ecdbcea-1ba7-4941-ad4b-5c0474c2322f,2024-10-28,fbb94f23-99b8-4594-9acd-9c27fd72f2bd,Storage - Address,Office Supplies,Storage,684.25,1,0.2,0.0,Central,Multan
+70d28eab-61ab-41b9-8113-db1978390e02,2024-12-21,96295bf4-f1bf-4435-b97a-5dc94e326d41,Phones - Join,Technology,Phones,252.03,4,0.0,50.41,Central,Quetta
+c7008949-82e5-401d-bf8b-7cf508e5aa5b,2025-04-05,9bae15ee-1b9c-41f7-b423-47321fa1ad51,Binders - Institution,Office Supplies,Binders,316.2,2,0.0,63.24,East,Multan
+6beed0c4-3bfe-497a-a2f0-c891415d7e12,2024-11-18,29d74548-978e-4636-b450-a27a91c3e00a,Laptops - Send,Technology,Laptops,21.24,4,0.2,0.0,South,Karachi
+64dda2a6-b583-41a1-a222-dc5c170938e6,2024-06-19,99f15485-4859-411f-b1a6-3e1d17a5abbe,Chairs - War,Furniture,Chairs,752.28,3,0.0,150.46,East,Islamabad
+51fe8adf-055b-472e-a1ac-093005154b91,2023-11-15,f11dea8a-ff3c-4965-981c-85f9bad88956,Tables - Issue,Furniture,Tables,528.62,3,0.0,105.72,Central,Peshawar
+7c7d2b65-f47b-4388-b43c-3fcfde74d4a1,2024-12-26,523e18c2-b20e-4f04-b126-754244e2a906,Paper - Miss,Office Supplies,Paper,64.88,5,0.1,6.49,South,Karachi
+c1493a25-6258-4a8e-9b9f-0e4e0ae18df4,2023-12-16,85890453-15cc-4632-b4d2-4169d155be2e,Chairs - Social,Furniture,Chairs,895.33,1,0.1,89.53,East,Lahore
+9a397bec-c089-4eda-8506-7ed3d75755d8,2024-05-14,d04f7923-d62c-467e-b703-20a8b7906005,Phones - Catch,Technology,Phones,55.52,3,0.3,-5.55,West,Karachi
+f5c41ad0-1791-4a67-b884-cc1e8e95e434,2024-08-20,e4c10a39-d281-47a0-8b1c-80ddd1164d35,Laptops - Write,Technology,Laptops,805.08,4,0.1,80.51,South,Karachi
+729cfb99-6970-4b94-9082-0e8605050639,2023-12-19,04a8673a-b884-46f5-9e69-72844cf275be,Bookcases - Mother,Furniture,Bookcases,326.74,1,0.2,0.0,East,Quetta
+37dd1226-783a-4dea-8780-0314f5db410b,2025-04-24,5cbec30c-0012-4491-a48d-677eabb660f3,Binders - Book,Office Supplies,Binders,187.55,5,0.0,37.51,Central,Lahore
+7ea771ca-69cc-43b1-bdcd-180f6dc329e2,2024-07-24,b1829825-66ae-48c3-bdca-328a4d450e59,Tables - Reality,Furniture,Tables,775.79,3,0.2,0.0,East,Quetta
+46295066-e62b-4fa4-9c5d-5f2ff1741984,2024-08-23,e5d08216-9870-45e2-ad3b-7d3e5b763517,Chairs - Color,Furniture,Chairs,375.23,3,0.2,0.0,West,Peshawar
+719eddd3-2036-400f-83e9-573ae450de46,2023-12-03,d1931707-8c81-4e59-ad72-8baf46c06747,Bookcases - What,Furniture,Bookcases,972.14,2,0.1,97.21,West,Lahore
+e8bf7870-5edd-426a-94c1-41a266580791,2024-09-27,96ffe91b-b75b-4a0a-9747-478e8c6645ae,Chairs - Hotel,Furniture,Chairs,240.67,3,0.0,48.13,South,Lahore
+43935531-4608-4b41-91b3-5980144282ff,2025-06-27,2f029d73-f3f3-404d-8c69-06887b12f8ff,Paper - Office,Office Supplies,Paper,850.52,3,0.0,170.1,West,Quetta
+6ae29ea8-2fa3-4ab9-9e2c-a53295a235e5,2023-10-11,db0eab10-e2d4-43ca-9a0c-bda1953064cd,Accessories - Notice,Technology,Accessories,497.11,1,0.1,49.71,South,Lahore
+6d63fce6-c885-4fad-a45f-a3577f2cd4eb,2024-08-01,3a0e071f-dbe8-48b4-b060-6066a489735c,Phones - Power,Technology,Phones,898.31,5,0.3,-89.83,South,Peshawar
+1752db85-2878-447a-b827-9e26f49e44f4,2024-01-09,99d6daa5-c89f-433b-8bb7-853fca554dc8,Binders - Security,Office Supplies,Binders,584.96,5,0.1,58.5,Central,Lahore
+b7a82370-d7ab-437c-9e2a-be176f265cd3,2024-01-23,a3d606a5-be19-4179-9de9-f221229b18ed,Storage - Nice,Office Supplies,Storage,71.66,2,0.1,7.17,South,Islamabad
+9d344722-fa2c-4a48-9a64-79a305c2b5c3,2024-09-05,8363c428-73a9-4471-aa64-851bc5a11709,Tables - Hear,Furniture,Tables,703.72,3,0.2,0.0,Central,Islamabad
+c3db2d82-8c50-4903-aab6-ad845cff66e6,2024-08-13,1e8a9d32-4ce0-4793-8ca3-5143394b58c1,Phones - White,Technology,Phones,944.12,2,0.0,188.82,West,Lahore
+dc7861af-d2f7-4182-bce7-3cacca19f283,2025-07-12,3776b547-9d79-4f8c-9c8a-5a9e21d9b9c0,Accessories - Theory,Technology,Accessories,471.39,4,0.0,94.28,South,Faisalabad
+3db58177-22a2-4a5b-beed-b55ad56d0dc4,2024-06-25,a66cd48e-092f-4fdc-878d-7f9bf9dfb027,Accessories - Travel,Technology,Accessories,315.22,3,0.0,63.04,East,Karachi
+50a0c468-7703-40a2-aacc-cc2a635d25d2,2023-08-30,4b23dbef-98b2-40f8-ba77-1c8e7d4b3657,Paper - Person,Office Supplies,Paper,828.12,5,0.0,165.62,West,Faisalabad
+b9b7771c-17d9-4dc3-9d83-6b8e58381a8b,2023-12-14,d478d452-a226-4903-89ee-3af65ed64ca5,Chairs - Weight,Furniture,Chairs,100.3,2,0.2,0.0,Central,Quetta
+9e4eee5e-c302-4e9e-8b27-05b17c845440,2025-05-20,eb021643-3207-4a12-884c-30897ecc3820,Laptops - Produce,Technology,Laptops,305.85,2,0.0,61.17,Central,Faisalabad
+5c0bae51-1d97-47d2-867d-23fe3f156696,2024-03-24,11dece9f-716d-4c8d-bbce-877241a16c65,Bookcases - Exist,Furniture,Bookcases,750.6,2,0.0,150.12,Central,Lahore
+e7e9e353-b7dc-4593-a018-ece2b9e0bd93,2024-03-09,5027982c-c30f-416e-80e4-30aa97374971,Phones - Provide,Technology,Phones,21.84,2,0.1,2.18,West,Faisalabad
+90fa1224-cb8c-4458-8654-1cc9241ba84e,2025-02-20,7ec28e3c-b8d3-482a-b341-9599839caa01,Tables - Game,Furniture,Tables,689.42,1,0.2,0.0,East,Lahore
+d38e1cdd-3cb6-48df-ba5c-ed131bbf5614,2024-12-17,fda8670e-469a-4317-be20-c3dffed16358,Phones - Ability,Technology,Phones,903.47,4,0.1,90.35,East,Faisalabad
+17e8666b-85bd-4be4-afbf-1a145d7f1830,2025-04-07,8383f434-70b1-4357-85a9-7f270ed27acc,Chairs - Physical,Furniture,Chairs,52.27,4,0.0,10.45,West,Quetta
+f4b91f9a-332f-4a51-bb7d-feeeb0b0a82f,2024-09-11,3a13a116-0c9f-4388-a6b1-b099fc65f42e,Bookcases - Law,Furniture,Bookcases,401.05,1,0.3,-40.1,Central,Karachi
+d1be69c3-ad0e-428e-a901-3d3db5f7019e,2025-04-06,ae2aad90-9c2e-4aa0-94c5-13b5e787e320,Chairs - Green,Furniture,Chairs,909.22,3,0.2,0.0,Central,Karachi
+e88c7f89-2f47-47cb-a9be-30b6c13c0627,2025-01-30,fb141a35-9577-4c38-afd6-02a67e9350fb,Laptops - Want,Technology,Laptops,622.98,2,0.2,0.0,Central,Peshawar
+2c309deb-1bda-4d79-a7cb-50dc71ddf4c3,2024-09-24,f03acb03-a29a-4202-a567-2fe1786165dd,Paper - Billion,Office Supplies,Paper,70.37,3,0.3,-7.04,West,Peshawar
+a696e1d0-47d2-49a4-8970-2b9498eae44d,2025-04-27,04c877eb-b751-40f6-b466-bbbb0857cf54,Laptops - Seem,Technology,Laptops,885.81,5,0.1,88.58,East,Peshawar
+70e83e04-9971-46d9-bfbc-5fd67eeebca0,2024-05-26,42fbb844-bc06-4b74-b292-7a6e796dabe2,Paper - Want,Office Supplies,Paper,484.89,4,0.2,0.0,South,Peshawar
+35ede04b-3827-4eaf-99dd-95f4dda22f6e,2024-12-27,e7ed8b6f-b3df-4d76-896c-447ba824ad4e,Chairs - Stop,Furniture,Chairs,35.8,5,0.1,3.58,East,Faisalabad
+b7c930e9-efe7-41af-8bd5-9c8d743784b7,2025-05-25,f65861e3-f1c7-49d9-a3d8-0561d1afb130,Chairs - Positive,Furniture,Chairs,810.57,4,0.2,0.0,West,Karachi
+e813fb16-3e77-4a51-96f7-2193d1664707,2024-10-18,997c3b0e-8e62-4148-add7-3ad6c18105d5,Phones - On,Technology,Phones,660.3,3,0.0,132.06,West,Quetta
+c7fcb1e8-cb7d-49ce-82ab-51cbf5624002,2024-09-18,38e448f4-7532-44eb-a0fe-b97f7c42bae0,Tables - Teach,Furniture,Tables,935.85,2,0.1,93.59,West,Quetta
+db5355ef-d66a-4a65-a0e6-0ddabbdc5689,2025-03-02,66cdb32a-7abe-4cf9-bfed-711ea544f83f,Bookcases - Mrs,Furniture,Bookcases,700.65,5,0.0,140.13,South,Quetta
+638f21ea-6463-4c08-b9fb-f673fd9ac947,2024-02-28,62f6cb44-2171-4059-965e-4f8927e56da1,Binders - Knowledge,Office Supplies,Binders,567.48,2,0.3,-56.75,South,Karachi
+45a860ad-df4d-496a-ba63-1612c7931e3e,2023-09-04,9bbe1ef3-d523-44e3-9aa5-68f14186e502,Chairs - General,Furniture,Chairs,99.35,2,0.1,9.94,East,Quetta
+5c514869-ba4c-415d-915c-f51a1a8ad6e9,2023-08-26,68d53014-7d10-4f59-9ded-31d71966cbc9,Chairs - Necessary,Furniture,Chairs,338.42,5,0.1,33.84,West,Islamabad
+4170dc33-b561-4c54-b0ae-ee3617736069,2024-03-09,d9c2811b-7a9c-459f-8edd-571d48aeb2c6,Binders - Form,Office Supplies,Binders,919.59,3,0.0,183.92,East,Karachi
+ba601c64-af3f-4e8a-b8f8-90b07cacc1c8,2024-09-27,3b7d08a4-abfb-445f-9e69-603e6a295188,Storage - Hand,Office Supplies,Storage,918.05,1,0.2,0.0,East,Islamabad
+1d234f3c-900e-456e-aa92-0c3fc8513bdc,2023-11-13,f4d61535-b655-499c-aea6-327ad612e3f1,Storage - Many,Office Supplies,Storage,401.64,1,0.2,0.0,South,Islamabad
+f02f58c2-ea71-4764-9436-a25b7ca1230f,2024-09-09,b2c84e06-242b-443c-bd20-69328af7d0fb,Phones - Majority,Technology,Phones,735.03,4,0.3,-73.5,South,Karachi
+3fdcc3e4-1f3b-46f6-951f-f038ba96d455,2025-07-16,42ba4b6f-0808-459f-b3fb-22dfc6422af3,Storage - Near,Office Supplies,Storage,696.62,5,0.2,0.0,West,Multan
+aac46de4-95ce-41c9-a9b3-a3429d943d9c,2024-04-04,0b6b5c72-0ccf-4e28-adc1-fb8d1337ac74,Binders - Some,Office Supplies,Binders,384.6,3,0.1,38.46,West,Multan
+7c9e3ddb-0bd1-4127-97dc-665ab03ad0d8,2024-07-22,6ddaeae5-4ee4-4228-8fbf-f4c137e262a8,Laptops - Music,Technology,Laptops,949.21,4,0.0,189.84,West,Quetta
+92afe2eb-7853-428a-9a5e-0fa772857037,2024-08-28,b91d830a-51b5-4404-8d2c-d25c46f4c923,Bookcases - Relate,Furniture,Bookcases,228.69,5,0.0,45.74,Central,Karachi
+c408574a-fe89-458b-96a3-89126cb9e16e,2023-10-19,aca2ac34-af43-4fba-881a-524efa1e4771,Bookcases - Religious,Furniture,Bookcases,87.03,3,0.2,0.0,West,Multan
+d1843aba-cbbd-4329-bcd6-57e25d62710b,2025-05-29,7f3548a8-0aa5-46b9-af7a-2af4fd61e508,Laptops - Source,Technology,Laptops,673.32,3,0.3,-67.33,East,Islamabad
+febdcafe-b207-4a23-bae6-fc14abc98bec,2024-01-24,a57d58d1-041e-436c-9204-9864b3bfe135,Phones - Course,Technology,Phones,696.24,3,0.2,0.0,East,Multan
+f01f8578-7014-4522-b99c-d7807fcd7ca1,2025-06-29,287f0527-55ed-4ac8-8e1b-f87a4fda3ec6,Phones - Enter,Technology,Phones,392.08,4,0.1,39.21,Central,Peshawar
+16d0155f-d104-4816-a4f4-33a0f21c25e1,2024-02-11,c22d09fc-8322-448e-994d-a7b4e75798e9,Tables - Federal,Furniture,Tables,550.56,1,0.3,-55.06,West,Karachi
+4ec19688-ecfd-4c8f-94a4-32a329f5a6fb,2025-01-20,33b95494-cbc5-403b-8972-35274216c3b7,Chairs - Fly,Furniture,Chairs,801.2,1,0.2,0.0,East,Islamabad
+24c023b5-ae8d-42c8-bdef-90b9cfc4333f,2024-02-26,965188db-4dc0-409d-afb5-f1de4a61aac8,Chairs - Concern,Furniture,Chairs,83.46,2,0.3,-8.35,West,Multan
+e52ba45c-30f7-402f-a8a8-bfaab473ea6c,2025-03-15,41e6b1ee-2533-451c-bfa2-acefab519777,Laptops - Film,Technology,Laptops,942.42,1,0.2,0.0,Central,Multan
+180b476b-c3f8-4154-9e9a-3c5ba397e999,2024-03-30,4e990b75-dde7-40fe-bcc2-69e90e268713,Accessories - Fund,Technology,Accessories,943.02,2,0.3,-94.3,West,Lahore
+877666aa-c24e-490f-ad36-0ab6a221846f,2023-10-17,b59413b0-df1a-4a68-b428-96746476982f,Accessories - Which,Technology,Accessories,213.49,2,0.3,-21.35,South,Multan
+1f723d53-7502-4362-b1c8-937b446c8486,2024-06-27,e1dba410-690f-475b-b8cd-777d1877f8c6,Tables - Never,Furniture,Tables,245.17,1,0.3,-24.52,Central,Karachi
+c1b67bd5-b226-4df2-a98c-16661872c57c,2023-08-05,ea8b71c9-1035-4bb4-b6e2-2333d1d2cd4d,Accessories - Team,Technology,Accessories,13.78,1,0.2,0.0,Central,Karachi
+e51f21fb-c4da-4123-a3af-bf571def8ee1,2023-11-27,e2057274-00e2-48e9-9cd0-5bab815200ce,Phones - Position,Technology,Phones,214.88,3,0.0,42.98,Central,Faisalabad
+2b5ceb7c-1ff9-475a-b368-d35882d444bd,2024-09-16,fb04782d-61e2-4215-bf73-f1e73da6def4,Accessories - There,Technology,Accessories,787.03,4,0.3,-78.7,South,Lahore
+434029df-a061-4179-a6b0-b874dbc0e540,2024-11-18,a580d313-c293-4a01-bab4-7cd6212663ae,Storage - Campaign,Office Supplies,Storage,393.65,3,0.3,-39.36,South,Karachi
+b1983368-934e-47bd-b0a1-b4e5f91f5d24,2024-12-20,2fdb4881-c4af-4595-b84b-c56392379b27,Chairs - Protect,Furniture,Chairs,270.66,4,0.2,0.0,West,Faisalabad
+de6c3346-f6c0-47b9-8a03-9c22f8460675,2024-04-04,03c4e011-d2ef-44f9-bea4-379683635fa4,Bookcases - Girl,Furniture,Bookcases,71.02,1,0.0,14.2,South,Faisalabad
+577f20e7-443a-48ef-88e3-5c16c51ec2ef,2024-02-10,a1544dd8-74ea-42b5-af66-bc17330fff92,Paper - Strategy,Office Supplies,Paper,971.0,5,0.1,97.1,East,Faisalabad
+c4b71ad6-7d3e-4323-abdc-eb371b51eb91,2025-05-20,d3f2b938-85c8-48ac-8a00-568c721ba021,Bookcases - Finally,Furniture,Bookcases,424.45,5,0.3,-42.44,West,Peshawar
+64f0d177-069c-4afc-b1ce-79f2384e8f45,2024-11-30,e380b571-be8f-428d-9734-e56653911fce,Chairs - Identify,Furniture,Chairs,400.86,1,0.1,40.09,East,Faisalabad
+ee3320b5-11e7-403c-b8bf-624a58b78b65,2024-02-15,a100bbf7-036c-43b3-8625-97cc3a74ad91,Chairs - Great,Furniture,Chairs,949.57,2,0.1,94.96,West,Karachi
+5ed3873d-e480-4410-b4d3-4a9eb1d65b2f,2024-04-30,bb9f8e37-e79f-4b62-a6ce-395175c147df,Accessories - Final,Technology,Accessories,87.58,4,0.1,8.76,West,Faisalabad
+1e030588-63cd-4519-a1dc-7e3f196f7ce0,2025-06-15,b8fb9998-7f53-41bb-b534-5c6c4c488b13,Paper - Seek,Office Supplies,Paper,326.55,1,0.0,65.31,Central,Quetta
+2b1c81a3-4420-441a-b064-425239b0d46c,2025-06-16,1c3d954e-f32f-49b5-8ae5-ace18477ff9e,Bookcases - Trouble,Furniture,Bookcases,332.87,3,0.3,-33.29,East,Faisalabad
+ac04356e-4829-4f45-b474-c5bee028a13a,2023-10-11,1f0fabd7-949b-4d54-aada-f4588283a3f4,Storage - First,Office Supplies,Storage,591.7,4,0.0,118.34,Central,Karachi
+075deca4-3f6a-4ca7-a900-57502630e687,2025-02-12,a9209859-b1ae-467d-b087-e77e4aa69429,Laptops - Sport,Technology,Laptops,592.05,1,0.0,118.41,East,Faisalabad
+fdb605c6-93c6-494e-897a-d9a190aa6c94,2025-01-17,6432bb18-46d8-4998-9548-b3d4770e5c38,Bookcases - None,Furniture,Bookcases,881.33,4,0.2,0.0,Central,Multan
+6ec4d324-c57d-4c22-a849-607871986bf0,2024-03-06,65ba0bfd-17c4-4d0d-8102-2df84af35b0f,Bookcases - Practice,Furniture,Bookcases,612.87,1,0.1,61.29,South,Peshawar
+518abeae-0841-4fe8-a0b1-1c7beb260457,2024-08-04,58d2f734-2777-4c84-8f83-fe374d29c648,Laptops - Evening,Technology,Laptops,612.57,4,0.0,122.51,Central,Islamabad
+6f975177-c3f7-42ed-8081-8a0ea207c6b9,2025-05-26,55056e22-587e-4ea9-9e1d-184b541925dd,Binders - Throw,Office Supplies,Binders,58.8,4,0.2,0.0,South,Lahore
+66c5aee2-7c9e-4ece-88de-4c004a88368e,2023-10-13,5f85980b-cb3f-4d27-98d5-63bd87de33a3,Tables - This,Furniture,Tables,317.84,4,0.0,63.57,West,Karachi
+38f16ecf-bf1b-4339-8727-f5553d0ca152,2025-04-11,5504df65-b20d-463c-a9d1-a6465d809b0c,Bookcases - Speak,Furniture,Bookcases,448.68,3,0.2,0.0,Central,Quetta
+13c1eadd-3f56-4668-960a-290be5de6a0e,2024-03-20,5abf9916-68e0-4458-b466-8e371a9c8ca8,Binders - Guy,Office Supplies,Binders,196.06,2,0.3,-19.61,Central,Faisalabad
+a3f3e3ef-156f-4c9b-aece-994dfbd29006,2024-09-25,781e2757-bf52-47d8-934a-bca266d1c746,Paper - Sort,Office Supplies,Paper,822.81,5,0.1,82.28,East,Islamabad
+633c0e13-b6df-4d00-a770-eade431312e6,2025-02-08,ed39572d-afdf-4947-8ee5-a33867296434,Storage - Clearly,Office Supplies,Storage,409.35,5,0.0,81.87,West,Karachi
+9afae3b5-4737-4d95-a10c-55861d150ee8,2023-10-01,76be67d7-cf38-4a14-b159-f3a0f2560a81,Phones - Option,Technology,Phones,257.0,4,0.0,51.4,South,Multan
+4cc520f5-523c-4d63-8cc4-a398d0c1c596,2025-03-27,2a8acd87-9bb8-4627-9552-3ff3d9b5d618,Accessories - Truth,Technology,Accessories,374.67,4,0.3,-37.47,East,Multan
+1e42ef2f-9a0c-40f0-b59c-cd2c61096b67,2024-02-22,c5b8593c-c816-4110-8340-ad053d683fd2,Phones - Purpose,Technology,Phones,378.74,5,0.3,-37.87,West,Faisalabad
+8af82905-c194-48e6-95b0-f52328ef2ab2,2025-07-29,0842b5b0-c217-4cea-abf4-e4e3e88e63cf,Bookcases - Visit,Furniture,Bookcases,555.82,3,0.1,55.58,South,Multan
+7810dc60-6875-4607-9c13-98b31e61ff09,2024-03-29,47d1a55b-165d-45ac-a829-1936608ae9fb,Binders - Phone,Office Supplies,Binders,292.22,4,0.0,58.44,West,Faisalabad
+3ec7bad3-f5e0-4140-b377-25a2b3df17c9,2024-03-01,55edc5dc-566d-4bb5-a812-e3ad52192869,Binders - Expect,Office Supplies,Binders,858.54,2,0.1,85.85,South,Multan
+57b75aa4-bc2e-4ab0-a89e-7d1ffbf24c22,2024-06-07,a447d1e1-fb36-48b6-b440-bafeff79ed45,Bookcases - Arm,Furniture,Bookcases,29.85,1,0.3,-2.98,West,Multan
+00ae99bd-03b1-48d5-8f42-ff68a256e2d1,2024-06-15,26cd2ed8-07e0-4ae1-b3bc-bc28b0012fc0,Laptops - End,Technology,Laptops,802.86,2,0.2,0.0,South,Multan
+9b4fed4c-d171-4699-84b5-cb93bb4cbfc9,2025-06-07,24013f98-f36b-423b-a2c5-3cb2f0f71c3c,Storage - Majority,Office Supplies,Storage,282.62,4,0.2,0.0,Central,Islamabad
+8399cc7d-b8da-45a6-a145-0dfe7485d57f,2023-10-01,74265cd4-4be1-4734-8d1e-eefce5d0ad02,Accessories - Rate,Technology,Accessories,309.12,5,0.3,-30.91,East,Lahore
+2f7664b1-d74b-418f-a808-569735515f66,2023-09-18,ece05776-77da-445e-80a4-d4fa8acd8c29,Storage - Action,Office Supplies,Storage,966.82,3,0.2,0.0,South,Multan
+ae85096e-d1f0-4660-aa77-5e1176064f93,2023-09-18,a4fb94e5-e302-4e43-9e95-0d9ba759de71,Accessories - Easy,Technology,Accessories,73.2,3,0.2,0.0,South,Islamabad
+9976100d-57b3-4fcb-80e0-6a9e78519bf1,2024-10-16,08c32cae-81a0-4912-9cd8-37adce253047,Storage - Former,Office Supplies,Storage,952.67,3,0.1,95.27,West,Quetta
+ffbb9484-a517-44f5-b00b-a37cfd1bf141,2024-10-10,0aa115f1-cb35-4dad-baf9-cf80ee30edca,Phones - Itself,Technology,Phones,807.38,5,0.3,-80.74,South,Multan
+157b7017-daee-43c0-b515-fd31ca0869ed,2024-06-30,0b44bfaf-2aa9-4f62-90bf-f36d474ddcc1,Laptops - Art,Technology,Laptops,35.2,4,0.2,0.0,South,Peshawar
+f69fdb00-dbda-4569-a956-be0280c7bbbb,2024-01-14,ec284018-0ddf-457f-b26b-a2a324702d44,Tables - Rate,Furniture,Tables,739.36,5,0.1,73.94,South,Multan
+16fc2f0c-eda2-4a9d-8e73-9ece0d73ee04,2024-01-06,fb9608c2-ed3a-48ff-a577-f85169ddd9d5,Binders - Smile,Office Supplies,Binders,689.45,4,0.2,0.0,South,Faisalabad
+9e22f7a1-2dc2-4c54-8f27-4b6a7ec64618,2025-05-03,e99d3633-741f-417a-9c11-1f0be6e4fa22,Laptops - Clear,Technology,Laptops,877.73,2,0.2,0.0,East,Peshawar
+42450a1b-14a7-4ac4-8bf0-1f4298778414,2023-10-04,1b1dec1e-2fd7-47c9-ab7e-3f270abcece0,Laptops - Car,Technology,Laptops,266.07,5,0.1,26.61,South,Multan
+996acef9-2dcb-4d83-ab0b-b2a8590fe347,2025-05-01,a0b23c81-9f78-4758-99e6-944a98998857,Phones - If,Technology,Phones,361.73,3,0.3,-36.17,South,Islamabad
+59552611-fabf-47df-a173-69a0224db2d4,2023-12-07,4a6ab5fa-9756-40aa-8663-aceb0d578c0a,Bookcases - Join,Furniture,Bookcases,301.11,1,0.3,-30.11,East,Faisalabad
+1db3eb60-9078-4e2a-b7f3-7e6e42ed9a40,2025-03-14,c878b08d-d6f1-410b-8ced-3f32b1cf145b,Storage - Recently,Office Supplies,Storage,584.51,5,0.0,116.9,Central,Karachi
+e896a4cf-d398-4235-a8ed-7878ced79563,2024-04-21,e628a252-dd0d-461a-bbe8-4d617c05f0d8,Binders - Thing,Office Supplies,Binders,868.82,4,0.2,0.0,Central,Lahore
+39404f63-d260-45e0-a2ae-6ca6b331293c,2025-06-05,ac5bd410-d4cf-4b47-906c-bde320f85678,Phones - Yeah,Technology,Phones,992.42,3,0.3,-99.24,Central,Karachi
+b6386f5a-587c-4bbc-a6df-f9b52cdfa921,2024-10-12,0c699c5e-e4a7-4902-a849-e4e8053c1f5c,Bookcases - Economy,Furniture,Bookcases,188.55,1,0.3,-18.85,South,Multan
+bab0a4f9-2fb9-4ffa-a64e-830cfe842842,2024-12-12,577bbe7d-07e9-4f33-b54e-6d421481ec6f,Accessories - Clear,Technology,Accessories,638.15,1,0.3,-63.81,South,Karachi
+b453acad-bda2-44e1-b7a1-becbebe2ab16,2024-08-09,7c9ca1d6-9d61-4866-ad6d-41b8efe631b5,Laptops - That,Technology,Laptops,766.84,4,0.0,153.37,West,Quetta
+efe4f023-a3a9-4e5f-92ff-187fbd17e6b8,2025-01-20,ae2762dc-bcdb-45ea-9947-3304f14b3ec7,Bookcases - Minute,Furniture,Bookcases,435.12,4,0.3,-43.51,Central,Lahore
+2de9dc66-402b-482c-92f0-4849259fcca0,2024-08-11,e5522dbc-d07a-4f3d-b1eb-c61d69ec28e3,Laptops - Inside,Technology,Laptops,207.42,3,0.0,41.48,South,Faisalabad
+4e903213-dd66-459e-b9de-23e24b68522c,2023-09-12,19563ebc-9bc0-4b9a-a540-1d928673dbb8,Binders - Bag,Office Supplies,Binders,27.74,1,0.1,2.77,West,Multan
+0574edaa-8378-40de-9c3e-17366c6a4242,2023-08-29,a7d82795-ffa4-4ec7-9fe0-f548169e14c7,Tables - Spend,Furniture,Tables,137.64,4,0.2,0.0,West,Lahore
+0d4e2ddd-6540-4eb3-a003-0d425bbd6696,2023-12-12,ffbf62fb-00e3-4b7b-b667-8805077b06fb,Accessories - Article,Technology,Accessories,948.98,4,0.2,0.0,Central,Multan
+9d50a4b1-8984-4259-928c-7e12dfe9df58,2025-02-03,9449d834-934a-4fcb-b5f1-7b0903936d96,Accessories - Board,Technology,Accessories,996.18,4,0.2,0.0,West,Karachi
+bde8fa4b-d39e-4556-be6e-77ea74ba31d5,2024-01-23,85685dd7-c75d-4142-96ac-b6aeba141666,Chairs - Give,Furniture,Chairs,236.13,2,0.1,23.61,East,Quetta
+4173e2e6-c0b5-4ba4-a27f-84b0eb733a7e,2024-09-24,0fca35f7-5ec6-4861-ad9e-fc7f1bfaae33,Binders - Probably,Office Supplies,Binders,131.93,1,0.3,-13.19,South,Faisalabad
+217e418b-14e2-4627-b788-8efd0c4aca1e,2024-04-23,85947e88-4b60-4355-88c7-a7b538fdbd9a,Storage - Understand,Office Supplies,Storage,58.1,1,0.0,11.62,East,Lahore
+1bd766fb-c7d9-4be0-83b1-1882b91ae014,2024-11-24,d8af81ba-c8a7-4ddf-8bb1-085ff1ce5340,Binders - Report,Office Supplies,Binders,422.61,4,0.0,84.52,South,Peshawar
+b4caa789-b19c-4c88-8952-0ebbe673b343,2024-12-06,61df67e4-e10f-4c9e-b140-54fec711a0cd,Binders - Road,Office Supplies,Binders,213.44,1,0.2,0.0,Central,Multan
+eda316af-da4c-471e-8eb3-7800c7bdf1da,2025-07-31,282455f0-107f-4e7d-9bcd-eea52c7ebc15,Laptops - Bar,Technology,Laptops,525.11,5,0.1,52.51,Central,Faisalabad
+a58934ca-6267-4fe5-bd83-afa3b317e2a9,2024-07-28,0c4b0933-de2f-47e2-b550-9ad4b96c1a81,Laptops - Perhaps,Technology,Laptops,721.58,1,0.2,0.0,East,Faisalabad
+ac5539d5-4e51-4267-991b-f627f18512a6,2024-12-05,749ee608-cf43-49e5-a0c4-8f2cd5435866,Accessories - Ten,Technology,Accessories,206.66,2,0.2,0.0,West,Islamabad
+d3e2675b-4118-4d98-b24d-7120efd07db5,2024-07-19,eebacf35-27d9-493d-aea5-e23a195afa09,Paper - Music,Office Supplies,Paper,302.4,1,0.3,-30.24,West,Multan
+107ba7e6-58e1-40be-9bf6-2f80d74056df,2024-06-24,31fd3909-1e9e-4dfc-9c53-8a936e509345,Tables - Person,Furniture,Tables,242.16,1,0.0,48.43,East,Faisalabad
+694c5f8d-0613-4c71-9fe7-78ed5ab261fe,2024-08-20,2b2b225b-a80e-4527-a119-03a48eedaca8,Storage - Care,Office Supplies,Storage,499.16,1,0.0,99.83,East,Islamabad
+5cc4cd03-52f7-45f3-a549-268ec4dfe0e6,2024-11-19,fe8af3e3-2bd9-4baa-bee9-fb364259d047,Binders - Since,Office Supplies,Binders,462.18,3,0.2,0.0,Central,Lahore
+7a71879e-50f8-4228-96c2-4a5f25b64ccb,2023-12-21,e215b9d4-dde4-4581-985b-a0b0f10df595,Phones - Care,Technology,Phones,875.4,3,0.2,0.0,South,Peshawar
+dd46d00b-a4ec-4e0e-90e9-1c6e9cf82015,2024-01-11,4b5e1bee-581c-48d9-9a8e-1160e4cc917b,Binders - Foreign,Office Supplies,Binders,104.05,1,0.0,20.81,West,Multan
+d7ed6f70-0a02-42fb-b9c6-1157dc568a64,2023-08-11,38183e37-8bed-4722-808b-aea6afb598f3,Binders - Vote,Office Supplies,Binders,335.37,4,0.2,0.0,East,Islamabad
+b9e8214e-88c1-465f-a338-459271507aca,2025-07-14,28e3802c-8bb8-46cf-9926-b686d7c8a7f2,Chairs - Popular,Furniture,Chairs,122.69,4,0.3,-12.27,South,Faisalabad
+8799128e-54e0-430f-aa62-302ca56fa213,2024-02-21,a60b28f4-52d4-4a49-95d2-734b0fb37842,Bookcases - Law,Furniture,Bookcases,852.16,4,0.1,85.22,East,Karachi
+f87bb467-ec32-4e51-9694-e9d33279c7f0,2024-02-11,6589a2ef-af86-4616-888e-d6efd82edfe5,Storage - Child,Office Supplies,Storage,68.06,2,0.0,13.61,Central,Quetta
+766382ce-7b9e-416e-8b2d-d1d376b519c2,2024-02-17,55918b12-f21c-4905-b911-9698b6df6b02,Bookcases - Very,Furniture,Bookcases,681.61,2,0.3,-68.16,South,Quetta
+5cfab7b8-959c-4e04-9df7-a2791d24a25d,2025-01-12,7916c28d-89c2-4baf-b9b3-f86fce51c2cd,Laptops - Difference,Technology,Laptops,881.15,2,0.3,-88.11,Central,Lahore
+8f2d4f6b-aedf-46a4-ad9f-f5d64b38c372,2025-04-03,5f36759b-083d-4c4f-8e1c-c24bbdda13aa,Tables - Under,Furniture,Tables,55.51,3,0.2,0.0,East,Multan
+3cdc1ea8-a2e0-453d-8121-a1560a7f5c57,2023-08-27,6716f35f-3ee0-4fc6-a486-1baeaae790ba,Storage - Style,Office Supplies,Storage,769.85,5,0.1,76.99,South,Quetta
+07c3b48b-a71d-45b3-aa59-b373caa865c5,2024-02-05,e32280a7-cc44-4535-9c05-708220364233,Storage - Claim,Office Supplies,Storage,703.57,1,0.3,-70.36,West,Peshawar
+5f6071ab-ebc4-4559-bc8c-4bc109d3d91f,2024-03-18,fc8a4b39-8e3a-44b7-b151-f7260e6de08b,Bookcases - Offer,Furniture,Bookcases,679.53,4,0.1,67.95,East,Lahore
+c8840735-4b63-4ca3-9495-a5908f88acb9,2024-11-06,8f6b82c2-a538-4919-afe7-ef7c8f4bc777,Binders - Then,Office Supplies,Binders,510.51,4,0.3,-51.05,West,Lahore
+a0e6bb2d-16b3-4a57-9f14-3d93a0654d13,2024-01-19,a0e96161-59d2-4be6-9c77-9c6da69dec14,Tables - Raise,Furniture,Tables,248.48,3,0.0,49.7,West,Quetta
+8292fb95-f756-4c2c-9b75-c547e09d8358,2023-11-11,b3346292-f526-4dba-823d-f48513313152,Paper - Against,Office Supplies,Paper,409.24,2,0.0,81.85,Central,Peshawar
+f2c169c0-9234-41fa-8b99-c7efb3032717,2025-02-10,92607e28-eaad-4ce6-96a7-b89a82a289cb,Paper - Occur,Office Supplies,Paper,97.14,4,0.3,-9.71,South,Lahore
+f9b14490-4af9-41cf-866b-fe42aa88b5f8,2024-03-18,a6bf2cd8-3a85-46cd-9e55-09a7e7641aed,Bookcases - Write,Furniture,Bookcases,656.84,1,0.3,-65.68,Central,Lahore
+08347a89-d27a-45fc-b79d-df6a1fc5a234,2024-01-03,3d8888c6-387c-4d8c-8a6e-e2b1c94d3647,Storage - Not,Office Supplies,Storage,10.17,1,0.2,0.0,West,Multan
+daa1c894-37f6-4ee1-a080-503de59f4698,2024-02-11,85b211e7-e3f8-4ec6-96c3-8e92a9369865,Paper - Education,Office Supplies,Paper,950.85,3,0.0,190.17,West,Faisalabad
+3651ef18-65b4-4f06-bd3e-f390c5605b76,2025-05-16,b27f5d86-2e60-4a76-b033-eab943183a02,Tables - Modern,Furniture,Tables,564.55,5,0.3,-56.45,South,Multan
+364a8d37-4517-4660-ae11-6b04a10f745a,2024-01-18,7d8932fc-1f68-41a0-bb6a-930c21f6059a,Chairs - News,Furniture,Chairs,106.46,2,0.0,21.29,South,Islamabad
+41bd5d63-91bc-4f0c-bcfa-2b03095abd62,2025-02-09,2af5a949-f4b7-47e0-acd8-1bb1b8e42414,Paper - Color,Office Supplies,Paper,552.21,3,0.0,110.44,East,Karachi
+55f26e49-83db-4bc7-bca0-6858ff7aa161,2024-11-24,ca0243c2-d9fe-41b4-a337-80c6d26da176,Chairs - Tv,Furniture,Chairs,823.62,4,0.0,164.72,South,Quetta
+aedb06d3-cb18-4f59-9fea-8123b462948d,2024-05-24,680e348b-3332-44d8-b0bf-1b6f44de824f,Phones - Manage,Technology,Phones,129.54,4,0.1,12.95,Central,Faisalabad
+def8e3ed-9307-4d35-a12b-776195f908ee,2024-02-18,38f320b7-af8b-4597-8d68-8e0dc2b0b363,Laptops - Nature,Technology,Laptops,344.55,4,0.0,68.91,East,Faisalabad
+929b33ff-d757-447b-ae07-dda199fba60f,2023-12-16,ae23ac83-908c-42a2-aa72-98c7e2421342,Tables - Defense,Furniture,Tables,661.87,5,0.1,66.19,Central,Lahore
+f1c1c296-1293-4e33-abfc-827ffef1375a,2024-07-22,7b9b0bfe-70bd-4925-ae3d-c6a4b68b8b45,Storage - Thought,Office Supplies,Storage,58.09,4,0.3,-5.81,West,Multan
+0452eddd-c9f3-4bba-8505-769ea07bd066,2025-02-13,974c057a-529f-4b99-96a4-8259d795c19d,Binders - Foreign,Office Supplies,Binders,733.19,2,0.0,146.64,Central,Multan
+81cc0f9d-f3ca-4782-b6eb-d16d1c645ee3,2025-03-07,02cddad5-0eae-4176-9add-e71af4314ebd,Storage - Call,Office Supplies,Storage,883.87,5,0.3,-88.39,Central,Quetta
+df353fad-3abb-4909-b465-8641b5798aaa,2023-12-21,ee642818-a184-4998-b194-4a20a2fe5a98,Binders - Between,Office Supplies,Binders,280.86,3,0.2,0.0,Central,Faisalabad
+a82fd94e-fadb-440f-947f-8374f95f2748,2025-03-06,3e696d3b-6bc0-4ad0-9062-1ccfe1c84220,Phones - Professional,Technology,Phones,418.62,5,0.2,0.0,South,Multan
+9c845644-b3ff-47e7-98ee-d664553afd13,2023-12-17,d210ec98-cc40-4855-a883-ace865f270ef,Storage - Whole,Office Supplies,Storage,636.26,2,0.1,63.63,South,Multan
+998423c4-7240-45b2-98e5-ec7c18b53fd2,2023-11-21,1d1d495d-2a42-4d14-8791-f00723c41f26,Bookcases - Drug,Furniture,Bookcases,141.35,2,0.2,0.0,East,Faisalabad
+76019ef8-c5ea-4789-8b85-eb5ea684189f,2025-05-18,95775b32-5ab2-4267-b8f9-bff951b91689,Bookcases - Meet,Furniture,Bookcases,485.57,5,0.3,-48.56,South,Faisalabad
+d2c3d266-3218-48a3-8bcf-153a833ba491,2024-09-21,732090c1-c82c-4d51-86df-1e50580fd253,Chairs - Minute,Furniture,Chairs,527.5,1,0.3,-52.75,West,Lahore
+291b0475-f811-4810-87a8-20345d56f0aa,2024-10-25,c910c5a5-1853-49d6-b092-2fe331d024e2,Binders - Statement,Office Supplies,Binders,207.9,2,0.2,0.0,South,Karachi
+5e8df72f-eb78-4862-b2d4-40fc2b9ba8c5,2025-01-24,c309b8a3-aa67-42f6-81fe-bf4e7d58fdcd,Laptops - Bit,Technology,Laptops,786.51,2,0.0,157.3,South,Faisalabad
+649302d4-9e65-4b31-ab20-8bbcf0ff1546,2024-02-19,7a5a81ea-5791-4c9d-987b-827458f99af3,Chairs - Room,Furniture,Chairs,619.95,5,0.1,62.0,Central,Karachi
+988c493b-a732-4c44-8119-f71d1105cae5,2025-07-07,8efd777e-2375-4e36-a6e1-3cdfdd07ab56,Storage - Happy,Office Supplies,Storage,294.76,1,0.3,-29.48,Central,Peshawar
+22ec42e8-4655-4d10-96a8-88995d0629c8,2023-10-30,4abb705d-28bf-435e-af3b-0ca36ca6c215,Paper - Try,Office Supplies,Paper,966.17,1,0.0,193.23,South,Karachi
+3690f367-cf40-464e-abc3-4cd61341da59,2025-04-10,d682aae6-1efd-4792-9ff6-f92991957dba,Paper - Fly,Office Supplies,Paper,831.68,3,0.1,83.17,West,Islamabad
+c29088e9-c78e-4cf4-b105-6ccd160b8569,2024-01-03,603e8ae9-e07d-417e-abd6-96a5c74208cf,Chairs - Despite,Furniture,Chairs,983.62,1,0.1,98.36,West,Multan
+b000c008-6996-44af-a318-da3bb93381ef,2024-10-29,28ae0243-6a20-41b5-b239-6d79e91c5fdf,Binders - Debate,Office Supplies,Binders,383.43,4,0.2,0.0,South,Karachi
+1b6ed15a-3bac-4d20-951a-bcb6e06624d1,2024-10-26,9a5cd581-c8ee-4a71-b579-6594cdb6b034,Laptops - Start,Technology,Laptops,847.55,1,0.2,0.0,Central,Multan
+14d2cade-7fe6-4894-be73-54f2567a6a2d,2024-09-05,0ca2c0c3-42e7-44f3-8664-2c051814c797,Phones - Pm,Technology,Phones,162.17,3,0.0,32.43,South,Peshawar
+fa860172-ccbe-429e-a8af-828a2051e76b,2025-02-03,5ad55ec0-8da2-4e3b-8bbb-96804cff3252,Storage - Rate,Office Supplies,Storage,364.5,3,0.1,36.45,West,Quetta
+e10f12ff-5ea0-4989-8a6f-173aca5c55fd,2024-01-06,c81d8def-ec3c-4fb2-9937-98730d525668,Laptops - Education,Technology,Laptops,167.78,5,0.3,-16.78,East,Islamabad
+88dae605-a020-476a-989c-ee28a67ffae0,2024-08-06,a6f4d89c-8196-4bea-a942-8d45113c509c,Phones - House,Technology,Phones,666.7,3,0.2,0.0,South,Karachi
+b507ba62-a52a-4805-9d5e-7fde403154bf,2025-03-09,b72f9731-0b7c-4419-a3dd-89ef174a3671,Storage - Company,Office Supplies,Storage,480.11,5,0.0,96.02,East,Multan
+ae0fe21e-6840-4960-a4bd-eb741064db3a,2025-02-06,1419fd57-42dd-4440-9329-9ce14c04e142,Tables - Fact,Furniture,Tables,247.94,5,0.1,24.79,East,Multan
+4f782334-c66f-432e-a55b-4f5ea19b0c86,2024-04-06,660b76a1-4d99-4288-85a2-656e49b535ae,Tables - After,Furniture,Tables,916.77,1,0.3,-91.68,South,Quetta
+25bf05a8-40dd-4566-95ab-91e17b3a71e6,2023-08-09,acb91f01-d895-4884-94fb-bbe03bada5be,Paper - Sign,Office Supplies,Paper,34.46,5,0.2,0.0,Central,Peshawar
+0472a652-227e-42a4-bc74-1c83b8e4bbaa,2025-04-06,dcac0ce5-41df-4a30-ab9b-0a6d89a4bd02,Accessories - Some,Technology,Accessories,899.3,2,0.2,0.0,East,Lahore
+ace5ebe3-63e1-4c08-bcd4-b9f2439b7fcd,2025-01-27,061b1154-75b5-49c2-a110-28b4ed7b8a9d,Laptops - Condition,Technology,Laptops,537.87,1,0.1,53.79,West,Faisalabad
+7e5abbfd-b0df-4261-9bdd-12e954bb7fb2,2025-06-01,d7c8a81f-3f17-4156-92d9-055a7fe64b20,Paper - Put,Office Supplies,Paper,837.31,2,0.3,-83.73,East,Multan
+a4a79b1c-ce00-43c8-b78c-f478397141d2,2023-10-17,30c38934-2384-49ff-9e2b-1dcbfeb55ca6,Binders - Perform,Office Supplies,Binders,33.52,3,0.0,6.7,East,Lahore
+95b2449a-2e41-4997-8f73-1fd60aadb917,2024-06-06,cfd96c40-47c3-4ca5-af7d-192f110dd3f6,Phones - Lawyer,Technology,Phones,796.27,5,0.0,159.25,West,Islamabad
+728c84fd-cc85-4168-8280-21899b791995,2024-03-28,ca8d88c8-beda-42cd-80f0-dbfb66b6ed32,Tables - Drive,Furniture,Tables,456.61,4,0.3,-45.66,South,Lahore
+75919408-2670-43b2-bf09-4945450da773,2023-12-18,f12c713b-cd71-4b23-b02f-ecf52972f838,Bookcases - Opportunity,Furniture,Bookcases,127.12,1,0.0,25.42,East,Multan
+54258f1a-acfe-42bd-841c-1135c17682ee,2023-10-27,2c584789-4644-43ca-8844-69ef29724c0c,Accessories - Involve,Technology,Accessories,928.77,1,0.2,0.0,South,Quetta
+ccfee902-4fba-494c-9785-74fa916ede96,2024-08-10,f09832a7-d207-4d67-851d-e1bb7669badf,Accessories - Pm,Technology,Accessories,767.62,4,0.3,-76.76,Central,Faisalabad
+a29e26e5-6e12-4925-a733-97c06494c704,2024-04-22,8d8c5ea5-e8be-4c7d-8edb-d4f1a33aebca,Binders - Right,Office Supplies,Binders,479.25,5,0.1,47.93,West,Multan
+ec658ec5-ea36-4874-aa1a-09d40e51d799,2024-01-10,b4d130cf-9ac9-4047-8050-2cb3aa2311cc,Bookcases - Five,Furniture,Bookcases,302.03,2,0.2,0.0,South,Lahore
+f0094b58-7136-4d5c-ba2c-2c58238c8a21,2024-04-18,f8f59b2d-4d5f-440e-bc1c-0acf7bc4f252,Storage - Concern,Office Supplies,Storage,149.96,1,0.0,29.99,Central,Quetta
+9e0c6b99-9efe-4ed3-b799-98d8cab1415b,2024-08-03,8e6333c8-ec4f-42c2-a6ae-5909dffb916c,Binders - Study,Office Supplies,Binders,311.64,3,0.1,31.16,Central,Multan
+b8071255-42eb-408a-944f-93a16f78d3bc,2023-11-08,9e4b9b0f-bdc1-441b-b73b-29db73738d86,Binders - Agency,Office Supplies,Binders,169.34,2,0.2,0.0,West,Lahore
+4f34f494-3995-493b-ba9c-1eba96ae518a,2024-08-15,0bb02207-b403-4be7-9b7d-68f427d944bb,Laptops - Lose,Technology,Laptops,801.66,1,0.3,-80.17,East,Islamabad
+e73bffd1-cf15-4720-aef4-6280db11735d,2023-09-24,7dfec042-b828-424d-b3c5-f5ec8c54c60b,Binders - Again,Office Supplies,Binders,258.18,2,0.3,-25.82,South,Islamabad
+abeb5a1a-7817-4b1f-aace-7d3fa03ccf72,2024-09-06,8f5efa07-61ab-4231-81a3-7b176c240859,Laptops - Resource,Technology,Laptops,658.92,1,0.2,0.0,East,Karachi
+1c7904f6-8aaa-40c9-bf14-de499422e89a,2025-02-25,37f1a708-6e6b-48b8-8366-7abab52ee529,Tables - Attorney,Furniture,Tables,456.14,5,0.2,0.0,West,Quetta
+223b0610-9340-4db9-9ab2-d326bb352f2b,2024-02-18,497793c2-a654-42be-a8e0-06e2f3933381,Paper - Us,Office Supplies,Paper,809.62,4,0.1,80.96,East,Islamabad
+709263cd-34e6-4524-8c98-c109cf6ad8ed,2024-05-01,3e5b5cbc-f75f-4242-aff6-a2265e1a7866,Phones - These,Technology,Phones,715.08,4,0.2,0.0,South,Karachi
+84ea888a-f30f-481f-8885-e478e57ba4f8,2024-06-15,1c7cda20-5928-4148-af4a-9970208c3730,Storage - From,Office Supplies,Storage,338.25,4,0.3,-33.82,Central,Islamabad
+86e46828-5080-4865-b4dd-0811f91d9ae0,2024-03-31,420ea016-9a0e-438d-a6a0-d9ef28f05971,Tables - Production,Furniture,Tables,556.16,2,0.0,111.23,South,Faisalabad
+092efc37-be19-4d59-9861-7261683f6fe5,2024-06-18,fd0ea670-b9b6-4f1f-bc8d-de379f3b5943,Laptops - Wind,Technology,Laptops,204.47,1,0.0,40.89,East,Faisalabad
+cb221142-96aa-4afe-8721-a4935a092868,2024-11-26,f476c768-a309-4307-8fed-5ab5da0af780,Storage - Standard,Office Supplies,Storage,40.88,5,0.3,-4.09,West,Lahore
+93a6677a-0c42-4cee-9359-6801c0ce320e,2025-05-19,2ef71201-7774-4e68-9d45-7ff913eba6f7,Paper - Sense,Office Supplies,Paper,548.03,5,0.3,-54.8,West,Islamabad
+5160d9e8-bca8-4814-bccc-aed94b2697e4,2024-05-04,56e8973d-aa0b-4910-9638-1bedd901e425,Chairs - Station,Furniture,Chairs,892.52,5,0.2,0.0,West,Peshawar
+7e3deb63-f8ea-4366-b80e-3a6614e24aa6,2024-09-14,e04178a3-7b4f-43fa-af16-e8de4705facf,Storage - Season,Office Supplies,Storage,99.65,3,0.0,19.93,West,Faisalabad
+ef2f0d94-467a-4eb5-ba32-62334c349cfb,2024-03-11,9ccbbde1-e12f-4aa6-83a7-ca3c795567cc,Storage - Street,Office Supplies,Storage,174.19,5,0.1,17.42,Central,Karachi
+469a6b6e-e92f-46cc-a341-fef404fa4900,2024-09-27,0fc10800-6f5b-49f4-bcec-85e23c4e2099,Laptops - I,Technology,Laptops,949.22,2,0.3,-94.92,South,Lahore
+efff9831-e4fc-47c0-b2c5-52ceb910319b,2024-07-13,b85c037f-f3d7-4520-8c49-d9197844fad1,Accessories - Reason,Technology,Accessories,239.43,3,0.2,0.0,West,Lahore
+b2b07494-caaa-4310-93dd-3d759c244da5,2024-02-17,7658c619-c968-46a7-9b33-b346142821f4,Binders - Spend,Office Supplies,Binders,522.71,3,0.3,-52.27,Central,Peshawar
+3e0a45d2-54f3-47e7-99f7-8264db9200e5,2023-10-07,09e913f6-1cd3-41a3-8077-d41f66d2604e,Phones - There,Technology,Phones,980.78,3,0.0,196.16,South,Faisalabad
+53596f0d-b816-4b9a-84cf-9f08bfe5befa,2023-11-02,07f50126-ecd9-4e81-8539-5ad4d2d06428,Paper - Put,Office Supplies,Paper,582.85,5,0.1,58.29,Central,Multan
+e39b685d-26ec-430a-8840-dba8cd1ea612,2024-06-12,31d0f025-303d-4479-9125-aae95b61609c,Tables - How,Furniture,Tables,591.8,1,0.2,0.0,Central,Karachi
+5b21b351-a89b-47b1-a48f-6649e60300fb,2024-05-11,594ca017-c64a-472d-859c-295cdf2259e6,Paper - Director,Office Supplies,Paper,359.37,3,0.3,-35.94,Central,Quetta
+15930064-8615-47d9-bf21-f519cc6b3655,2024-12-07,af1dc3a8-2f33-4422-a8d2-47c65f342876,Laptops - Method,Technology,Laptops,883.21,4,0.1,88.32,West,Lahore
+d07d59b1-0002-4211-b5cf-8c1d5547af11,2024-03-03,9b7a04f9-1d87-461c-8608-b6f63e6bf9a8,Storage - Hold,Office Supplies,Storage,288.0,2,0.1,28.8,West,Islamabad
+f1bb81b7-72a9-411c-843c-d8be5facb371,2023-10-06,b2505173-3c31-422d-9f6e-4286ea5e8801,Storage - Traditional,Office Supplies,Storage,818.79,2,0.3,-81.88,South,Multan
+055c8974-72eb-4734-b7ea-e593562db849,2024-11-21,4695230e-b0ec-45a2-9d8b-786b21d2f654,Accessories - Sell,Technology,Accessories,678.48,4,0.1,67.85,West,Multan
+6f6b6193-e5db-4c6f-9f7d-093876f791e9,2023-11-14,9e5e538a-8358-4e95-b361-cfa7e5db330f,Chairs - Stand,Furniture,Chairs,251.23,2,0.1,25.12,West,Multan
+92df4fd0-4e62-4535-a924-5c32cab86166,2024-09-10,5661914e-23ef-42de-a709-11277a289eef,Binders - Newspaper,Office Supplies,Binders,891.89,2,0.0,178.38,West,Islamabad
+cad70f6d-d3e8-4e7a-9ba6-0c1e3e9c70cb,2024-02-10,4f7927a5-b28c-48af-945e-ce138ec0dcf1,Laptops - Break,Technology,Laptops,958.66,5,0.0,191.73,South,Lahore
+e3e1c833-5f14-422b-80cf-4564006e39f1,2024-11-20,3198470b-52ce-40bf-a1a9-e6463487bf2e,Accessories - Order,Technology,Accessories,610.46,4,0.3,-61.05,West,Karachi
+f545bf06-6993-44e5-a599-6cc1a1e8d6b2,2023-09-21,68331401-bd48-4028-bf0a-bd9c8105138a,Bookcases - Bit,Furniture,Bookcases,151.29,5,0.1,15.13,South,Karachi
+554defd3-7fa4-4938-b7f9-5694252c073f,2023-09-12,d2e24923-5a75-4338-9224-685cf65ff1c8,Storage - Young,Office Supplies,Storage,349.24,4,0.0,69.85,West,Peshawar
+f73d67e3-3d9e-45e4-acda-406c1c25863e,2023-09-09,4765701f-0c06-4fad-90fa-33bbb613a68e,Chairs - Stock,Furniture,Chairs,117.48,2,0.3,-11.75,West,Quetta
+f5b002e4-47ac-421e-9cc8-0137d176cf26,2024-10-04,f5ce6dcf-44e8-4195-9a51-a4ffaac51e52,Phones - Page,Technology,Phones,481.11,5,0.0,96.22,East,Lahore
+f9c8b9dc-9b5d-4d1e-b2f6-9db694bbfd7a,2024-03-28,f42ce48b-24c8-4a2b-b36f-0d20ee5255f3,Bookcases - Get,Furniture,Bookcases,139.03,5,0.0,27.81,Central,Quetta
+07bb26d8-b5e6-4979-8eda-ef4d654501ce,2024-04-11,79167362-277e-4371-9b45-6f2dc717a2a2,Tables - Watch,Furniture,Tables,876.08,5,0.3,-87.61,West,Faisalabad
+eb295547-5cbe-406f-9ce6-17a959ff6d9c,2024-10-12,57e0a299-9a83-4bb9-a0ff-adfc68ff09cf,Tables - Partner,Furniture,Tables,357.01,5,0.0,71.4,Central,Karachi
+9c94bffa-dc00-42f0-9f1a-2e4154e836b9,2023-08-06,ef722163-4008-400d-8a5c-6376e25195fb,Tables - Paper,Furniture,Tables,768.2,1,0.2,0.0,Central,Islamabad
+62021ec5-3d26-4b13-ba0a-a91ad46ffe7b,2023-12-31,8dca0339-6852-4252-8c68-fe288a3932b4,Phones - Career,Technology,Phones,712.06,1,0.0,142.41,East,Peshawar
+7d4ad917-9dfd-4062-af03-08b62d4b874c,2024-01-14,c048888f-8652-47f7-9565-d21229a259e1,Binders - Share,Office Supplies,Binders,690.89,3,0.3,-69.09,South,Lahore
+36840e08-a493-41b2-8eb5-184347ff6d37,2025-04-10,47faf747-abdb-41a6-a485-223cd3cb7ad7,Accessories - Enjoy,Technology,Accessories,655.06,3,0.2,0.0,Central,Quetta
+a35ca123-c339-4e74-b46e-b23c69f6c74a,2024-06-15,3d98de09-05b7-4340-9046-4d9533fd1ca4,Bookcases - Respond,Furniture,Bookcases,282.8,4,0.1,28.28,Central,Quetta
+1fed75d5-c0bb-48ed-ac6c-3e5a1ecb201b,2025-06-04,3cdab8b3-848f-43bf-8ddc-0198f012caec,Paper - Court,Office Supplies,Paper,186.93,5,0.3,-18.69,South,Islamabad
+9bdfb767-345f-4281-a721-c64a7f3ee671,2023-12-31,9f1a96e0-b3ac-456c-aa12-99cae96abf48,Paper - Bad,Office Supplies,Paper,776.45,4,0.1,77.65,East,Multan
+93d798de-faa3-43d2-b818-7869c823937d,2024-02-06,7e363b0d-726e-4f1e-83f9-10babad2284b,Accessories - Citizen,Technology,Accessories,785.28,2,0.0,157.06,West,Quetta
+2a30837d-65e3-40d4-a17a-c64db0253b18,2024-10-13,89d02ac1-089d-43fb-8c0d-15d5d54454ce,Tables - Share,Furniture,Tables,802.85,5,0.0,160.57,West,Peshawar
+e4c5ed79-4a1c-4474-80ad-593ecaa49f2f,2025-06-07,c56832d6-aba9-4bc5-926d-e9d84421a9ea,Binders - Away,Office Supplies,Binders,806.33,2,0.3,-80.63,Central,Lahore
+a7e093a3-4c20-4dd2-b2fe-8ecfe25c41f4,2024-03-25,a57cc032-dec1-4e2c-8048-6976f4a84bab,Accessories - Boy,Technology,Accessories,229.55,1,0.0,45.91,Central,Peshawar
+f133e48f-5925-4fb2-977e-4ad80b641f89,2024-12-09,c865f4f8-1d7c-4e9f-ac94-b952f913e437,Storage - Voice,Office Supplies,Storage,525.8,5,0.0,105.16,West,Multan
+1b93387a-bb7a-462e-9c75-253927dabb23,2023-12-06,aded369b-053e-4078-8254-12d51cc8af31,Tables - Red,Furniture,Tables,20.6,5,0.2,0.0,West,Lahore
+a19b4c99-44d2-4875-8089-c3a79782f692,2023-10-26,671d1f2c-b651-41cf-b93d-fe3a4b1e9a9b,Storage - Wear,Office Supplies,Storage,520.66,2,0.1,52.07,East,Islamabad
+69d473b2-6200-46dc-b363-1f6261ac8daf,2024-05-03,de6cc35c-ec07-4611-a3b6-5ca9a06e19d5,Laptops - Point,Technology,Laptops,10.28,2,0.0,2.06,South,Faisalabad
+4dd9e8c5-6110-479e-b3f6-b41a4108ef42,2023-12-13,da7c67a4-72e2-49cb-b132-d1d9eab934a5,Tables - If,Furniture,Tables,672.97,4,0.1,67.3,East,Multan
+dbbdf539-955c-4d3f-95eb-b1875f879152,2024-11-13,3037bd85-f312-46f3-a51c-4e0079e3ad91,Binders - Direction,Office Supplies,Binders,919.99,5,0.2,0.0,South,Islamabad
+9ac83c39-bc41-4f40-9f38-bc2f6f74e3a1,2024-05-13,16d11da3-13ea-4686-ad89-1cafabd81142,Chairs - Bad,Furniture,Chairs,610.3,2,0.3,-61.03,Central,Quetta
+b91370f5-28ed-424f-ae7b-ec22af9b6d26,2023-10-11,52b5037c-76ac-4267-976c-6fa8e0799b58,Accessories - Go,Technology,Accessories,183.28,5,0.0,36.66,East,Quetta
+ee6bf319-1c0a-46e6-8da3-3a668736f596,2025-07-10,80728ad2-ebb1-4ef0-b684-e824f5b09999,Tables - Let,Furniture,Tables,947.55,5,0.2,0.0,South,Multan
+6189c397-e696-4a17-bd8a-cc76164ddaad,2025-07-03,d4f483d5-6f73-4e37-86e8-326af64053d6,Tables - Cup,Furniture,Tables,567.54,2,0.2,0.0,Central,Multan
+41d3c5b9-f6ee-43ee-8293-21a0f5ec603e,2025-02-10,6339eab2-212f-4df2-99fe-86da77219f6f,Bookcases - Because,Furniture,Bookcases,863.4,4,0.0,172.68,South,Lahore
+a3ee4da7-b745-4bbb-a3bc-b2bf64fa1325,2025-05-23,53c46303-f5b8-491f-9768-09f464e19e13,Bookcases - Easy,Furniture,Bookcases,790.77,2,0.1,79.08,South,Peshawar
+d6b36cd2-0e03-4463-b6fd-c3f3c5e1e286,2024-03-17,9ad62546-c787-42a4-bd27-4ceac4f4be1f,Bookcases - Over,Furniture,Bookcases,540.3,3,0.1,54.03,South,Lahore
+4d7b9bbd-ce72-4e42-ab49-202913c9b716,2025-03-14,b024b31d-b00e-44c7-95cd-4ab40d4d605f,Bookcases - Best,Furniture,Bookcases,751.3,3,0.0,150.26,West,Peshawar
+4675b13c-4dcd-4f13-abaf-a4c48cdb0a9a,2025-01-27,9e3c0936-eb71-4935-adb7-b0bc2adb38e7,Tables - Tree,Furniture,Tables,226.38,5,0.2,0.0,West,Multan
+6b135b27-34e6-44b8-94b3-69a6b600a931,2024-10-29,3992d3ec-fc8c-4c93-a74a-2269531256a0,Binders - Energy,Office Supplies,Binders,504.01,2,0.1,50.4,West,Faisalabad
+12d0e17a-1614-4086-a13d-ca5292365b01,2024-04-28,c04426df-41a2-4fef-866f-dd8519fb2e9c,Chairs - High,Furniture,Chairs,236.92,2,0.2,0.0,West,Faisalabad
+74847e50-37c2-4f60-ab0c-9183eb13c97d,2024-04-22,bcdb4752-9955-4d7b-8a3d-398256e9ee4d,Phones - Reality,Technology,Phones,920.99,4,0.0,184.2,East,Faisalabad
+7b6292cd-12fe-4160-9dfc-74899590098e,2024-04-30,d23d2a6b-f5ae-41ac-ac1e-b264545f9858,Tables - Laugh,Furniture,Tables,624.46,4,0.2,0.0,Central,Karachi
+26d99d2a-30ff-401e-95a3-fbde37ec346b,2024-11-26,cf536622-4c51-4726-93bf-17ee61ddcd37,Paper - Later,Office Supplies,Paper,403.9,5,0.1,40.39,East,Quetta
+96d0ef8b-30a8-4ddb-86aa-788cd01b4fd8,2024-02-01,23788eb1-2aed-4e6d-ab54-31dab8b8ba37,Tables - Stop,Furniture,Tables,940.26,1,0.2,0.0,Central,Faisalabad
+5bac7666-f6dc-4d49-ac7d-bd156505c9b7,2025-03-19,d4a39011-f398-4466-9339-4d2d9ee43eee,Binders - Simply,Office Supplies,Binders,462.62,1,0.3,-46.26,South,Multan
+ca9ad8cc-0f6f-4eed-bf31-1e4e17a63a93,2025-06-30,f97a2a32-9611-4a03-bb1e-76fca66c2643,Phones - Suddenly,Technology,Phones,677.36,4,0.0,135.47,South,Islamabad
+777a9f06-f00f-4849-912d-ed73b4ec2de6,2024-01-25,93eefd86-0b01-4114-a70b-9c134385e01e,Paper - Style,Office Supplies,Paper,195.28,3,0.1,19.53,South,Peshawar
+7bfd4af4-6f93-47f4-99a9-242b0874b895,2023-12-15,e9cac1bb-b609-4f68-b273-f3473310b63d,Paper - Machine,Office Supplies,Paper,372.26,4,0.3,-37.23,West,Peshawar
+8e0a6474-6015-4418-9d22-a5395731b7eb,2023-08-06,1be2574a-9bbd-462c-ac7f-24122ff7aaae,Paper - Certain,Office Supplies,Paper,371.43,4,0.2,0.0,Central,Karachi
+9622f6be-a231-40a7-9fc2-4a51834fce8c,2023-08-15,4ed8163e-2319-401a-a09e-0abd96aa4f60,Binders - Religious,Office Supplies,Binders,979.48,2,0.0,195.9,South,Faisalabad
+238481de-d68c-419e-a281-b084a9313278,2024-05-05,1acc33b3-cb19-40d5-9a2a-4273814cdf30,Laptops - Small,Technology,Laptops,437.9,4,0.1,43.79,West,Faisalabad
+23ec9410-f28e-4e18-8a15-8cc8f23ef4c0,2023-08-26,97c60021-b8eb-47f5-8bd7-d4e8aad70b60,Binders - As,Office Supplies,Binders,478.26,1,0.1,47.83,Central,Peshawar
+27a948d1-d8a0-4658-b548-fd83cc3705dd,2025-03-16,636bc90d-3d55-4614-a884-1b9abfd24585,Laptops - Bar,Technology,Laptops,521.84,3,0.3,-52.18,South,Islamabad
+bb977b54-8608-400a-8642-eb84c350f12d,2025-07-25,6b5ace03-9059-41ec-a487-4e9b585a43e7,Storage - Practice,Office Supplies,Storage,57.23,1,0.1,5.72,East,Karachi
+67844999-4649-42b6-8355-00054fbe660e,2024-01-09,7c472aed-7ae4-4344-b2fd-f3accd4b3e1b,Tables - Sing,Furniture,Tables,840.58,1,0.3,-84.06,South,Islamabad
+2bec2927-1c05-4a3c-bae4-f908b3523a76,2025-07-06,a95957da-8eec-44f8-a35e-f01593ef0a7c,Tables - Mention,Furniture,Tables,564.75,3,0.2,0.0,East,Peshawar
+5b74e9ef-70c7-40e4-822c-490399efa3d3,2025-02-12,80e0dcf1-d157-49e5-97fb-4e01afc95243,Accessories - Important,Technology,Accessories,868.69,5,0.1,86.87,West,Faisalabad
+e486923b-2207-47cf-94d0-3682066d3d83,2024-08-30,5fd4006b-fe92-4adf-a6b8-657142e7e6f5,Tables - Catch,Furniture,Tables,331.84,5,0.3,-33.18,Central,Lahore
+0c52fb8f-b31c-4963-9268-3d344bcfe5d3,2023-10-14,4b6aae58-1396-4a5c-9eff-6dd4d4d919b9,Bookcases - Glass,Furniture,Bookcases,293.66,2,0.1,29.37,South,Peshawar
+633408e9-5e6d-490b-832b-3b61630cb94f,2024-01-17,dee4db66-f1cc-4d33-ae6a-60018a36c6d6,Storage - Theory,Office Supplies,Storage,575.92,1,0.0,115.18,West,Islamabad
+711d2444-c227-41b0-b40f-9cd58511190b,2023-08-20,f78489d3-bdfb-457b-9f1e-c2b5236cb4b9,Accessories - Everyone,Technology,Accessories,323.71,3,0.2,0.0,Central,Islamabad
+16a89fcc-427e-4fe4-8425-a6ede7d62474,2025-05-22,951051b7-4b50-41b6-8f70-c8027a6d0624,Tables - Low,Furniture,Tables,750.42,5,0.3,-75.04,Central,Karachi
+d003f50a-1cf1-4fab-94c5-f965f5b8ac14,2024-06-26,d151c196-161e-443d-86a9-dbeb50397622,Phones - Realize,Technology,Phones,133.79,2,0.2,0.0,East,Karachi
+87881eb3-58d1-410c-bb0e-48fedf2036e5,2023-09-05,44bfbe44-2b1f-459c-9682-196fe25e39ca,Accessories - Room,Technology,Accessories,111.98,1,0.3,-11.2,East,Lahore
+299ebedb-a7a4-4cb1-aee7-d3fb0a1dc74d,2025-07-31,715c6584-4769-4c93-90df-3ef6c8816bc3,Bookcases - Customer,Furniture,Bookcases,767.35,1,0.0,153.47,South,Quetta
+60c57881-8962-4bf0-bf6f-9895e4ca30af,2023-09-21,29f24ab1-7ef4-4113-9772-a66f1f6eb13f,Phones - Deep,Technology,Phones,658.28,4,0.2,0.0,West,Karachi
+c0c8596a-727c-4f8c-a08f-81d65c839fa5,2024-10-16,c8b528fe-66ee-4128-85c2-bd70060be88b,Paper - Item,Office Supplies,Paper,448.73,2,0.1,44.87,West,Lahore
+c57ab0fb-0478-4bbd-bb3b-f372584c5b59,2024-03-11,e961481d-472d-4bbb-a724-b0f518b61adf,Laptops - Listen,Technology,Laptops,363.27,3,0.3,-36.33,Central,Faisalabad
+5e462eb0-c271-4fa0-ae5f-0c46d3a3c74c,2024-12-22,a1f7a425-accb-4ecd-a563-7388eb934353,Paper - Story,Office Supplies,Paper,553.06,2,0.1,55.31,Central,Multan
+4631d0e3-951a-452e-919f-a5c7451d332a,2023-10-11,015ab320-0f7a-40fc-97c4-b82fb3b9c30b,Storage - Among,Office Supplies,Storage,878.52,4,0.2,0.0,South,Peshawar
+a5e7d32c-7291-4cbb-bbfb-c8bd307dda3a,2024-03-07,1f496d77-f768-4af5-88bb-74d78dd78223,Binders - Case,Office Supplies,Binders,806.66,4,0.2,0.0,South,Peshawar
+20244a47-f5ca-4828-9d43-33a70d3ee46e,2025-05-13,9df93b17-c5d6-4014-bc2f-9498a2f82613,Chairs - Choose,Furniture,Chairs,310.54,1,0.1,31.05,South,Islamabad
+fb06293e-cd8e-4fe2-b956-8bd6f00e5367,2024-01-27,5e460cfd-a4c9-4e45-83ca-9958258a275e,Bookcases - Sit,Furniture,Bookcases,18.23,4,0.3,-1.82,South,Lahore
+acfca173-3f1a-48f0-80bb-dcedd13c5b01,2024-09-04,0c86230e-d1d5-49c8-87f1-037f586a6c27,Tables - Possible,Furniture,Tables,601.03,1,0.2,0.0,West,Peshawar
+a91095d3-a645-436a-8c7c-b17b0daf9a04,2025-07-26,78c39811-4416-414b-89ed-c0252bf3a8d8,Paper - Until,Office Supplies,Paper,400.8,2,0.3,-40.08,Central,Karachi
+1bf43116-ab8b-4c72-adad-0fb794c83c66,2024-12-11,f57844cf-d777-4f2c-b8a2-d2729175b0e4,Chairs - Draw,Furniture,Chairs,428.02,2,0.2,0.0,South,Multan
+82351915-148b-40fa-b681-ce9f30971d7b,2025-05-20,c5b0e4a6-6d76-4283-9c67-210931338abb,Storage - Left,Office Supplies,Storage,810.72,4,0.1,81.07,East,Karachi
+d38e908a-3f63-4100-b762-c4e678d11f59,2024-11-07,1ef3a0d4-50a7-4a30-a007-e66d2e3eb92a,Accessories - Possible,Technology,Accessories,119.25,4,0.3,-11.92,South,Multan
+4bca8902-00ac-4334-abb4-ef708ffd219a,2025-07-24,6bf5a216-bad1-4223-93f8-11ddfbdd950b,Paper - Audience,Office Supplies,Paper,195.91,1,0.1,19.59,East,Quetta
+2a6752f7-1ef3-4dab-8cef-006aafa6341a,2024-02-27,2a74ea18-a885-4890-b275-fd7be0490ee6,Phones - Industry,Technology,Phones,972.61,3,0.2,0.0,West,Multan
+90e9ad89-baef-4566-9e35-7e8053148d38,2025-04-22,5670612b-4342-4934-b927-d14e9b7f8e9d,Bookcases - Let,Furniture,Bookcases,18.12,1,0.1,1.81,East,Peshawar
+f07155eb-ffd1-4c0f-a26b-24620f754840,2025-03-08,db1fda65-571d-4180-b7a4-b4eca5715e28,Accessories - Different,Technology,Accessories,426.04,4,0.2,0.0,Central,Multan
+f8e3b852-76db-4972-990b-9a9324a5238c,2024-07-29,f1c8b4be-dbcd-4e1b-950b-d120f0ac70b2,Accessories - Establish,Technology,Accessories,89.42,2,0.0,17.88,South,Faisalabad
+ddd3fd6b-0d1e-409c-951d-4d36a81c2547,2025-07-04,05a0e64a-73fc-4560-9a9a-10d984c671f2,Chairs - Air,Furniture,Chairs,547.76,2,0.1,54.78,South,Faisalabad
+72697be0-961b-4ed4-a8ed-cee87b53158a,2025-06-16,ddc7239a-0c70-4ee1-9479-7f5a6374572e,Chairs - Reach,Furniture,Chairs,130.74,2,0.3,-13.07,Central,Karachi
+cb75f174-f572-4a04-9a03-0758e9bfa1cd,2024-11-16,febb77ea-572b-4d4e-8fad-3eb1723e38b4,Binders - He,Office Supplies,Binders,207.19,1,0.1,20.72,Central,Peshawar
+43b4a6ed-4ce2-4754-830e-e754ac778d2f,2023-10-08,68b4e1d6-93c0-4128-91e8-cb59eb3e342c,Paper - Admit,Office Supplies,Paper,936.85,2,0.0,187.37,East,Islamabad
+07efb485-b9d5-463f-a7bb-9e931cab86af,2025-04-05,548919d9-1d2b-4173-878c-2d4563e3e54c,Bookcases - Condition,Furniture,Bookcases,305.82,3,0.0,61.16,West,Lahore
+13e3e268-42c6-4132-ae59-a83b9795abfe,2023-12-07,a47f3e00-b4b1-4a68-9b38-28b81d342ee7,Laptops - Main,Technology,Laptops,439.82,1,0.1,43.98,South,Quetta
+9a781b87-d0c5-4e55-8838-ea8de3e9bb6b,2024-10-13,b2418571-8dd9-4045-ae80-6efdffbb82f8,Accessories - Entire,Technology,Accessories,791.25,1,0.0,158.25,Central,Multan
+1920de56-4932-4a8a-9724-f6287b7550e1,2024-12-09,764377cc-3ded-4c04-8264-a0ec8a870419,Binders - Manage,Office Supplies,Binders,377.68,1,0.1,37.77,West,Peshawar
+a8655d4c-1f00-4716-acc9-01c42acb52ad,2023-11-20,482bf4ef-3537-406f-b7c2-9eea8424005a,Laptops - Idea,Technology,Laptops,622.46,1,0.0,124.49,South,Multan
+3b4d48fa-7664-4616-bde0-39a7142a0ae5,2024-02-06,881161e6-6b85-430a-ac28-ebc95750515b,Laptops - Space,Technology,Laptops,540.99,1,0.1,54.1,Central,Karachi
+737c7474-6854-486d-83d4-551891d2800b,2024-01-13,43363378-6336-4d94-b9e3-5657fd2c7f5c,Bookcases - Street,Furniture,Bookcases,790.68,3,0.3,-79.07,West,Lahore
+c9e42861-db63-48b8-84e0-df859def81f9,2023-11-19,fc4ee78d-d33c-4238-88f0-2a24c8af157a,Paper - Growth,Office Supplies,Paper,364.59,2,0.2,0.0,East,Peshawar
+d45e07e2-e625-4ecc-b2f5-eda2bdfd864f,2024-01-07,64e6f3b7-e012-40f9-a317-a9176068f04f,Paper - Year,Office Supplies,Paper,563.43,5,0.3,-56.34,West,Quetta
+1e2838d0-ba8c-4adc-b90d-f81fdf3b03b2,2023-11-16,b8cb13b0-901b-4553-9e58-a16e1c6fb4ed,Laptops - Point,Technology,Laptops,354.19,4,0.2,0.0,West,Lahore
+2b07fef9-2e3c-4ae0-95be-696d73b7d77c,2024-06-09,719b7286-9f60-4eaf-a1ab-f82f313cffd5,Binders - Too,Office Supplies,Binders,454.89,3,0.2,0.0,Central,Lahore
+7c081942-09db-400a-a4b7-0c2988c6d789,2023-09-12,9229de91-3c3d-4952-8c02-e47d2bf5b90c,Storage - Call,Office Supplies,Storage,385.25,2,0.0,77.05,South,Faisalabad
+7bdb6a71-70bb-4c0e-8f17-63e5087a97d0,2025-07-28,d1c4f4fc-cb55-4716-a41b-548a77e55804,Binders - As,Office Supplies,Binders,327.49,1,0.3,-32.75,West,Quetta
+4bde84df-8ac6-485d-a485-3d41934c548c,2025-06-10,3ee77262-1251-4198-94be-76576e55d3b9,Paper - War,Office Supplies,Paper,768.08,2,0.2,0.0,South,Peshawar
+06f86e4e-c935-4866-abf1-9807cf361e8a,2024-03-19,30a86cda-3b52-4ecf-a366-cca566a02718,Paper - Television,Office Supplies,Paper,119.36,5,0.0,23.87,East,Faisalabad
+195cac57-7910-42ea-8972-d4411a7cf2c5,2024-05-14,0b2edd01-7230-4947-8937-3b8b0179938d,Phones - Operation,Technology,Phones,874.76,2,0.0,174.95,Central,Karachi
+c05f0b95-06bc-4ad3-83c5-964635d7ff35,2024-09-04,fd42ae41-309e-4cae-a436-20be14ea6be2,Phones - Air,Technology,Phones,575.3,4,0.3,-57.53,South,Lahore
+a947150f-50ba-47f0-ae26-e17c12295552,2023-09-07,6e38d49a-2dd3-432c-83ec-45b734dfcf4d,Chairs - Upon,Furniture,Chairs,609.89,1,0.0,121.98,West,Multan
+a38d64b3-3d1a-437e-be46-ab6778649e2e,2023-08-17,85053571-457b-4021-8deb-873f2804115f,Chairs - Go,Furniture,Chairs,473.38,1,0.2,0.0,Central,Faisalabad
+46c735d1-ee53-4327-8796-6194cc5feb9a,2023-11-16,68fd152d-5c94-428e-b6e9-9ac611f7f0c4,Bookcases - Table,Furniture,Bookcases,67.72,5,0.2,0.0,East,Multan
+3320222e-8f0e-448f-b1fe-c5f86bda99d0,2023-10-12,bf8e13f1-f442-4415-ad28-364d6ff5b826,Accessories - Perform,Technology,Accessories,87.16,2,0.0,17.43,East,Multan
+3bdc6cd6-2492-41ab-9efa-e3e2bea35d20,2024-10-03,93f0d933-aa0f-43bc-8be8-6177a6f5dae9,Laptops - Bit,Technology,Laptops,391.48,2,0.1,39.15,West,Quetta
+c12062d1-03b3-43e6-9e81-a14ebe5e5683,2024-04-05,9f26eb3f-c654-4dc5-a9b2-1f9cfec249f8,Storage - State,Office Supplies,Storage,421.03,1,0.2,0.0,Central,Multan
+760ea8f4-3b3e-4a58-bc9d-ff09306956de,2024-09-07,d678acbc-1762-4dfa-b392-06965226f108,Paper - Large,Office Supplies,Paper,884.0,2,0.1,88.4,Central,Quetta
+25d33ae5-ef6b-4b3c-a3eb-16f6003b6c6f,2023-10-20,c36653d3-1c1c-4700-ae5e-bde3f04d5300,Bookcases - Together,Furniture,Bookcases,166.59,5,0.3,-16.66,South,Islamabad
+d635cca9-cc7c-4619-96bb-cceb057ab99a,2024-09-16,1e5d6fd1-9585-48bc-a726-95cd738472cc,Paper - Their,Office Supplies,Paper,846.41,4,0.3,-84.64,South,Quetta
+1e6ea979-025d-4684-ac73-78438dbee911,2023-12-06,6bb6e71c-a18f-4cdb-a692-51587c124cea,Laptops - Admit,Technology,Laptops,550.17,4,0.2,0.0,South,Peshawar
+018ea741-7a03-46b2-aa8b-794861cb4d21,2024-06-24,a5ef7e0d-140c-46f1-813b-6b395fded0ba,Tables - Everything,Furniture,Tables,10.19,1,0.2,0.0,East,Quetta
+e08b556c-f9c6-42f4-9bbb-09076bc0ab89,2025-05-14,b49cb6b7-77e2-4b93-aa09-c8825655cd85,Accessories - Site,Technology,Accessories,16.5,2,0.1,1.65,South,Lahore
+006115ec-3bb2-4a93-b1fb-7b51206d57b0,2024-10-10,c885d722-1068-4c98-acd5-c8c93c3a44d2,Paper - Evidence,Office Supplies,Paper,919.92,5,0.1,91.99,East,Lahore
+e7edca3d-105e-4197-bed3-36af12d352ba,2025-06-22,d4cbaf4c-420f-401b-9478-0ec9861caee2,Tables - Long,Furniture,Tables,164.55,3,0.2,0.0,West,Karachi
+4fc33908-e05c-4c86-9ff8-7ed59dfdfa42,2024-12-25,c587e0ac-6a31-46cf-9bee-6057b1c252a0,Tables - Continue,Furniture,Tables,100.99,4,0.1,10.1,East,Multan
+10079197-de72-4831-bab1-9746d3981ed1,2023-08-18,a5ab164a-f1bc-4b59-960b-28f5079fb089,Tables - Behavior,Furniture,Tables,181.17,5,0.0,36.23,South,Lahore
+c966d9e7-4197-419f-af93-653ae0ec7bbf,2023-09-23,6af8b776-7731-41e5-9c95-7a9decc9590d,Storage - Make,Office Supplies,Storage,387.73,1,0.2,0.0,South,Faisalabad
+a6b2d2a5-e18a-483e-a3ea-d7dbdefd60c1,2025-01-12,c7f626d5-cbc2-4f39-acdc-0a1a25120f2e,Tables - Quite,Furniture,Tables,930.94,1,0.1,93.09,East,Multan
+e518450a-2075-444b-9d56-1afbb736c5d7,2023-11-22,7f70df6d-650f-42a4-9cf6-2d64d49003ca,Paper - Born,Office Supplies,Paper,63.59,5,0.0,12.72,South,Quetta
+c447cd30-623f-43b7-9322-280bbf1ca96b,2023-09-10,8a0c6bca-ea62-44cb-8e91-6c79b7678101,Binders - Think,Office Supplies,Binders,333.56,2,0.1,33.36,East,Multan
+ed51fba1-b045-4581-873b-2698711836cb,2025-06-05,83bc008e-fa7c-4b25-b90c-3d3eeb717690,Paper - Throw,Office Supplies,Paper,971.33,5,0.0,194.27,West,Peshawar
+2ffcbfdd-03d3-47ea-b4aa-dffbf3671395,2024-12-17,83f2b40b-e0dd-4826-8af8-76e7fc6db8b5,Tables - Forward,Furniture,Tables,156.53,3,0.0,31.31,Central,Quetta
+8f8f10e5-0948-4477-bdbf-da7d813b09ba,2024-04-18,a79f7e90-e59b-4115-aeeb-4c6fe18448c1,Binders - Season,Office Supplies,Binders,552.67,3,0.0,110.53,Central,Quetta
+43764391-2377-4118-9a2d-3ca9661d9a73,2025-05-26,545abd29-6bb4-4d4b-afac-474d3442ef55,Bookcases - Instead,Furniture,Bookcases,139.07,2,0.3,-13.91,West,Peshawar
+c57f45c3-db09-4af4-91bc-ecd9e9513141,2024-03-15,846c499b-8ff2-43c6-b0dd-2a46b5f06135,Bookcases - Prove,Furniture,Bookcases,575.62,5,0.1,57.56,West,Lahore
+d45ee6de-5dc2-474a-a5fb-15dc9683a73c,2024-06-15,859987e2-de29-44b7-bbdc-33a73977bf82,Tables - Space,Furniture,Tables,330.18,5,0.0,66.04,East,Multan
+56a88821-7f4d-4448-a93c-35a91032e24c,2024-01-06,7081ac2d-2185-4298-a77a-a1a3da02605a,Tables - Quickly,Furniture,Tables,371.61,2,0.2,0.0,South,Quetta
+7516acb4-290a-4b49-8820-1c1cfafdb0d4,2024-01-07,4fff9014-9461-424a-a0a3-48e0fc0e3dec,Binders - Involve,Office Supplies,Binders,771.98,2,0.2,0.0,Central,Quetta
+33eddd2e-4af6-4e6b-baa7-e8b8e1dd8c6d,2025-03-14,24910041-f1f3-42bc-bd7c-584dfbf83458,Accessories - Woman,Technology,Accessories,54.43,2,0.1,5.44,South,Karachi
+1a33af09-a0dc-4b71-8d41-5bd0d7861ef9,2024-08-17,4baa4246-6e00-4396-bdad-4d27d564572e,Binders - Picture,Office Supplies,Binders,121.25,1,0.1,12.12,West,Faisalabad
+80001535-cade-41f9-ada2-5a548246f479,2025-02-08,409dbdb5-fc7d-4462-a11b-181f23af7f78,Chairs - Marriage,Furniture,Chairs,349.84,1,0.2,0.0,Central,Peshawar
+970819a2-f0dd-4ff1-be3e-806396d6f8f6,2023-11-22,e8637864-0bb8-4f63-b37c-3348579b1a8f,Accessories - Value,Technology,Accessories,216.92,5,0.1,21.69,West,Quetta
+fcee0d88-25d3-4c71-8512-ccc31536e3d4,2023-11-08,6f5757a7-06f1-4029-b297-56a950044c09,Paper - Involve,Office Supplies,Paper,553.31,5,0.1,55.33,East,Peshawar
+36e2ccb2-33da-4d05-9b47-3781eebda548,2024-12-31,a5013c86-88e3-4f85-ad8b-9b6f5fe1b5d4,Storage - In,Office Supplies,Storage,531.53,3,0.1,53.15,East,Islamabad
+4cb87072-b684-486f-98bb-a53822d30d8b,2024-12-14,c66a04bc-3366-4601-8679-49c734d3105a,Laptops - Sign,Technology,Laptops,621.79,1,0.3,-62.18,East,Lahore
+e211fab0-9f65-4de7-bbf8-8059b99bdc85,2025-05-27,9ebf8d70-a1ab-4551-a78b-4f2ee1f41219,Bookcases - Throw,Furniture,Bookcases,278.6,3,0.0,55.72,East,Islamabad
+ad469f1b-2627-4746-828b-a93ce3b714b4,2024-02-06,1e565ff5-fb7b-4093-a64b-0e88425403ef,Paper - We,Office Supplies,Paper,238.86,4,0.0,47.77,South,Peshawar
+b2b7c795-196f-4221-9e10-96458205abc5,2024-12-24,73240d1c-a2b3-4971-9114-7ef056c20d29,Storage - Window,Office Supplies,Storage,97.14,2,0.3,-9.71,East,Lahore
+7176c054-da86-498e-b6c3-e069518e70cb,2025-07-05,8ecb2151-2441-451c-9441-8e2ff0f456b7,Laptops - Site,Technology,Laptops,311.88,4,0.3,-31.19,West,Lahore
+e2fe72f8-55da-41f5-8cd2-597f179b001a,2024-12-03,833843a1-46a7-4059-82b5-19792cf78df9,Bookcases - Themselves,Furniture,Bookcases,358.39,3,0.1,35.84,South,Faisalabad
+b35fe44e-b5d2-42a5-9aee-fbb34860ab53,2024-09-07,63d588e6-9136-49cc-b16d-8d7cb16a4f61,Laptops - Upon,Technology,Laptops,265.1,4,0.0,53.02,South,Karachi
+01bf30f2-0a67-4d46-aadb-29755e058a0b,2024-05-10,7c04808c-ef8a-4c30-b595-c2c6ed07d6f2,Accessories - Everybody,Technology,Accessories,898.2,2,0.0,179.64,Central,Quetta
+d76349af-ae6e-4e32-af33-b3745de12d49,2025-03-20,49b59617-1fa7-4743-9527-3c7a371fd009,Storage - Condition,Office Supplies,Storage,873.97,2,0.3,-87.4,West,Quetta
+cca367e9-5431-4aac-9adb-c01f3f51b610,2024-09-28,b225d750-aef3-4906-8f69-d9d40ac63f36,Accessories - True,Technology,Accessories,970.83,5,0.2,0.0,Central,Quetta
+838ce73a-e00a-475b-b322-35198d1284e1,2024-10-14,b583d2f5-d424-446f-bdff-58672d9117a4,Phones - Pattern,Technology,Phones,655.95,5,0.1,65.6,West,Islamabad
+537e053b-c597-457c-a36e-2d78e60c9586,2023-08-31,4fc2a371-ef06-4414-9490-70f2c993fb85,Storage - Market,Office Supplies,Storage,899.66,2,0.3,-89.97,West,Multan
+61b2cc06-8d5f-4c57-b8d9-b5d88a565598,2024-07-09,ea181edb-21ff-4db2-b55e-3baecd3082fb,Binders - Similar,Office Supplies,Binders,324.32,5,0.0,64.86,West,Islamabad
+6ec93d70-0634-401e-bd60-b6ac5ba9b691,2024-11-14,2cf372eb-025c-44de-9bd1-a6e6b0236bcd,Laptops - Walk,Technology,Laptops,39.19,3,0.3,-3.92,Central,Islamabad
+e6f9f52f-0f6a-4264-9da4-86ff1005a03d,2025-05-20,7b95dfe8-cc2b-4122-9082-abe8eaa95895,Bookcases - Media,Furniture,Bookcases,934.43,3,0.1,93.44,West,Lahore
+e9299b2b-0e26-4f2a-9245-720629788c26,2024-01-30,4789e779-8d8e-485a-90d6-49796e6f4db4,Phones - East,Technology,Phones,35.94,5,0.2,0.0,West,Quetta
+080ef7e6-c9cf-4e75-a4c2-65ff5d04ce48,2024-06-15,b65218f9-da01-466e-8898-f54bdb91fa5f,Phones - Born,Technology,Phones,690.5,3,0.0,138.1,Central,Karachi
+403e4e65-1537-4718-aded-ec1c9ab482f4,2025-02-14,fe215265-3cea-40e6-a4f9-a21b1b2b654c,Storage - Easy,Office Supplies,Storage,474.08,3,0.1,47.41,Central,Peshawar
+0a957fec-1bf4-47e7-99a6-8315a70b21ab,2024-06-13,579d3b78-1da1-48a0-8769-0e5db230f068,Chairs - Tend,Furniture,Chairs,172.15,2,0.0,34.43,Central,Faisalabad
+b38b354f-2d68-4154-91b7-439f3ab0f470,2024-07-31,eebf49d5-65f2-4b34-a80f-79984616ade6,Accessories - Fill,Technology,Accessories,950.7,2,0.1,95.07,West,Lahore
+3bc161b6-dc7d-44f6-8ce8-ee1b5d28f60d,2025-04-17,deaab710-aad3-44b9-991d-c363150e9ca6,Accessories - Save,Technology,Accessories,868.46,4,0.2,0.0,Central,Karachi
+e026bff7-71c2-4843-8dce-24fa655ff765,2024-07-15,93355bd9-6c59-430d-8ab5-cc2e913fa12d,Tables - Notice,Furniture,Tables,778.45,5,0.3,-77.84,South,Peshawar
+2f8fb7b7-6189-4251-bce7-c1a44a74e3e7,2023-09-15,59b0bff8-eb8c-4533-a5fe-457c6a1f82b6,Storage - Together,Office Supplies,Storage,576.22,5,0.0,115.24,East,Peshawar
+fb32211d-9054-4b78-9dfa-01ed943ec071,2023-09-03,a9fae5a5-35b0-4865-bd9c-358f4be6a772,Chairs - Fish,Furniture,Chairs,879.0,2,0.3,-87.9,East,Quetta
+aaae6d62-5e3b-4ecb-ae5b-cb07d39bbfbd,2024-06-21,aa06f9a8-2734-4882-ac06-78b2b91924d0,Bookcases - Defense,Furniture,Bookcases,767.51,1,0.1,76.75,South,Peshawar
+363066b4-44b4-4c22-a886-a38a29b4e4c2,2024-03-15,076a5106-cbfd-49ec-beff-774f8650d61d,Tables - Appear,Furniture,Tables,775.94,3,0.3,-77.59,West,Peshawar
+a74b7067-2691-42bb-8790-2e51321963c8,2025-06-10,56b2f5cc-40ad-4d04-9e9e-d51b53d66a78,Bookcases - Close,Furniture,Bookcases,919.84,5,0.1,91.98,Central,Faisalabad
+e981bc00-6a87-4e67-b330-5c9aa203abb7,2025-05-18,a3d113bc-be59-4c74-a667-b39842c74632,Paper - Thing,Office Supplies,Paper,99.54,5,0.0,19.91,West,Faisalabad
+c52425f4-ad3c-40d4-ada5-726f23d1fb0f,2024-08-26,d6ffaa29-1e10-42c6-8816-2455665a035d,Storage - Any,Office Supplies,Storage,550.94,4,0.3,-55.09,South,Peshawar
+13cf1134-2007-4574-92c1-32554222c6ce,2024-04-18,9aaccac3-7603-401b-8eeb-b958eb559f0e,Phones - Thing,Technology,Phones,459.14,2,0.3,-45.91,East,Islamabad
+35ef7a82-d0fc-48e7-878b-216bfbe18e22,2025-06-07,cfec2c88-ecf0-4a11-af9f-14b0ab0b4173,Bookcases - Evening,Furniture,Bookcases,652.09,2,0.0,130.42,East,Lahore
+50930ec3-2294-4cbb-b2b8-4a869bcc2133,2025-03-22,7abf673d-22c5-407d-b6ab-256171450538,Paper - Wish,Office Supplies,Paper,637.73,1,0.3,-63.77,West,Peshawar
+16e60e84-3ef5-4d87-baa7-0fcedf8fe4bd,2024-06-08,f69e5c16-763c-43dc-8cd9-7dbd0c8935d4,Paper - Always,Office Supplies,Paper,53.47,2,0.2,0.0,West,Karachi
+67a108dd-b7ed-4c03-8378-74a7d8537c00,2024-12-03,db41c6a3-fe1f-42b5-9af4-7bf3a150dfaa,Phones - Family,Technology,Phones,771.47,1,0.3,-77.15,South,Islamabad
+e95a5627-6b85-47b4-8178-a3656df620ae,2024-06-05,28cc405f-d8c8-4742-b6b1-222f1200779c,Paper - Prevent,Office Supplies,Paper,295.89,2,0.0,59.18,West,Karachi
+780db12d-4f00-400d-9512-fb3f8dea9a0c,2025-04-14,d23797ad-bb85-4759-81de-0664e85d3e20,Laptops - Kitchen,Technology,Laptops,767.74,1,0.3,-76.77,Central,Faisalabad
+8354c349-a09d-4238-98f6-dbf01d9d2079,2024-02-07,d50535bf-a8d5-467d-b4a2-a7dc5d7016c3,Bookcases - Organization,Furniture,Bookcases,809.38,5,0.3,-80.94,West,Karachi
+8073f86f-255c-4e41-8153-39a89fd3ff73,2025-05-26,2913af19-500f-46c9-a7f9-3af744aa60a3,Storage - Sister,Office Supplies,Storage,480.95,4,0.3,-48.09,East,Quetta
+1ad32054-88c0-4bef-bf3f-0d1847485cec,2025-06-26,43eeefe3-0b13-4a3e-bc82-c35918b9fc55,Binders - Trouble,Office Supplies,Binders,252.27,5,0.2,0.0,West,Lahore
+176ed9b6-3515-45a3-bb18-1f9be798c733,2025-01-28,9d02b37d-f273-49dc-955d-8fb4f6e4b028,Phones - Figure,Technology,Phones,64.51,3,0.0,12.9,West,Faisalabad
+544ee400-0e58-4ca4-9fb8-9d3931269835,2024-10-31,9fb567a0-ebd3-4420-a9b8-831484b66e4c,Laptops - Break,Technology,Laptops,582.31,5,0.2,0.0,South,Lahore
+b0ce5287-b694-4c9f-a2aa-e261b08f78a4,2024-04-24,e8a2a299-fc2e-4392-82ef-f12c483a386d,Phones - Let,Technology,Phones,422.79,2,0.1,42.28,South,Quetta
+dde15754-d622-49e1-a7c4-dbd19fd6e7a3,2023-11-15,dec3ec83-faee-4589-b3de-1d72557a4dbf,Storage - Others,Office Supplies,Storage,702.85,5,0.1,70.29,Central,Multan
+3b8c0f6e-6eed-433b-ac3a-a5ab1647e676,2024-11-03,7a9ca0b0-17ec-4503-a29f-d44cf33da114,Paper - International,Office Supplies,Paper,932.17,1,0.2,0.0,South,Islamabad
+e4a29017-ad5e-48c2-ab8f-a6b5677011ff,2023-12-21,f3eb16ca-9516-4875-adc6-2c5f635fb3a5,Chairs - Avoid,Furniture,Chairs,760.86,5,0.0,152.17,South,Peshawar
+dd89466e-0805-43c6-816f-f5446f2007d9,2023-08-19,8c9c8146-701e-4c49-8165-93831a555643,Phones - Account,Technology,Phones,697.67,3,0.2,0.0,Central,Quetta
+9b805190-e594-49e2-93ab-4aca102adbf8,2023-12-04,90a8c32d-3b60-4718-a148-c27344757914,Laptops - Political,Technology,Laptops,216.96,1,0.0,43.39,East,Peshawar
+b2a5d407-7c18-4fac-8d27-650a2ed492f6,2024-10-04,0d8f339a-5682-48ef-a1dc-30782c58848f,Storage - Law,Office Supplies,Storage,608.73,3,0.3,-60.87,South,Islamabad
+39f04d1f-ead5-4a36-88db-d83e44a18dd4,2024-06-28,ab7bb5cd-b406-42e6-b9c9-dcfe69531b47,Storage - Evening,Office Supplies,Storage,995.07,3,0.1,99.51,Central,Quetta
+48dd5800-b558-412e-a89f-7f439745181a,2025-05-11,5da52a55-d776-4ee7-93a8-152f076802ef,Storage - Special,Office Supplies,Storage,502.76,2,0.1,50.28,South,Karachi
+392c88b0-2f9b-47ba-a8c1-b4b09fd1205e,2024-01-04,5fb035c4-5639-479f-b34c-dc1a3adb91ad,Phones - Painting,Technology,Phones,33.75,1,0.1,3.38,Central,Peshawar
+4498f406-85b7-46ad-93e7-b3dd2f279f0c,2023-11-18,1d272fbf-3c56-4688-8c6f-49cb69ea510e,Accessories - Television,Technology,Accessories,356.15,2,0.0,71.23,West,Multan
+5e66092f-9476-4c23-974f-3f4643210eef,2024-08-13,f2b7b172-fa12-48b1-9d6a-66896b7a9620,Tables - Term,Furniture,Tables,792.29,3,0.2,0.0,South,Faisalabad
+6e11e2cf-aca4-4c01-832b-b796807989ee,2025-04-07,7e3da8b1-7088-4c7f-b986-2eaaec8f8ddc,Phones - Maintain,Technology,Phones,688.98,3,0.3,-68.9,East,Faisalabad
+7cbfcd47-b4ae-47cc-90cc-f6165a9486e7,2024-05-30,e06e909d-f6a1-4e62-9669-dacb0588a05e,Phones - Race,Technology,Phones,337.21,3,0.3,-33.72,Central,Faisalabad
+10d2a2d0-0c50-4968-818e-122d7008eff4,2025-05-02,a7f023c0-be76-4279-a9f3-0c141b53a971,Laptops - Bank,Technology,Laptops,144.4,2,0.3,-14.44,South,Peshawar
+7c0fbbab-8835-4466-b92c-915671880ee5,2024-10-26,955fdcc7-9549-4d08-94a5-f3088299a778,Bookcases - Land,Furniture,Bookcases,65.46,5,0.2,0.0,South,Quetta
+333fb144-eebb-4926-9805-25d673430bd4,2025-03-14,96abe413-b74a-4bec-9109-492b15aed958,Binders - His,Office Supplies,Binders,216.18,3,0.2,0.0,East,Karachi
+41aef6da-83ab-4c9f-b8d7-a891e12fc75e,2025-05-01,bb8bcfd5-9f27-4275-8185-a5360a3815bf,Chairs - Record,Furniture,Chairs,345.76,4,0.1,34.58,Central,Karachi
+6f8ac85e-c577-4911-af69-f93ce6d9966f,2024-02-16,2153284e-0d31-4fc5-9ce8-b6ca851ff743,Binders - Power,Office Supplies,Binders,865.95,3,0.2,0.0,East,Islamabad
+95883ee5-5579-4532-8dae-b2326c7e2a22,2024-01-06,db42acf5-4b7b-4e3d-b83d-d9887ca397c0,Chairs - Six,Furniture,Chairs,502.08,2,0.2,0.0,Central,Faisalabad
+c155f5f0-a452-44c0-98a7-391e799eee36,2025-07-02,11a903d3-127c-4ad0-b1fe-cc806a97115f,Chairs - East,Furniture,Chairs,529.85,2,0.0,105.97,South,Faisalabad
+824fc15b-9ca0-4d3b-a1a5-f156a88377cf,2024-08-25,f282274e-7cd3-43b9-8b8c-2aba11b8643c,Phones - Sure,Technology,Phones,914.22,4,0.0,182.84,Central,Quetta
+ea63170b-888d-4743-8c53-ccea4d719d02,2024-01-24,2034f77c-c6a5-4e84-8aac-cc719cd6ca63,Phones - Agree,Technology,Phones,346.71,4,0.2,0.0,South,Karachi
+85a8787f-7c3b-4175-a24d-791e88af7cb4,2025-04-05,c68f4cd3-2075-4e0d-9a5f-c5ee0ebbecf8,Laptops - Arrive,Technology,Laptops,679.95,2,0.1,68.0,East,Peshawar
+211db413-eda4-4639-a58e-1a7697233255,2024-12-15,a57ce7cf-500b-45b4-ac8d-f82cf6b313e5,Bookcases - Free,Furniture,Bookcases,866.16,1,0.0,173.23,South,Lahore
+a51b57dd-6fef-432b-a711-7e22a7bde263,2024-07-07,2a458919-4025-4a04-9e9d-c7092573c679,Storage - Form,Office Supplies,Storage,873.16,3,0.3,-87.32,East,Lahore
+6809c250-6b1a-4162-a8ed-fcbffbe51a43,2024-06-12,35548575-cfd0-4ad3-8b2d-5aea81500df4,Storage - Need,Office Supplies,Storage,748.1,1,0.2,0.0,West,Islamabad
+7fede0c7-5dac-4b1a-895c-61816d12103a,2025-03-26,c3d8e9c3-e45d-4acb-b73d-8f26d0ac3010,Phones - Up,Technology,Phones,293.7,5,0.2,0.0,Central,Multan
+3462854f-5ad7-48d0-bb3a-49e16ea9a18c,2024-10-18,7ddc83c8-6d58-4932-beb1-82205f722cbf,Accessories - Real,Technology,Accessories,157.83,3,0.0,31.57,East,Quetta
+3bcba16c-5dfd-4a41-b73d-437237403594,2025-01-07,bfdc143f-4056-4b44-a46d-2daeb105e521,Storage - Size,Office Supplies,Storage,111.35,5,0.2,0.0,South,Islamabad
+df863705-c3aa-4adc-81ba-bb5de7ab9d8e,2025-04-22,0950d4be-9593-43f9-95d6-645b12ba21d5,Laptops - Third,Technology,Laptops,805.96,5,0.1,80.6,West,Lahore
+5e84b2fb-09e3-4d7a-aeba-2f378f984d65,2023-09-15,8011d1bd-037a-438d-99f1-70be92184cef,Bookcases - Home,Furniture,Bookcases,893.32,5,0.3,-89.33,East,Karachi
+2e74404c-441f-4728-b14a-8d69e21bdc98,2024-06-27,6b3aa528-b4b6-4c52-8411-1b69c88c0105,Accessories - Arm,Technology,Accessories,904.26,1,0.0,180.85,Central,Lahore
+c5f20c91-a2af-4937-a54e-213613c79005,2024-05-20,4a593594-171b-4fc0-9dc9-dfc045c841ba,Accessories - Economy,Technology,Accessories,398.0,5,0.3,-39.8,South,Islamabad
+42176ff8-1c25-4313-a876-d82fd32cac3c,2024-11-23,2a3e2cda-9664-4216-a0a5-465e914fa7c7,Chairs - Read,Furniture,Chairs,715.77,5,0.0,143.15,Central,Quetta
+aebbd506-31fa-4d22-9fe4-c53a0cef989b,2024-05-23,4db84b73-0392-4b3f-a7b8-8f44ef394a98,Phones - Fight,Technology,Phones,814.72,4,0.0,162.94,Central,Islamabad
+91980e37-35f4-49c3-b852-9cfc20e66add,2023-11-29,097aa87e-b48e-4b97-ad1e-f684d179ee74,Storage - Detail,Office Supplies,Storage,713.11,4,0.3,-71.31,West,Karachi
+70f929d6-159a-4bf8-8e65-1643f1476477,2025-01-31,cdfe24f2-af92-49dc-979c-e90cbd6e5162,Laptops - Move,Technology,Laptops,265.47,3,0.3,-26.55,West,Multan
+ccb4cfb7-be96-445f-91f7-30a03928a8b7,2023-10-02,28200bf7-35ba-4b4d-bfb9-06c62f0e9b60,Paper - Instead,Office Supplies,Paper,790.89,3,0.3,-79.09,Central,Lahore
+02b09667-dd0f-4d61-a749-8a5f14874856,2024-10-24,5cf9b9e1-8f33-48da-b0e9-fd585dc50780,Accessories - Figure,Technology,Accessories,121.76,4,0.3,-12.18,West,Islamabad
+187281da-e2df-42e2-9074-a19582cf2305,2024-01-12,0de004ee-64cb-4dd9-88e2-5563fb3f457b,Bookcases - Beautiful,Furniture,Bookcases,578.93,5,0.0,115.79,Central,Faisalabad
+efc8db13-4756-46d4-a45b-7ec52786eb18,2024-12-25,fc590171-bb3f-42af-8fb0-2b21cb0340f2,Binders - Animal,Office Supplies,Binders,332.61,1,0.2,0.0,Central,Peshawar
+91651f53-392a-499f-8638-90d0a67337b9,2024-11-28,6eaf0359-eb40-48c7-8442-6ba3c201f219,Paper - Politics,Office Supplies,Paper,246.19,2,0.1,24.62,Central,Peshawar
+865d6d6a-fd8b-4f4e-886c-633d8573c0a8,2024-03-16,87d298bc-4f6f-4802-b265-fe4e46299fed,Accessories - Start,Technology,Accessories,216.16,5,0.3,-21.62,Central,Quetta
+79c41720-4273-42f0-9012-cfe283369a5f,2024-02-27,7c77e20f-0845-4494-a0ae-4e66cd242b3a,Bookcases - Idea,Furniture,Bookcases,697.19,2,0.0,139.44,Central,Lahore
+8b785ecd-d058-42f2-b942-b2d95a1a6dbe,2024-08-06,2845b90a-2080-45c3-a707-b3273901c3e3,Storage - Best,Office Supplies,Storage,468.28,5,0.0,93.66,Central,Karachi
+c8f8fd34-829d-4c35-b9e4-44bc47469def,2023-09-10,e0c4d860-3339-4d5b-b1bc-7c5180916f31,Tables - Reason,Furniture,Tables,78.91,1,0.3,-7.89,South,Peshawar
+d324c45f-e82c-49b3-8a9f-303283a4eeef,2023-08-11,57ad498e-e382-4171-9ef8-1868be887b79,Storage - Charge,Office Supplies,Storage,70.87,2,0.1,7.09,East,Faisalabad
+d25a10ab-fecd-4e8e-9a80-e8a442b6ea23,2024-04-27,170c77a9-ccf0-453c-8fa9-1c1f00fb1c8d,Laptops - End,Technology,Laptops,157.72,5,0.2,0.0,Central,Quetta
+078444b2-bb67-40e0-865a-ddf3fd4e22b9,2025-03-02,25fda9f4-ee9b-48d5-a234-797a669505f3,Paper - Site,Office Supplies,Paper,203.71,3,0.2,0.0,South,Peshawar
+215d4858-3ec4-4207-8da1-427baf72689c,2023-08-29,f6d0c3f6-b824-4b11-9a72-2ef79091aeba,Paper - Item,Office Supplies,Paper,990.39,5,0.0,198.08,Central,Faisalabad
+ff3bff2a-b98c-4ef2-ab46-3878651fba20,2024-05-30,c47ecc7c-bcc2-443e-ba74-49f60a58c0b9,Accessories - Onto,Technology,Accessories,71.79,5,0.0,14.36,East,Multan
+27b74b42-8f63-4973-a15a-636cd349cea6,2023-08-20,865fbb97-941b-4779-a57c-fa435083e1a8,Paper - Hour,Office Supplies,Paper,118.6,3,0.0,23.72,West,Peshawar
+6e51ca83-d1e8-4f70-a457-60ef38a70f68,2024-01-29,9fc04841-5918-45dc-93d2-4b841586d467,Storage - Point,Office Supplies,Storage,400.33,3,0.3,-40.03,Central,Peshawar
+7505a809-f2a3-4af9-a3d2-8c6145496674,2024-12-25,c3e635ed-9a86-4363-9755-f69bd667dd4d,Bookcases - Box,Furniture,Bookcases,219.1,2,0.3,-21.91,West,Karachi
+5b27d5a1-9c20-42c0-89a5-e7354d41eb9c,2025-03-06,b2e0106e-a7be-404b-b833-2a5fb5186843,Paper - Find,Office Supplies,Paper,844.89,3,0.3,-84.49,West,Islamabad
+69229291-f4de-4ecc-b233-af605d415f3e,2024-04-02,2494a057-5688-4432-aacd-411179d8665d,Binders - Compare,Office Supplies,Binders,142.93,1,0.0,28.59,West,Multan
+1d7cb14c-55fa-4ce5-9b02-5c79485e214c,2024-09-03,32811f8b-81ae-4edb-9784-af94c98f2fe7,Bookcases - Rise,Furniture,Bookcases,442.37,2,0.0,88.47,West,Multan
+c25d100e-ee48-44f6-96f0-96a66055d201,2025-06-22,50635556-6238-44e5-b5f9-fd3174be6b67,Tables - Where,Furniture,Tables,894.65,5,0.3,-89.46,West,Peshawar
+15406e8d-f180-4e04-a2c7-6e027d5edc52,2024-02-12,7ab59426-d018-46e3-842c-1f5dbc00afdb,Paper - Memory,Office Supplies,Paper,556.53,4,0.3,-55.65,South,Karachi
+948a3027-879d-4a7f-ad1f-459365a7aaa3,2024-12-17,5e8abc06-7dc3-47f1-a25c-8e5d5e1e8693,Accessories - Person,Technology,Accessories,608.53,5,0.3,-60.85,West,Multan
+10f15a33-9f53-4598-be72-2afd196cd5e1,2025-07-27,db060b89-6bb2-48fb-8e05-e4238e5631c1,Paper - Forward,Office Supplies,Paper,416.73,5,0.2,0.0,East,Lahore
+b936ad63-3f3e-4678-8ebe-35dea2cb745e,2024-03-03,26f32e98-cb5a-43c3-8d34-239449f1fe8f,Paper - His,Office Supplies,Paper,707.83,1,0.3,-70.78,East,Karachi
+b8ef1d9d-1349-4ae7-979c-3ee344842ce1,2024-04-26,eda5a6f2-b81f-4045-9643-16537c2794e9,Storage - Nor,Office Supplies,Storage,531.14,3,0.3,-53.11,East,Quetta
+41071436-0016-4106-bb69-b282e45f705c,2024-06-25,5ea3b47a-cf10-4156-9334-b8cf7501d6d5,Binders - Find,Office Supplies,Binders,252.78,1,0.2,0.0,East,Islamabad
+cd619e65-6de6-4ab2-9c12-74361aec4557,2024-05-02,c63d1efe-f0db-4a83-afe7-098d2e17f3bb,Binders - Recently,Office Supplies,Binders,474.18,5,0.3,-47.42,South,Peshawar
+89a4fb31-d39d-4044-932b-de43a5b8323f,2025-01-12,f316f66c-d92f-43fc-981f-1c2f233707a2,Tables - Send,Furniture,Tables,296.32,1,0.2,0.0,South,Lahore
+35f548c3-d36e-41d0-9de2-90f0dc0cb175,2025-05-16,bea3c1b2-22b4-4216-83d7-1f39f252c9f6,Paper - Item,Office Supplies,Paper,582.36,5,0.0,116.47,South,Faisalabad
+060728ec-1b6f-4d4e-92a2-eac7ff68d63a,2024-10-17,5ae829de-082f-4005-beda-d05a4d97315b,Storage - Safe,Office Supplies,Storage,37.03,4,0.0,7.41,West,Quetta
+2d598b05-66b9-4db6-95cf-6d753d98e025,2024-10-13,8fac2392-fbec-4048-b071-c33ed64b4907,Accessories - Community,Technology,Accessories,259.53,5,0.2,0.0,South,Faisalabad
+732f9e51-220c-483c-9841-d9bf064e43d7,2024-05-17,57c96254-bac2-41d8-9c0a-3a4b61c2c0a3,Chairs - World,Furniture,Chairs,744.01,5,0.1,74.4,West,Multan
+0c5cb8c6-4600-4dee-bace-896f0d7b6316,2025-08-03,3336d216-4b96-4c94-8200-8482e68aecd3,Tables - Pull,Furniture,Tables,809.76,3,0.1,80.98,Central,Karachi
+b7e9003e-7a97-4694-9e16-6cddb8487575,2024-10-22,cd3fd42c-c59e-47bb-95f8-ebc617cdfd1b,Binders - Ok,Office Supplies,Binders,349.42,1,0.1,34.94,West,Faisalabad
+ba2c06ff-4fdb-44f5-b32d-4c3fe75d2547,2024-04-24,a032d9b7-2b27-4ce6-a286-b5f4492f80aa,Tables - Side,Furniture,Tables,772.66,2,0.3,-77.27,West,Karachi
+8ab750fe-46b0-40c7-a6f4-22610c210f62,2025-01-25,f6b039de-acc3-4378-819d-3a69146cb1b3,Storage - Establish,Office Supplies,Storage,843.41,1,0.2,0.0,East,Lahore
+4c18266b-cd03-4a5a-afbe-9c713e8ae706,2024-05-21,d3b9cdd6-3ed5-4376-8c8f-0306f7350c31,Accessories - Thus,Technology,Accessories,404.76,3,0.3,-40.48,West,Peshawar
+9e4eda0e-6b09-4b4c-bde2-de5b38d94ae2,2023-11-09,baa298c0-d855-4b1d-99a8-8ba173d54377,Storage - Force,Office Supplies,Storage,396.17,3,0.1,39.62,Central,Lahore
+194715e6-ff8c-4302-8568-576884de652c,2023-08-28,6b15ddfb-c648-4ed1-ad9f-b164480c3de3,Tables - Right,Furniture,Tables,388.18,3,0.0,77.64,East,Quetta
+e94a1410-4a66-40bb-b98f-751e4ec6c647,2024-07-13,0dbf687f-bad0-4c3f-baee-b78a7702823d,Paper - Behavior,Office Supplies,Paper,956.62,4,0.2,0.0,South,Islamabad
+b3250459-d7bc-46bf-8917-21446ca34581,2023-10-09,abda0273-1489-43c2-8290-5a9365905de8,Chairs - Up,Furniture,Chairs,262.79,5,0.3,-26.28,Central,Faisalabad
+98215282-18e9-41e9-9290-e01654485e14,2024-04-07,f6341e51-98a1-4f14-a4ea-8380d3b99ea8,Storage - Machine,Office Supplies,Storage,249.38,5,0.1,24.94,South,Multan
+0cbbb2ec-2524-4204-86f3-41a3d7bc7660,2024-08-13,2294d741-d9cc-47f5-a074-13588366bdaa,Binders - Free,Office Supplies,Binders,320.14,1,0.0,64.03,East,Lahore
+4cd7a4b7-e008-427f-9cad-dcb3bad869e2,2024-11-26,ee491faa-5d3f-4b15-85b0-488a3c27446e,Chairs - Commercial,Furniture,Chairs,530.01,4,0.2,0.0,West,Multan
+65594751-b452-4edc-a14b-147aa8d4ddfa,2025-05-22,5306cef1-1888-471b-a784-e9029ba79359,Tables - Give,Furniture,Tables,201.15,1,0.0,40.23,East,Quetta
+84ff13b6-9b16-4860-832e-31f7a57f004b,2023-08-06,66f73237-66b6-464c-8201-86f1c171cc41,Binders - Serve,Office Supplies,Binders,950.98,1,0.0,190.2,East,Faisalabad
+3cf7a142-6370-4a04-8767-77aee03ab5f5,2024-06-19,6b97a0a3-592a-446f-ad75-bbe6cdcd3c1d,Binders - Them,Office Supplies,Binders,382.2,5,0.1,38.22,East,Multan
+cdb86490-526e-4e64-9734-89ec603fcada,2024-06-22,0c791053-30cb-49f7-adc4-d60ed870e956,Accessories - Wait,Technology,Accessories,301.62,1,0.3,-30.16,South,Faisalabad
+8d339400-849d-482e-9411-a1da93e581a8,2025-03-04,e21e47f8-1860-490e-935d-3396abd6c8dd,Bookcases - Probably,Furniture,Bookcases,904.36,3,0.2,0.0,West,Faisalabad
+19a9bd4b-e5d6-4459-8ce0-3a28bbfafb20,2023-10-13,386f9328-3744-4404-813c-a1d4e9306d0d,Accessories - Believe,Technology,Accessories,779.33,4,0.3,-77.93,South,Lahore
+52b1782f-088a-439e-9268-0a9f3b32db8d,2023-12-31,63adeafe-5f42-4182-8daf-571248acb973,Tables - Reason,Furniture,Tables,186.15,1,0.3,-18.61,West,Quetta
+a7f7bc80-2723-463c-9148-fcbe29e112e8,2024-12-27,35513996-9a09-45cf-99a4-90e816b15e47,Chairs - Candidate,Furniture,Chairs,649.03,1,0.1,64.9,Central,Karachi
+e3ab40b7-62f5-4ea8-a77f-5e3f5a8879a6,2024-07-11,8b9a17a7-26bb-4a9a-8014-6e55f6629351,Storage - Choose,Office Supplies,Storage,115.19,4,0.2,0.0,East,Lahore
+6d4999bf-a067-4c0f-9f32-13938526a00e,2024-05-17,cefd1d0c-6e68-46fd-9435-e122b3fa51ec,Phones - Evening,Technology,Phones,575.63,3,0.3,-57.56,East,Peshawar
+23cccbef-853d-4d62-b548-263d53e5a947,2025-04-05,2ef0f05d-bb2f-422e-a667-dd4d9c4708ac,Laptops - Public,Technology,Laptops,643.93,1,0.3,-64.39,South,Karachi
+8099ee44-c0da-479e-8f8e-b73ae8a0585d,2025-01-22,3ce12073-3d0f-4066-be06-42957560b791,Paper - Family,Office Supplies,Paper,905.57,5,0.0,181.11,Central,Peshawar
+be5ad12e-21a1-4da4-919f-9b398d8b112b,2023-09-15,bc63fb1e-d7e4-4678-a8da-c387c7a49ba2,Tables - Institution,Furniture,Tables,845.61,1,0.1,84.56,East,Peshawar
+4bb40b72-e1bb-4c1f-85c1-9741686a8ce3,2024-07-06,7c8e5466-69af-40ad-910b-2c6fe9e66c8c,Paper - Keep,Office Supplies,Paper,129.99,5,0.2,0.0,South,Multan
+c45cc632-592a-4f5a-aff6-218c4140c2e4,2024-07-29,6c6c94f7-8e86-41f6-b148-07343f28dfdc,Tables - Drop,Furniture,Tables,64.64,1,0.2,0.0,South,Lahore
+6241fd20-91e8-4c6a-adf6-c36540872293,2025-05-20,819274d4-2a2d-424b-8435-791ffcec4d10,Tables - Just,Furniture,Tables,651.31,2,0.0,130.26,Central,Multan
+700e67dd-9789-49ac-bb69-40a50674d6cf,2023-09-16,caf91ab2-e726-44bb-b394-6f79fed7ecc1,Accessories - Reveal,Technology,Accessories,698.92,1,0.2,0.0,Central,Lahore
+69d0e0e6-31a6-4071-a8eb-d5ba2fc2013a,2025-03-17,4b0392c6-316c-4f1e-86a7-42df85af40cd,Paper - Official,Office Supplies,Paper,737.97,2,0.0,147.59,West,Lahore
+a1b7c02d-a92d-432f-ab98-b5b1bf98517c,2023-10-28,2b8df5b9-5a80-4153-bca8-dab65b563887,Storage - Energy,Office Supplies,Storage,246.1,4,0.0,49.22,South,Peshawar
+d3a0be05-7cd6-4e4a-b109-7568fc5242a7,2024-01-12,05cf98fd-0d76-48a4-81dd-9a2f6ce03441,Paper - Strong,Office Supplies,Paper,966.91,1,0.0,193.38,South,Lahore
+9bbf29cc-b2f9-46ed-88cc-249a140a2a48,2024-01-26,3ece0cb7-53cb-4d31-a266-a4218d862bc4,Bookcases - Especially,Furniture,Bookcases,52.39,1,0.1,5.24,Central,Multan
+4668cfd3-5e55-4537-8823-ad13b8bba946,2023-11-09,aa995cc4-2666-473c-ba85-40581771d6f3,Binders - Later,Office Supplies,Binders,743.64,2,0.0,148.73,East,Multan
+89c79fc9-6bd7-4de0-84ff-bbc70246c7f9,2025-07-21,b590aadf-780e-4be2-be61-36441cf21a68,Accessories - Color,Technology,Accessories,657.29,4,0.0,131.46,West,Multan
+304c3dd3-143b-4db1-a304-ee4f24bd0b43,2023-09-13,7412c774-0c26-4cb7-b7b2-bef1f325dbdf,Binders - Painting,Office Supplies,Binders,24.22,1,0.2,0.0,East,Peshawar
+27fbcd47-6d49-4429-b51c-2eda32d201d2,2024-12-30,1534fc0a-42f5-4d4f-8c64-13aff9a77028,Binders - Mission,Office Supplies,Binders,837.0,1,0.0,167.4,East,Peshawar
+cd14b49c-6e6d-4b74-84fb-e09a4bc33a9b,2024-12-12,3d5adca2-3d58-4663-9761-b0b313719261,Storage - Station,Office Supplies,Storage,228.37,2,0.3,-22.84,South,Faisalabad
+12edb8d4-20f3-4354-982b-e65002305744,2023-09-17,8dd72f72-2a05-4f4f-9b53-52df26303baf,Storage - See,Office Supplies,Storage,407.99,1,0.1,40.8,South,Faisalabad
+ea7a5212-19f3-4bf3-993e-4a19dd66ea2f,2024-08-29,8db81274-0e1c-4d97-956b-a2142624fde2,Phones - Develop,Technology,Phones,597.15,3,0.0,119.43,East,Islamabad
+2800fa08-32de-4b80-a86f-07006f21cfa9,2025-07-20,fab24b2f-8d3c-461a-83bd-1a119d13f7c9,Accessories - Issue,Technology,Accessories,176.37,3,0.1,17.64,Central,Karachi
+82d12b1d-c155-46c8-be3a-9c03da431c0f,2024-03-23,2e6b42ba-cec2-417e-b78c-42fe55fb624f,Binders - Research,Office Supplies,Binders,142.04,5,0.3,-14.2,West,Lahore
+20236fbf-de4c-4c09-b387-02601f32501c,2024-08-17,1dd80636-0a66-44b6-af58-6818a0ca940e,Chairs - Kitchen,Furniture,Chairs,16.29,2,0.0,3.26,South,Peshawar
+c586fde7-dfed-4b42-98ae-04f663481e8c,2024-11-09,5a1b915f-ef3b-4a71-902d-1f4992a368ef,Paper - Ago,Office Supplies,Paper,695.43,2,0.1,69.54,South,Quetta
+08825f2b-175a-41b2-a76a-db8ea0bfd876,2024-06-06,90139a62-e83f-4350-b757-26a218f98e68,Tables - Exist,Furniture,Tables,246.86,2,0.0,49.37,West,Multan
+bd313fe8-b5b4-4be2-bc04-a7c786d4ff02,2023-08-16,87c2fcf3-caa5-44e4-b76c-2f7e3a821705,Bookcases - Loss,Furniture,Bookcases,950.8,3,0.2,0.0,Central,Lahore
+81109e1b-aafb-437e-b6d9-2e83e92dfeeb,2023-12-06,561d82cb-1ea9-44a5-9ded-e834f7077c3d,Binders - West,Office Supplies,Binders,199.98,5,0.0,40.0,South,Faisalabad
+3d10608f-745a-488c-92fd-3ac27c5243c0,2023-08-21,9292ec25-dd47-43a3-8337-31368d72781d,Storage - Light,Office Supplies,Storage,227.08,2,0.2,0.0,East,Karachi
+2570e4a5-acf2-4fbb-a281-f53e84c976d6,2023-09-25,7253ca04-7641-4abf-a64d-32a02d711531,Phones - Want,Technology,Phones,688.39,4,0.3,-68.84,West,Karachi
+e52f10c2-46ab-4562-a764-09d6e2d55296,2024-01-26,ee170efe-7f4f-4aa1-a95b-8476d689c9d4,Binders - Agent,Office Supplies,Binders,63.49,3,0.2,0.0,West,Peshawar
+d881ee21-c4d6-4128-b239-c064f8a23694,2025-02-07,fa7eda01-4e92-4456-b58e-ea3badee45c8,Tables - Buy,Furniture,Tables,620.65,4,0.0,124.13,East,Multan
+923311ef-4653-4412-9d2b-808063dfc5e0,2024-11-08,40a87444-5122-4b87-8fc5-cb293a35dddf,Laptops - Return,Technology,Laptops,184.13,1,0.3,-18.41,East,Lahore
+1a81ff55-6f32-42a9-8c78-801bf6033578,2024-05-18,1289cea2-4217-4547-90e6-ae46469de32c,Laptops - Agreement,Technology,Laptops,450.37,5,0.2,0.0,Central,Karachi
+696a0223-0128-4df2-9e23-326bc27c17de,2024-05-28,56dc7ddd-e066-485f-87d0-e5f9c18e9a83,Storage - Seem,Office Supplies,Storage,899.39,2,0.0,179.88,South,Karachi
+f270093e-37f9-4425-8146-142f3b6a9b79,2024-07-26,8614e30c-1abf-4ed0-ae8f-51ddaddee115,Phones - Public,Technology,Phones,740.37,2,0.3,-74.04,West,Lahore
+41d41cd5-2255-4b34-a291-538504022271,2023-10-02,a7a48fdf-114c-4cba-9dfa-841abd4f0dd1,Bookcases - Guy,Furniture,Bookcases,489.56,4,0.1,48.96,West,Quetta
+156a5abd-c59b-4397-b5f1-3005827e20ad,2023-11-03,1fc0da29-f00d-4853-a174-20a381ff517f,Chairs - Land,Furniture,Chairs,393.46,2,0.3,-39.35,West,Multan
+5316a9ca-ae03-4f5d-915e-bc25b91afa7f,2024-04-07,282451ad-1b4a-4837-90bd-14cdf05e5582,Tables - Risk,Furniture,Tables,210.19,2,0.0,42.04,East,Islamabad
